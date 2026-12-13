@@ -589,7 +589,7 @@ def costruisci(lc, T, G):
     # ---------------- Guscio comune
     for pg in PAGINE:
         t = T[pg]
-        nav = "\n".join(f'          <li><a href="{p}.html"{" aria-current=\"page\"" if p == pg else ""}>{u["nav"][p]}</a></li>' for p in PERCORSO)
+        nav = "\n".join(f'          <li><a href="{p}.html"{" aria-current=\"page\"" if p == pg else ""}>{u["nav"][p]}</a></li>' for p in PERCORSO + ["glossario"])  # le parole del mestiere in vista, non solo nel piè di pagina
         lingue = "\n".join(
             f'            <li><a href="{link_lingua(lc, c, pg)}" hreflang="{c}" lang="{c}"{" aria-current=\"true\"" if c == lc else ""}>{NOMI_LINGUE[c]}<small>{c.upper()}</small></a></li>'
             for c in LINGUE)

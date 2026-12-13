@@ -830,3 +830,11 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 .piede .crediti-piede { grid-column: 1 / -1; font-size: .95rem; margin: 0; max-width: none; }
 :lang(ja) .indice h3 { line-height: 1.15; }
 :lang(ja) .indice p { line-height: 1.5; }
+
+/* Schermi medi (portatili): il menu con le Parole del mestiere non sta su una riga insieme ai pulsanti.
+   Testata a due righe voluta: sopra marchio e pulsanti, sotto tutto il menu. */
+@media (min-width: 861px) and (max-width: 1365px) {
+  .testata > .dentro { row-gap: 2px; }
+  .utilita { margin-inline-start: auto; }
+  .nav { order: 3; flex-basis: 100%; margin-inline-start: -12px; }
+}
