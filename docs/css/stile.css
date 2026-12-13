@@ -28,9 +28,9 @@ html { font-size: calc(100% * var(--scala, 1)); }
   color-scheme: light;
   /* Palette dal colore #636b2f con il rapporto aureo (phi = 1,618): tinta 68 gradi.
      Luminosita' a passi di phi: 7,1 / 11,5 / 18,7 / 30 (base) / 56,9 / 73,3 / 83,5 / 89,8 / 93,7 %.
-     L'accento caldo e' l'arancione terra; l'acqua (a 137,5 gradi, angolo aureo) solo per il bordo di messa a fuoco.
+     L'accento e' il viola coratina (tinta 290,5 = 68 + 360 - 137,5, angolo aureo; luminosita' 30 come l'oliva); l'acqua (a 137,5 gradi, angolo aureo) solo per il bordo di messa a fuoco.
      Uso: circa 62% chiari, 24% scuri, 14% accenti. Contrasti controllati: testo 15:1, link 9:1,
-     testo secondario 5,7:1, terra su sabbia 5:1, sabbia su oliva 5,2:1. */
+     testo secondario 5,7:1, viola su sabbia 8,5:1, bianco su viola 9,9:1, sabbia su oliva 5,2:1. */
   --oliva: #636b2f;
   --notte: #262912;
   --notte-2: #17190b;
@@ -38,7 +38,7 @@ html { font-size: calc(100% * var(--scala, 1)); }
   --pietra-2: #e1e5c5;
   --foglia: #e1e5c5;
   --olio: #c4d64c;
-  --terra: #a4492a;
+  --terra: #612e6b; /* viola coratina */
   --ink: #15170e;
   --ink-2: #5a5f3a;
   --link: #3d421d;
@@ -481,8 +481,8 @@ select { font: inherit; font-size: 1rem; max-width: 100%; min-height: 48px; padd
    ========================================================= */
 :root { --sabbia: var(--pietra); --sabbia-2: var(--pietra-2); --terra-testo: var(--terra); --barra: 60px; --testata: 70px;
         --schermo: max(520px, calc(100svh - var(--barra))); }
-@media (prefers-color-scheme: dark) { :root:not([data-tema="chiaro"]) { --terra-testo: #e59a78; } }
-:root[data-tema="scuro"] { --terra-testo: #e59a78; }
+@media (prefers-color-scheme: dark) { :root:not([data-tema="chiaro"]) { --terra-testo: #d09cda; } }
+:root[data-tema="scuro"] { --terra-testo: #d09cda; }
 :root[data-contrasto="alto"] { --terra-testo: #ffef5a; --oliva: #000; }
 .sabbia { background: var(--sabbia); }
 mark { background: none; color: var(--terra-testo); }
@@ -629,7 +629,7 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 .indice { list-style: none; margin: 0; padding: 0; border-top: 2px solid currentColor; }
 .indice li { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) clamp(90px, 14vw, 200px); gap: 4px clamp(16px, 3vw, 40px); align-items: center; padding: clamp(8px, 1.4vh, 14px) 0; border-bottom: 1px solid currentColor; max-width: none; }
 .indice .num { font-family: var(--titoli); font-size: 1rem; color: var(--terra-testo); }
-.scuro .indice .num { color: var(--olio); } /* terra su notte: 2,53:1 */
+.scuro .indice .num { color: var(--olio); } /* viola su notte: 1,5:1 */
 .indice h3 { font-size: clamp(1.6rem, min(3.6vw, 6vh), 3.6rem); line-height: 1.05; margin: 0; }
 .indice h3 a { color: inherit; text-decoration: none; }
 .indice h3 a::after { content: ""; position: absolute; inset: 0; }
