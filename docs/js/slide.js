@@ -19,9 +19,13 @@
   var SOGLIA = 25, bloccato = false, accumulo = 0, azzera, inizio = 0, ultimo = 0;
 
   function calmo() { return calmoSistema.matches || radice.getAttribute("data-movimento") === "ridotto"; }
+  // spazio in alto: la barra dei capitoli, o lo scroll-padding del CSS se e' piu' grande.
+  // Devono coincidere, altrimenti l'aggancio del CSS ferma la pagina prima della sezione
+  // e lo script crede di essere ancora in quella di prima (blocco sulla home, 13/12/2026).
   function barra() {
     var b = document.querySelector(".capitoli-pagina");
-    return b && getComputedStyle(b).position === "sticky" ? b.offsetHeight : 0;
+    var h = b && getComputedStyle(b).position === "sticky" ? b.offsetHeight : 0;
+    return Math.max(h, parseFloat(getComputedStyle(radice).scrollPaddingTop) || 0);
   }
   function sezioni() {
     return Array.prototype.slice.call(document.querySelectorAll(".testata, .meta, .giallo, .piena, .prossimo-grande, .piede"));
@@ -43,7 +47,11 @@
       window.scrollBy({ top: Math.max(r.top - alto, -(window.innerHeight - alto) * 0.85), behavior: modo });
       return;
     }
-    var dopo = lista[Math.max(0, Math.min(lista.length - 1, i + verso))];
+    var j = Math.max(0, Math.min(lista.length - 1, i + verso)), dopo = lista[j];
+    // se la sezione "dopo" e' gia' al suo posto, si salta alla successiva: mai fermi
+    while (dopo !== el && Math.abs(dopo.getBoundingClientRect().top - alto) < 12 && j + verso >= 0 && j + verso < lista.length) {
+      j += verso; dopo = lista[j];
+    }
     if (dopo === el) return;
     if (dopo.classList.contains("piede")) {
       window.scrollTo({ top: document.documentElement.scrollHeight, behavior: modo });
@@ -64,7 +72,7 @@
     })();
   }
   function libero(t) {
-    return !t.closest || !t.closest("input, textarea, select, [contenteditable], .striscia, .lingue-menu[open], .pannello:not([hidden]), .trascrizione");
+    return !t.closest || !t.closest("input, textarea, select, [contenteditable], .lingue-menu[open], .pannello:not([hidden]), .trascrizione");
   }
 
   window.addEventListener("wheel", function (e) {

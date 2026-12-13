@@ -2,8 +2,8 @@
 
 python doppiaggio.py <lingua> <voci.wav> <uscita.wav>
 
-Voci sintetiche standard di edge-tts (una maschile per Roberto, una femminile per le domande):
-niente clonazione della voce. Al servizio arriva solo il testo tradotto, che è comunque pubblico.
+Voci sintetiche standard di edge-tts: a Microsoft arriva solo il testo tradotto, che è comunque
+pubblico. Il timbro delle persone vere lo mette dopo clona.py, sul computer.
 Ogni battuta parte quando parte l'originale; se è più lunga dello spazio disponibile viene accelerata
 (al massimo 1,45 volte), altrimenti resta alla sua velocità naturale.
 """
@@ -20,14 +20,16 @@ FFMPEG = r"C:\Users\domen\OneDrive\Desktop\Faster-Whisper-XXL_r192.3.4_windows\F
 QUI = Path(__file__).parent
 SR = 48000
 DURATA = 595.88
-EDGE = {"en": ("en-GB-RyanNeural", "en-GB-SoniaNeural"),
-        "fr": ("fr-FR-HenriNeural", "fr-FR-DeniseNeural"),
-        "es": ("es-ES-AlvaroNeural", "es-ES-ElviraNeural"),
-        "ar": ("ar-SA-HamedNeural", "ar-SA-ZariyahNeural"),
-        "ja": ("ja-JP-KeitaNeural", "ja-JP-NanamiNeural"),
-        "ro": ("ro-RO-EmilNeural", "ro-RO-AlinaNeural"),
-        "sq": ("sq-AL-IlirNeural", "sq-AL-AnilaNeural"),
-        "uk": ("uk-UA-OstapNeural", "uk-UA-PolinaNeural")}
+# Voci di partenza, entrambe maschili (Roberto, chi fa le domande): clona.py poi dà a ognuna
+# il timbro della persona vera. Dove c'è una sola voce maschile standard la usano tutte e due.
+EDGE = {"en": ("en-GB-RyanNeural", "en-GB-ThomasNeural"),
+        "fr": ("fr-FR-HenriNeural", "fr-FR-YvesNeural"),
+        "es": ("es-ES-AlvaroNeural", "es-ES-AlvaroNeural"),
+        "ar": ("ar-SA-HamedNeural", "ar-SA-HamedNeural"),
+        "ja": ("ja-JP-KeitaNeural", "ja-JP-KeitaNeural"),
+        "ro": ("ro-RO-EmilNeural", "ro-RO-EmilNeural"),
+        "sq": ("sq-AL-IlirNeural", "sq-AL-IlirNeural"),
+        "uk": ("uk-UA-OstapNeural", "uk-UA-OstapNeural")}
 def leggi(percorso, sr=SR):
     raw = subprocess.run([FFMPEG, "-v", "error", "-i", str(percorso), "-ac", "1", "-ar", str(sr), "-f", "f32le", "-"],
                          capture_output=True, check=True).stdout
@@ -69,11 +71,11 @@ async def _edge(testo, voce, f, rate="+0%"):
 
 
 def sintesi_edge(battute, lingua, cartella):
-    uomo, donna = EDGE[lingua]
+    uomo, chiede = EDGE[lingua]
     clip = []
     for i, b in enumerate(battute):
         f = Path(cartella) / f"b{i:03d}.mp3"
-        voce = donna if b["domanda"] else uomo
+        voce = chiede if b["domanda"] else uomo
         fine_max = battute[i + 1]["inizio"] - 0.15 if i + 1 < len(battute) else 566.6
         spazio = max(0.5, fine_max - b["inizio"])
         rate = 0

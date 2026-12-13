@@ -74,7 +74,7 @@ Il montaggio si fa in FilmCraft (`montaggio/intervista-olio-corato.fcproj`, fuor
 
 1. `python strumenti/video/musica.py tappeto …` crea il tappeto musicale che si abbassa sotto le voci; `musica.py mix voce musica uscita` unisce voce e musica a -16 LUFS.
 2. `python strumenti/video/sottotitoli.py` divide le battute di `strumenti/video/testi/<lingua>.txt` (tempi in `tempi.json`) e scrive i `.vtt` in 9 lingue.
-3. `doppiaggio.py <lingua> voci.wav uscita.wav` crea la voce sintetica di ogni lingua (edge-tts, voci standard, **nessuna clonazione**), ogni battuta al suo tempo.
+3. `doppiaggio.py <lingua> voci.wav uscita.wav` crea la voce sintetica di ogni lingua con edge-tts (a Microsoft arriva solo il testo tradotto), ogni battuta al suo tempo. Poi `clona.py <cartella OpenVoice> <checkpoint converter> <lingue…>` dà alle battute il timbro di Roberto e dell'intervistatore, ricavato da `voci.wav`, e riscrive `voce-<lingua>.wav`. Gira sul computer con OpenVoice V2 (https://github.com/myshell-ai/OpenVoice, pesi `myshell-ai/OpenVoiceV2` su Hugging Face, cartella `converter`) in un ambiente Python con torch, librosa e soundfile. Dopo, `musica.py mix voce-<lingua>.wav musica.wav mix-<lingua>.wav` e `hls.py audio mix-<lingua>.wav <lingua>`.
 4. `titoli_coda.py` e `verticale.py` fanno i titoli di coda e la versione verticale per il telefono (le domande sopra, le parole chiave sotto).
 5. `hls.py video …`, `hls.py audio …`, `hls.py master` preparano i segmenti in `docs/video/hls/`.
 
@@ -90,7 +90,7 @@ Le descrizioni stanno in `strumenti/testi/<lingua>.json` (intervista > descr), c
 
 ### Doppiaggio con IA
 
-Autorizzato dall'intervistato (liberatoria). Voci sintetiche standard, non clonate. Sul sito, quando si sceglie una lingua doppiata, compare l'avviso "voce creata con intelligenza artificiale", come chiede il Regolamento europeo sull'IA (AI Act, art. 50). Il doppiaggio non sostituisce i sottotitoli: li affianca.
+Autorizzato da Roberto e da chi fa le domande, anche per la copia del timbro della voce. Il timbro è stato copiato solo sul computer, e nessun audio è stato mandato a servizi esterni. Sul sito, quando si sceglie una lingua doppiata, compare l'avviso "Tradotto con IA", come chiede il Regolamento europeo sull'IA (AI Act, art. 50). Il doppiaggio non sostituisce i sottotitoli: li affianca.
 
 ### Lingua dei segni (LIS)
 

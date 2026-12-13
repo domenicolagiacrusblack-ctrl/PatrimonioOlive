@@ -430,7 +430,7 @@
     "voce_label": "Voice language",
     "voce_orig": "Italian · original voice",
     "voce_sint": "synthetic voice",
-    "avviso": "This voice was created with an artificial intelligence program, starting from a translation of the original words. It is not the voice of the person interviewed.",
+    "avviso": "Translated with AI.",
     "modi": [
       [
         "Subtitles",

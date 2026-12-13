@@ -48,13 +48,15 @@ Decisioni di Dom: video v3 approvato; liberatoria ok (video, nome, voce IA); mus
 Fatto:
 - **Video**: musica «Lucky Acoustic» sotto tutto il video, più alta su titolo, capitoli e coda, circa 20 dB sotto la voce; titoli di coda veri (anche verticali, italiano e giapponese). Progetto FilmCraft salvato con la coda nuova.
 - **Sul sito il video è a segmenti (HLS)** in `docs/video/hls/`: orizzontale 1080p e 540p, verticale 1080×1920 e 540×960, il lettore sceglie da solo. Nessun file sopra i 5 MB.
-- **Voce in 9 lingue**: l'originale più 8 doppiaggi con voci sintetiche standard di edge-tts (Microsoft), una voce maschile per Roberto e una femminile per le domande, ogni battuta al suo tempo. **Niente clonazione della voce**: la prova con XTTS è stata bloccata dal sistema di sicurezza di Claude Code. L'avviso sul sito resta "non è la voce della persona intervistata", ed è vero.
+- **Voce in 9 lingue**: l'originale più 8 doppiaggi. Le frasi tradotte le legge edge-tts con voci maschili standard, poi `clona.py` (OpenVoice V2, sul computer) dà loro il timbro di Roberto e dell'intervistatore, con il loro consenso (rifatto il 13 dicembre mattina). Controllo in giapponese: somiglianza del timbro 0,82 con Roberto e 0,92 con l'intervistatore; Whisper ritrova il 96% del testo. L'avviso sul sito dice solo "Tradotto con IA".
 - **Sottotitoli in 9 lingue** e **trascrizione completa** nella pagina, con le domande, le risposte e l'audiodescrizione tra parentesi quadre; ogni paragrafo ha il pulsante per andare a quel punto del video.
 - **Giapponese**: tutto il sito, i sottotitoli e la voce; caratteri Noto JP ridotti a quelli usati (circa 730 KB).
 - **Foto dell'oggetto**: Roberto con la confezione di Oki (fotogramma del video, `docs/img/oki.jpg`).
 - Piè di pagina con curatori e ente; licenze separate: testi CC BY-NC-SA 4.0, video CC BY-SA 4.0. Contatto: segnalazioni su GitHub (nessuna email personale).
 - `noindex, nofollow` in ogni pagina: online, ma fuori dai risultati di Google.
 - `Per Roberto/olio-di-corato-intervista-giapponese-verticale.mp4`: copia verticale in giapponese con sottotitoli impressi e voce giapponese. Fuori da GitHub.
+
+- **Scorrimento a slide sbloccato** (13 dicembre): la home si fermava prima di "La Coratina in tre numeri" (lo spazio per la barra dei capitoli c'era anche dove la barra non c'è) e la pagina Coratina si fermava con la rotella sopra le schede gialle. Provato con frecce e rotella, in su e in giù, su tutte le pagine a slide in 5 lingue e 2 dimensioni dello schermo.
 
 Da controllare (Dom):
 - Frase incerta nella trascrizione italiana: "per conferirgli una maggiore sapidità, note più decise" (riga 88 di `strumenti/video/testi/it.txt`). Ascoltare il punto e correggere se serve, poi rilanciare `sottotitoli.py` e `genera.py`.
