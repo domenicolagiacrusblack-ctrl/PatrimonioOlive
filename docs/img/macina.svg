@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+  <title>Macina di pietra in un frantoio sotterraneo</title>
+  <defs>
+    <radialGradient id="lume" cx=".22" cy=".35" r=".75">
+      <stop offset="0" stop-color="#e8c98a"/>
+      <stop offset=".45" stop-color="#9c7a4c"/>
+      <stop offset="1" stop-color="#3a2b1c"/>
+    </radialGradient>
+    <linearGradient id="ruota" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#efe8d6"/>
+      <stop offset="1" stop-color="#a89d84"/>
+    </linearGradient>
+    <linearGradient id="pasta" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6b5a24"/>
+      <stop offset="1" stop-color="#3b3114"/>
+    </linearGradient>
+  </defs>
+  <!-- Volta scavata nella roccia, luce di una lucerna a sinistra -->
+  <rect width="640" height="520" fill="#2d2216"/>
+  <path d="M0 520 L0 170 C0 40 140 -10 320 -10 C500 -10 640 40 640 170 L640 520Z" fill="url(#lume)"/>
+  <path d="M40 520 L40 190 C40 80 160 36 320 36 C480 36 600 80 600 190 L600 520" fill="none" stroke="#2d2216" stroke-width="3" opacity=".35"/>
+  <g fill="#2d2216" opacity=".18">
+    <path d="M90 120 l40 -8 l6 22 l-40 8z"/><path d="M470 90 l50 6 l-4 24 l-50 -6z"/><path d="M520 210 l40 2 l0 24 l-40 -2z"/><path d="M60 260 l44 -2 l2 26 l-44 2z"/>
+  </g>
+  <!-- Lucerna -->
+  <g transform="translate(110 200)">
+    <ellipse cx="0" cy="-20" rx="38" ry="38" fill="#ffe7a8" opacity=".25"/>
+    <path d="M-6 -30 C-12 -16 -4 -8 0 -8 C4 -8 12 -16 6 -30 C3 -24 1 -36 0 -42 C-1 -36 -3 -24 -6 -30Z" fill="#ffd36b"/>
+    <path d="M-26 -4 C-20 8 18 8 26 -4 L34 -10 L26 -2 C20 12 -20 12 -26 -4Z" fill="#7a5a32"/>
+  </g>
+  <!-- Pavimento -->
+  <path d="M0 430 L640 430 L640 520 L0 520Z" fill="#4a3a26"/>
+  <!-- Vasca di pietra -->
+  <ellipse cx="320" cy="430" rx="250" ry="42" fill="#1f170e" opacity=".55"/>
+  <path d="M80 340 L80 400 C80 430 190 448 320 448 C450 448 560 430 560 400 L560 340Z" fill="#b5ab94"/>
+  <path d="M320 340 L560 340 L560 400 C560 430 450 448 320 448Z" fill="#958a72"/>
+  <ellipse cx="320" cy="340" rx="240" ry="46" fill="#ded6c2"/>
+  <ellipse cx="320" cy="342" rx="206" ry="34" fill="url(#pasta)"/>
+  <g fill="#8a7a35" opacity=".7"><ellipse cx="220" cy="340" rx="6" ry="3"/><ellipse cx="420" cy="346" rx="6" ry="3"/><ellipse cx="300" cy="352" rx="5" ry="2.5"/></g>
+  <!-- Albero centrale e asse di legno -->
+  <rect x="312" y="70" width="16" height="276" fill="#5a3f24"/>
+  <rect x="312" y="70" width="6" height="276" fill="#7a5a36"/>
+  <rect x="150" y="218" width="340" height="16" rx="3" fill="#6a4a2a"/>
+  <rect x="150" y="218" width="340" height="5" rx="2" fill="#8c6a42"/>
+  <!-- Due ruote di pietra -->
+  <g>
+    <ellipse cx="232" cy="248" rx="44" ry="104" fill="#7d735e"/>
+    <ellipse cx="220" cy="248" rx="44" ry="104" fill="url(#ruota)"/>
+    <ellipse cx="220" cy="248" rx="10" ry="22" fill="#6a4a2a"/>
+    <path d="M196 170 C190 220 190 280 198 330" fill="none" stroke="#cfc5ad" stroke-width="3" opacity=".7"/>
+  </g>
+  <g>
+    <ellipse cx="420" cy="248" rx="44" ry="104" fill="#7d735e"/>
+    <ellipse cx="408" cy="248" rx="44" ry="104" fill="url(#ruota)"/>
+    <ellipse cx="408" cy="248" rx="10" ry="22" fill="#6a4a2a"/>
+    <path d="M384 170 C378 220 378 280 386 330" fill="none" stroke="#cfc5ad" stroke-width="3" opacity=".7"/>
+  </g>
+  <!-- Fiscoli impilati a destra -->
+  <g transform="translate(560 470)">
+    <ellipse cx="0" cy="8" rx="56" ry="10" fill="#1f170e" opacity=".5"/>
+    <g fill="#8a6a3c" stroke="#5a4222" stroke-width="2">
+      <ellipse cx="0" cy="0" rx="48" ry="11"/><ellipse cx="0" cy="-12" rx="48" ry="11"/><ellipse cx="0" cy="-24" rx="48" ry="11"/><ellipse cx="0" cy="-36" rx="48" ry="11"/>
+    </g>
+    <ellipse cx="0" cy="-36" rx="22" ry="5" fill="#3b2b16"/>
+  </g>
+</svg>

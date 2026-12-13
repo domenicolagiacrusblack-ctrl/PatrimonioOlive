@@ -1,0 +1,661 @@
+{
+  "codice": "ro",
+  "dir": "ltr",
+  "ui": {
+    "sito": "Uleiul din Corato",
+    "salta": "Mergi la conținut",
+    "menu": "Meniu",
+    "menu_principale": "Meniul principal",
+    "lingua_scegli": "Limba",
+    "lettura": "Citire",
+    "lettura_lungo": "Cum vrei să citești?",
+    "ascolta": "Ascultă",
+    "ferma": "Oprește",
+    "grandezza": "Mărimea textului",
+    "piu_piccolo": "A− mai mic",
+    "piu_grande": "A+ mai mare",
+    "colori": "Culori",
+    "come_dispositivo": "Ca dispozitivul",
+    "chiaro": "Deschis",
+    "scuro": "Închis",
+    "contrasto": "Contrast",
+    "normale": "Normal",
+    "alto": "Ridicat",
+    "spazi": "Spații și mișcare",
+    "spazi_normali": "Spații normale",
+    "piu_spazio": "Mai mult spațiu",
+    "anim_si": "Animații da",
+    "anim_no": "Animații nu",
+    "ripristina": "Revino la început",
+    "nota_pannello": "Alegerile rămân pe acest dispozitiv, site-ul nu le primește. Esc închide.",
+    "msg_cambiata": "Setare schimbată:",
+    "msg_ripristinate": "Setări resetate și șterse de pe acest dispozitiv",
+    "msg_grande": "Text mai mare",
+    "msg_piccolo": "Text mai mic",
+    "msg_novoce": "Pe acest dispozitiv nu există o voce pentru această limbă. Poți folosi cititorul de ecran al sistemului.",
+    "continua": "Continuă parcursul",
+    "parole_pagina": "Cuvintele acestei pagini",
+    "piede_descr": "Un proiect de formare al Serviciului Civil Universal din Italia. Povestim uleiul din Corato prin vocea persoanelor care îl fac.",
+    "piede_tutti": "Pentru toată lumea",
+    "licenza": "Texte și ilustrații sub licența",
+    "nocookie": "Fără cookie-uri, fără statistici.",
+    "nav": {
+      "index": "Acasă",
+      "tradizione": "Tradiție",
+      "raccolta": "Recoltare",
+      "molitura": "Presa",
+      "coratina": "Coratina",
+      "intervista": "Interviu",
+      "glossario": "Cuvintele meseriei",
+      "accessibilita": "Accesibilitate",
+      "privacy": "Confidențialitate"
+    },
+    "semplice": "În cuvinte simple",
+    "foto": "Foto",
+    "licenza_video": "Video sub licența",
+    "a_cura": "Realizat de",
+    "progetto_di": "Un proiect al",
+    "segnala": "Semnalează o problemă pe GitHub"
+  },
+  "index": {
+    "titolo": "Acasă",
+    "h1": "Uleiul din Corato",
+    "descrizione": "Cum se culeg măslinele și cum se face uleiul în Corato, în Apulia, Italia. Cu un interviu video subtitrat în nouă limbi.",
+    "luogo": "Corato, provincia Bari, Italia",
+    "attacco": "Toamna, când treci pe lângă o presă de ulei, simți mirosul uleiului nou: iarbă tăiată, anghinare, puțin piper. Acest site povestește de unde vine.",
+    "alt": "Ilustrație: o ramură de măslin cu frunze verzi și argintii și măsline alungite, unele verzi, altele mov închis.",
+    "bott_video": "Vezi interviul",
+    "cifre_h2": "Coratina în trei cifre",
+    "cifre_intro": "Coratina s-a născut aici. Astăzi este soiul de măslin cel mai cultivat din Apulia.",
+    "cifre": [
+      [
+        "70.000",
+        "de hectare de Coratina în Apulia, aproape toate în provincia Bari",
+        "aprox. · Città dell'Olio"
+      ],
+      [
+        "20-23 kg",
+        "de ulei din 100 kg de măsline: un randament mare",
+        "Consiliul Oleicol Internațional"
+      ],
+      [
+        "Noiembrie",
+        "a doua jumătate este cea mai bună perioadă pentru recoltare",
+        "Universitatea din Bari"
+      ]
+    ],
+    "perc_h2": "De la copac la ulei",
+    "capitoli": {
+      "tradizione": "Măslinii seculari, familiile, uleiul care trebuie să ajungă tot anul.",
+      "raccolta": "Plase, prăjini și mâini înghețate în noiembrie.",
+      "molitura": "De la piatra de moară la presa de astăzi.",
+      "coratina": "De ce uleiul ei înțeapă și ce decide Europa.",
+      "intervista": "O persoană din Corato povestește despre recoltă, presă și un obiect de familie."
+    }
+  },
+  "tradizione": {
+    "titolo": "Tradiția",
+    "descrizione": "Măslinii seculari, familiile și presele din Corato: tradiția uleiului povestită simplu.",
+    "attacco": "Ieșind din Corato, aproape în orice direcție, mergi printre măslini.",
+    "alt": "Ilustrație: un măslin secular cu trunchiul lat, gol pe dinăuntru și răsucit, pe pământ roșu.",
+    "breve": [
+      "La Corato se cultivă măslini de secole.",
+      "Unii copaci au sute de ani.",
+      "Recoltatul era munca întregii familii.",
+      "Uleiul casei se ținea în vase mari și trebuia să ajungă un an."
+    ],
+    "capitoli": [
+      "Orașul",
+      "Copacii",
+      "Uleiul în casă",
+      "Presele"
+    ],
+    "s0_frase": "Un oraș între mare și <mark>Murgia</mark>.",
+    "s0_righe": [
+      [
+        "Unde",
+        "În interiorul provinciei Bari"
+      ],
+      [
+        "Între",
+        "Marea Adriatică și platoul Murgia"
+      ],
+      [
+        "Face parte din",
+        "Asociația națională a Orașelor Uleiului"
+      ],
+      [
+        "Livezile",
+        "Trec din generație în generație, împărțite la fiecare moștenire"
+      ]
+    ],
+    "s1_frase": "Trunchiuri uriașe, scobite, <mark>răsucite</mark>.",
+    "s1_sotto": "Între Andria, Barletta, Canosa și Corato mai sunt măslini izolați, adesea pe marginea drumurilor vechi. Arată cum era câmpia acum câteva secole.",
+    "s2_frase": "Uleiul casei trebuia să ajungă <mark>tot anul</mark>.",
+    "s2_righe": [
+      [
+        "Pentru",
+        "Gătit, asezonat și, demult, aprins lămpile"
+      ],
+      [
+        "Unde",
+        "La întuneric și la răcoare"
+      ],
+      [
+        "În ce",
+        "Vase mari de lut smălțuit: capase"
+      ]
+    ],
+    "s3_frase": "Ieri sub pământ, azi la <mark>câmp</mark>.",
+    "s3_righe": [
+      [
+        "Ieri",
+        "Săpate sub nivelul străzii"
+      ],
+      [
+        "De ce",
+        "Mai mult loc și temperatură constantă: uleiul nu trebuie să înghețe sau să se încălzească"
+      ],
+      [
+        "Azi",
+        "La câmp sau în zonele meșteșugărești, cu mașini moderne"
+      ]
+    ]
+  },
+  "raccolta": {
+    "titolo": "Recoltarea",
+    "descrizione": "Când și cum se culeg măslinele la Corato: cu mâna, cu prăjini, cu mașini.",
+    "attacco": "În zori se întind plasele. Până seara, lăzile trebuie să fie deja la presă.",
+    "alt": "Ilustrație: livadă de măslini cu o plasă verde întinsă sub copac și o ladă plină cu măsline.",
+    "breve": [
+      "Măslinele se culeg toamna, între octombrie și decembrie.",
+      "Sub copaci se întind plase.",
+      "Măslinele se dau jos cu mâna, cu bețe sau cu mașini.",
+      "Apoi ajung repede la presă, cel mai bine în aceeași zi."
+    ],
+    "quando_h2": "Când",
+    "mesi": [
+      "Sep",
+      "Oct",
+      "Noi",
+      "Dec",
+      "Ian"
+    ],
+    "mesi_aria": "Lunile de recoltă: noiembrie este cea mai bună lună, octombrie și decembrie sunt bune.",
+    "mesi_nota": "Cu galben, perioada cea mai bună pentru Coratina.",
+    "come_h2": "Cum se culege",
+    "passi": [
+      [
+        "Plasele",
+        "Se întind sub coroană, ca măslinele să nu se piardă și să nu se murdărească de pământ."
+      ],
+      [
+        "Cu mâna",
+        "Odinioară se culegeau ramură cu ramură, sau se băteau ramurile cu prăjini lungi."
+      ],
+      [
+        "Cu mașini",
+        "Astăzi piepteni cu motor scutură ramurile. În câmpurile mari, un clește pe tractor face trunchiul să vibreze."
+      ],
+      [
+        "În lăzi",
+        "Se scot frunzele și crenguțele. Lăzile lasă aerul să treacă: în saci închiși măslinele fermentează."
+      ],
+      [
+        "La presă",
+        "În câteva ore, cel mult o zi sau două. Cu cât se așteaptă mai mult, cu atât uleiul e mai prost."
+      ]
+    ],
+    "chi_h2": "Cine culegea",
+    "numero": "Noiembrie",
+    "sotto": "a doua jumătate: cea mai bună perioadă pentru Coratina, după Universitatea din Bari.",
+    "s0_righe": [
+      [
+        "Se numește",
+        "Campania uleiului: din octombrie până în decembrie"
+      ],
+      [
+        "Mai devreme",
+        "Ulei mai verde și mai puternic"
+      ],
+      [
+        "Mai târziu",
+        "Mai mult ulei, mai dulce, dar se păstrează mai greu"
+      ],
+      [
+        "Ziua potrivită",
+        "Fiecare familie are părerea ei"
+      ]
+    ],
+    "s2_frase": "O muncă lentă, a <mark>întregii familii</mark>.",
+    "s2_righe": [
+      [
+        "Cine",
+        "Familia și oameni plătiți cu ziua, adesea femei"
+      ],
+      [
+        "Și",
+        "Copiii, pentru măslinele căzute în afara plaselor"
+      ],
+      [
+        "Azi",
+        "Ajung câțiva oameni și câteva mașini"
+      ]
+    ],
+    "passi_frase": "De la pom la presă în <mark>cinci pași</mark>."
+  },
+  "molitura": {
+    "titolo": "La presă",
+    "descrizione": "Etapele presei de ulei, odinioară cu pietre de moară, astăzi cu mașini care lucrează continuu.",
+    "attacco": "În noiembrie, într-o presă de ulei, miroase a iarbă tăiată și zgomotul nu se oprește niciodată.",
+    "alt": "Ilustrație: două roți mari de piatră într-un bazin plin cu pastă de măsline, într-o presă săpată în stâncă, luminată de o lampă cu ulei.",
+    "breve": [
+      "Măslinele se spală și se zdrobesc. Devin o pastă.",
+      "Pasta se amestecă încet.",
+      "Apoi uleiul se separă de apă și de bucățile de măslină.",
+      "Odinioară erau pietre de moară. Astăzi sunt mașini."
+    ],
+    "fasi_h2": "Șase pași, de la măslină la ulei",
+    "fasi": [
+      [
+        "Curățarea",
+        "Un ventilator scoate frunzele, apoi măslinele se spală cu apă."
+      ],
+      [
+        "Zdrobirea",
+        "Măslinele se zdrobesc cu sâmbure cu tot. Iese o pastă închisă la culoare."
+      ],
+      [
+        "Malaxarea",
+        "Pasta se învârte încet cam o jumătate de oră. Picăturile de ulei se unesc."
+      ],
+      [
+        "Extracția",
+        "Lichidul, ulei și apă, se separă de partea solidă: turtele de măsline."
+      ],
+      [
+        "Separarea",
+        "Uleiul se separă de apă."
+      ],
+      [
+        "Păstrarea",
+        "Recipiente închise, la întuneric și la răcoare."
+      ]
+    ],
+    "tab_caption": "Presa, ieri și azi",
+    "tab_head": [
+      "Etapa",
+      "Ieri",
+      "Azi"
+    ],
+    "tab_righe": [
+      [
+        "Zdrobirea",
+        "Pietre mari de moară care se învârt într-un bazin, trase de animale, apoi de motoare",
+        "Zdrobitoare de metal, cu ciocane sau cu discuri"
+      ],
+      [
+        "Extracția",
+        "Pasta se întinde pe fiscoli, discuri din fibră stivuite sub o presă",
+        "Decantorul, o centrifugă care se rotește foarte repede"
+      ],
+      [
+        "Separarea",
+        "Se lasă să se odihnească: uleiul e mai ușor și se ridică la suprafață",
+        "Un separator centrifugal, în câteva secunde"
+      ],
+      [
+        "Program",
+        "Ture de zi și de noapte tot sezonul",
+        "Ciclu continuu: măslinele intră pe o parte, uleiul iese pe cealaltă"
+      ]
+    ],
+    "nuovo_h2": "Uleiul nou",
+    "capitoli": [
+      "Etapele",
+      "Ieri și azi",
+      "Uleiul nou"
+    ],
+    "nuovo_frase": "Proaspăt făcut este tulbure, verde și <mark>înțeapă în gât</mark>.",
+    "nuovo_righe": [
+      [
+        "Nu e un defect",
+        "Sunt polifenolii: protejează uleiul și sunt buni pentru sănătate"
+      ],
+      [
+        "Prima gustare",
+        "Pe o felie de pâine prăjită"
+      ]
+    ]
+  },
+  "coratina": {
+    "titolo": "Coratina",
+    "descrizione": "Soiul Coratina: origine, caracteristici și discuția europeană din 2026 despre steroli.",
+    "attacco": "Măslina care poartă numele orașului.",
+    "alt": "Ilustrație: o ramură de măslin cu frunze verzi și argintii și măsline alungite, unele verzi, altele mov închis.",
+    "breve": [
+      "Coratina este un tip de măslină. Numele vine de la Corato.",
+      "Este măslina cea mai cultivată în Apulia.",
+      "Uleiul ei este amar și iute. Este o calitate.",
+      "În 2026 există o problemă cu o regulă europeană. O explicăm mai jos."
+    ],
+    "tempo": [
+      [
+        "Iulie 2026",
+        "Consiliul Oleicol acceptă 800 pentru Coratina."
+      ],
+      [
+        "Toamna 2026",
+        "Europa face excepția pentru alte două soiuri. Nu și pentru ea."
+      ],
+      [
+        "Noiembrie 2026",
+        "Comisia Europeană începe procedura pentru a o adăuga."
+      ],
+      [
+        "Aprilie 2027",
+        "Decizie așteptată."
+      ]
+    ],
+    "conclusione": "Regula protejează pe oricine cumpără. Fără o excepție, ar lovi tocmai un <mark>ulei autentic</mark>.",
+    "capitoli": [
+      "De unde vine",
+      "De ce înțeapă",
+      "Știrile"
+    ],
+    "in_pagina": "Pe această pagină",
+    "righe": [
+      [
+        "Unde se cultivă",
+        "Aproape toată în provincia Bari"
+      ],
+      [
+        "Alte nume",
+        "Cima di Corato, Racemo di Corato"
+      ],
+      [
+        "Poate provine din",
+        "Frantoio și Lezze, alte două soiuri"
+      ],
+      [
+        "Se cultivă și în",
+        "America de Sud, California, Australia"
+      ]
+    ],
+    "frase": "Uleiul ei este <mark>amar și iute</mark>. Este o calitate.",
+    "resa": [
+      "20-23 kg",
+      "de ulei din 100 kg de măsline. Pomul este robust și produce mult."
+    ],
+    "ettari": [
+      "70.000",
+      "de hectare în Apulia. Este măslina cea mai cultivată din regiune."
+    ],
+    "righe2": [
+      [
+        "Motivul",
+        "Polifenolii: uleiul de Coratina e printre cele mai bogate"
+      ],
+      [
+        "Aromă",
+        "Anghinare, iarbă proaspăt tăiată"
+      ],
+      [
+        "În plus",
+        "Se păstrează mai mult"
+      ]
+    ],
+    "mese": "decembrie 2026",
+    "notizie_frase": "Un ulei autentic care poate părea <mark>în afara regulilor</mark>.",
+    "confronto": [
+      "de steroli: minimul legal pentru un ulei extravirgin.",
+      "limita pe care Consiliul Oleicol Internațional o acceptă pentru Coratina, care în mod natural are mai puțini."
+    ],
+    "steroli": [
+      "Ce sunt sterolii",
+      "Substanțe naturale din ulei. Măsurarea lor arată dacă uleiul de măsline a fost amestecat cu alte uleiuri."
+    ],
+    "resa_aria": "Cât ulei dă"
+  },
+  "intervista": {
+    "titolo": "Interviul",
+    "descrizione": "Interviu video cu Roberto D'Introno din Corato despre ulei, cu subtitrări în nouă limbi, voci sintetice și transcriere completă.",
+    "attacco": "Roberto D'Introno povestește despre cules, presă și Coratina. Zece minute, cu propria voce.",
+    "alt": "Ilustrație: soarele jos deasupra unei livezi de măslini.",
+    "video_h2": "Video-ul",
+    "video_desc": "Interviu cu o persoană din Corato despre culesul măslinelor și despre presă. Sub video este transcrierea completă, cu descrierea imaginilor.",
+    "descrizioni": "Audiodescriere (italiană)",
+    "fallback": "Browserul nu poate afișa video-ul. Poți citi transcrierea de mai jos.",
+    "scarica": "Descarcă video-ul",
+    "voce_label": "Limba vocii",
+    "voce_orig": "Italiană · vocea originală",
+    "voce_sint": "voce sintetică",
+    "avviso": "Această voce a fost creată cu un program de inteligență artificială, pornind de la traducerea cuvintelor originale. Nu este vocea persoanei intervievate.",
+    "modi": [
+      [
+        "Subtitrări",
+        "Butonul CC din player. În italiană arată și sunetele: zgomote, râsete, muzică."
+      ],
+      [
+        "Nouă limbi",
+        "Italiană, engleză, franceză, spaniolă, arabă, română, albaneză, ucraineană, japoneză. În celelalte limbi există și o voce sintetică."
+      ],
+      [
+        "Transcriere",
+        "Mai jos, cu descrierea a ce se vede. Funcționează cu afișajul braille."
+      ]
+    ],
+    "trasc_h2": "Transcriere",
+    "segui": "Derulează textul odată cu video-ul",
+    "vai": "Mergi la minutul {t} din video",
+    "chi_volontaria": "Voluntară",
+    "chi_intervistato": "Roberto",
+    "ogg_h2": "Obiectul: Oki",
+    "ogg_p": "Roberto D'Introno are 38 de ani și este programator. Culege măsline pe terenurile familiei de la șase ani. Ca obiect a adus Oki, un analgezic: după el, e singurul lucru care te ajută să suporți durerile culesului.",
+    "ogg_alt": "Roberto, așezat în fața unui zid de piatră deschisă la culoare, zâmbește și arată spre cameră o cutie de Oki.",
+    "descr": {
+      "apertura": "Titlu pe fond verde închis: L'olio di Corato (Uleiul din Corato). Corato, provincia Bari.",
+      "ritratto": "Roberto stă pe un scaun în fața unui zid de piatră deschisă la culoare, cu mâinile sprijinite pe un baston. Lângă el e o ladă pentru măsline.",
+      "scritte": "Pe ecran apar întrebările scrise și câteva cuvinte-cheie evidențiate cu galben.",
+      "cap_raccolta": "Titlul capitolului: Culesul.",
+      "cap_frantoio": "Titlul capitolului: Presa de ulei.",
+      "cap_coratina": "Titlul capitolului: Coratina.",
+      "controluce": "Un măslin bătrân, cu soarele printre frunze.",
+      "ramo": "O ramură de măslin plină de măsline.",
+      "reti": "Într-o livadă, câteva persoane scutură ramurile; măslinele cad pe plasele întinse pe jos.",
+      "drone": "Livezi de măslini văzute de sus, în rânduri ordonate.",
+      "vento": "Un măslin mișcat de vânt.",
+      "gramola": "Într-o presă, pasta de măsline se învârte încet într-o cuvă de oțel.",
+      "bottiglia": "Ulei verde turnat dintr-o sticlă.",
+      "pane": "Ulei turnat pe o felie de pâine.",
+      "oki": "Roberto arată spre cameră o cutie de Oki și zâmbește.",
+      "coda": "Genericul de final.",
+      "chiusura": "Sigla, o picătură de ulei verde și albă, și titlul L'olio di Corato."
+    }
+  },
+  "glossario": {
+    "titolo": "Cuvintele meseriei",
+    "descrizione": "Cuvintele uleiului și ale presei explicate simplu.",
+    "attacco": "Cuvintele uleiului explicate simplu, în ordine alfabetică.",
+    "alt": "Ilustrație: o ramură de măslin cu măsline.",
+    "in_italiano": "În italiană",
+    "voci": {
+      "agevolatore": [
+        "Pieptene vibrator",
+        "Unealtă cu motor, cu piepteni în vârful unei prăjini. Scutură ramurile și face măslinele să cadă."
+      ],
+      "bacchiatura": [
+        "Baterea",
+        "Culesul măslinelor prin baterea ramurilor cu bețe lungi, prăjinile."
+      ],
+      "brucatura": [
+        "Culesul cu mâna",
+        "Culesul măslinelor cu mâna, desprinzându-le de pe ramură una câte una."
+      ],
+      "campagna-olearia": [
+        "Campania uleiului",
+        "Perioada din an în care se culeg măslinele și se face uleiul. Cam din octombrie până în ianuarie."
+      ],
+      "capasa": [
+        "Capasa",
+        "Vas mare de lut smălțuit. În Apulia se folosea pentru a păstra uleiul în casă."
+      ],
+      "coi": [
+        "COI",
+        "Consiliul Oleicol Internațional: organizația țărilor care produc ulei de măsline. Stabilește regulile comune de calitate."
+      ],
+      "coratina": [
+        "Coratina",
+        "Soi de măslin care își ia numele de la Corato. Este cel mai cultivat în Apulia."
+      ],
+      "cultivar": [
+        "Cultivar",
+        "Soi al unei plante cultivate. Coratina, Ogliarola și Leccino sunt cultivaruri de măslin."
+      ],
+      "decanter": [
+        "Decantor",
+        "Mașină din presa modernă. Se rotește foarte repede și separă uleiul de pasta de măsline."
+      ],
+      "extravergine": [
+        "Extravirgin",
+        "Uleiul de măsline de cea mai bună calitate. Se face doar prin presarea măslinelor, fără substanțe chimice, și trebuie să treacă analize și degustări."
+      ],
+      "fiscolo": [
+        "Fiscolo",
+        "Disc din fibră împletită. În presele vechi, pasta de măsline se întindea pe aceste discuri, apoi se presa."
+      ],
+      "frangitura": [
+        "Zdrobirea",
+        "Etapa în care măslinele sunt zdrobite și devin o pastă."
+      ],
+      "frantoio": [
+        "Presa de ulei",
+        "Locul, și totodată mașina, unde măslinele devin ulei."
+      ],
+      "gramolatura": [
+        "Malaxarea",
+        "Pasta de măsline se învârte încet într-un bazin, ca picăturile de ulei să se unească."
+      ],
+      "molitura": [
+        "Măcinarea",
+        "Toată munca de la presă: de la măsline la ulei."
+      ],
+      "monovarietale": [
+        "Monosoi",
+        "Ulei făcut dintr-un singur tip de măslină, de exemplu doar Coratina."
+      ],
+      "pertica": [
+        "Prăjină",
+        "Băț lung, de lemn sau de trestie, pentru a bate ramurile."
+      ],
+      "polifenoli": [
+        "Polifenoli",
+        "Substanțe naturale din măsline. Dau uleiului gustul amar și iute. Protejează uleiul și sunt bune pentru sănătate."
+      ],
+      "sansa": [
+        "Turte de măsline",
+        "Ce rămâne din măsline după ce se scoate uleiul: coajă, pulpă și sâmbure."
+      ],
+      "scuotitore": [
+        "Scuturător de trunchi",
+        "Mașină prinsă de tractor. Apucă trunchiul și îl face să vibreze: măslinele cad toate odată."
+      ],
+      "steroli": [
+        "Steroli",
+        "Substanțe naturale din uleiuri. Se măsoară pentru a afla dacă uleiul de măsline a fost amestecat cu alte uleiuri."
+      ]
+    }
+  },
+  "accessibilita": {
+    "titolo": "Accesibilitate",
+    "descrizione": "Ce am făcut ca toată lumea să poată folosi site-ul și cum ne poți semnala o problemă.",
+    "attacco": "Am încercat să facem un site pe care să-l poată folosi toată lumea. Aici explicăm cum și ce mai lipsește.",
+    "alt": "Ilustrație: un măslin secular.",
+    "come_h2": "Cum folosești site-ul",
+    "passi": [
+      [
+        "Cu tastatura",
+        "Tab ca să mergi înainte, Shift+Tab ca să te întorci. Primul link te duce direct la conținut."
+      ],
+      [
+        "Cu un cititor de ecran",
+        "NVDA, JAWS, VoiceOver, TalkBack. Titluri în ordine, imagini descrise."
+      ],
+      [
+        "Citire",
+        "Text mai mare, culori deschise sau închise, contrast ridicat, mai mult spațiu, fără animații."
+      ],
+      [
+        "Ascultă",
+        "Folosește vocea deja instalată pe dispozitiv. Textul nu este trimis nimănui."
+      ],
+      [
+        "Limba",
+        "Tot site-ul este în nouă limbi. Alege-o pe a ta de la globul de sus."
+      ]
+    ],
+    "regole_h2": "Ce am urmat",
+    "regole_p": [
+      "Ghidurile internaționale WCAG 2.2 la nivelul AA și ghidurile italiene AgID privind accesibilitatea. Culori verificate pentru contrast, nicio informație dată doar prin culoare, text care poate fi mărit până la 200% fără să se piardă nimic, fără pâlpâiri.",
+      "Fontul textului este Atkinson Hyperlegible, creat de Braille Institute pentru persoanele care văd slab: literele ușor de confundat, ca b și d sau I și l, au forme diferite."
+    ],
+    "video_h2": "Video-ul",
+    "video_p": "Subtitrări în italiană cu sunetele pentru persoanele surde, subtitrări și voci sintetice în alte opt limbi, transcriere completă cu descrierea imaginilor. Video-ul nu pornește singur. Pe telefon, video-ul este vertical.",
+    "manca_h2": "Ce lipsește",
+    "manca_p": "Traducerile site-ului trebuie încă recitite de persoane de limbă maternă.",
+    "problema_h2": "Ceva nu merge?",
+    "problema_p": "Spune-ne și vom încerca să rezolvăm.",
+    "controllo": "Ultima verificare: decembrie 2026."
+  },
+  "privacy": {
+    "titolo": "Confidențialitate",
+    "descrizione": "Acest site nu folosește cookie-uri, nici statistici și nu încarcă nimic de pe alte site-uri.",
+    "attacco": "Acest site nu colectează date despre persoanele care îl vizitează.",
+    "alt": "Ilustrație: un măslin secular.",
+    "sezioni": [
+      [
+        "Ce rămâne pe dispozitivul tău",
+        [
+          "Dacă folosești panoul Citire, browserul îți ține minte alegerile (de exemplu textul mare) într-un mic spațiu de pe dispozitivul tău, numit localStorage. Noi nu le vedem și nu ajung la nimeni. Le ștergi cu „Revino la început” sau ștergând datele site-ului din browser."
+        ]
+      ],
+      [
+        "Cine găzduiește site-ul",
+        [
+          "Site-ul este găzduit pe GitHub Pages, un serviciu al GitHub Inc. Ca orice server, GitHub poate înregistra adresa IP a persoanelor care vizitează site-ul din motive de securitate. Noi nu avem acces la aceste date. Regulile GitHub sunt în <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" hreflang=\"en\">declarația sa de confidențialitate</a>."
+        ]
+      ],
+      [
+        "Persoanele din video",
+        [
+          "Cine apare în video și în fotografii a semnat un acord și știe unde vor fi publicate. Ne poate cere oricând să corectăm sau să scoatem contribuția sa."
+        ]
+      ],
+      [
+        "Traducerea automată a browserului",
+        [
+          "Site-ul este deja tradus în nouă limbi. Dacă folosești în schimb traducerea automată din Chrome, Edge sau Safari, textul paginii este trimis la serverele Google, Microsoft sau Apple: este o funcție a browserului, nu a site-ului."
+        ]
+      ]
+    ],
+    "crediti_h2": "De unde vin fotografiile",
+    "crediti_p": "Fotografiile care nu sunt ale noastre vin de pe Wikimedia Commons și au licențe libere. Doar le-am redimensionat și decupat. Sunt salvate pe acest site: când le vezi, nu te conectezi la niciun alt serviciu.",
+    "chi_h2": "Cine se ocupă de proiect",
+    "chi_p": "Site-ul este realizat de {nomi}, în cadrul unui proiect al {ente}. Pentru corecturi sau cereri se poate deschide o semnalare publică pe GitHub, fără să ne trimiteți date personale.",
+    "crediti_video_h3": "În video",
+    "altri_pexels": "alte clipuri de pe Pexels",
+    "musica": "muzică"
+  },
+  "foto_alt": {
+    "frantoio-ipogeo": "O presă de ulei săpată în stâncă: un bazin de piatră cu piatra de moară, o altă piatră sprijinită de perete și o scară care urcă spre lumină.",
+    "coratina-canosa": "Măslini Coratina cu trunchiuri groase și răsucite, pe un câmp de pământ roșu proaspăt arat, sub un cer albastru.",
+    "coratina-maturazione": "Rămurele de Coratina pe un caiet cu pătrățele: măsline verde deschis, verzi și mov închis, la diferite grade de coacere.",
+    "raccolta-reti": "Un bărbat, cu spatele, scutură ramurile cu un pieptene electric cu baterie; sub măslin sunt întinse plase verzi și galbene.",
+    "uliveto-muretto": "O livadă de măslini din Apulia în spatele unui zid de piatră uscată: trunchiuri bătrâne și răsucite, pământ lucrat și, în fund, un fir de fum.",
+    "uliveto-luce": "Măslini seculari cu trunchiuri late și goale pe dinăuntru; soarele jos luminează pământul dintre copaci.",
+    "mani-cassetta": "Două mâini răstoarnă măsline negre și frunze dintr-o ladă verde pe o plasă întinsă pe pământ.",
+    "frantoio-moderno": "O presă de ulei modernă: un șir lung de decantoare albe și albastre din oțel, legate prin țevi, într-o hală curată și luminoasă.",
+    "olio-beccuccio": "Ulei abia extras, galben și verde, care curge dintr-un cioc de oțel într-un recipient.",
+    "olio-nuovo": "Un fir de ulei verde aprins care iese din țeava separatorului și cade într-un bazin de oțel."
+  }
+}

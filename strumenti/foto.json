@@ -1,0 +1,137 @@
+{
+  "foto": {
+    "frantoio-ipogeo": {
+      "file": "frantoio-ipogeo.jpg",
+      "w": 1400,
+      "h": 914,
+      "ritaglio": "pos-macina",
+      "titolo": "Frantoio Ipogeo",
+      "autore": "Sergio Limongelli",
+      "licenza": "CC BY-SA 2.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=36470016",
+      "usata": false,
+      "lingua_titolo": "it"
+    },
+    "coratina-canosa": {
+      "file": "coratina-canosa.jpg",
+      "w": 1400,
+      "h": 933,
+      "ritaglio": "",
+      "titolo": "Albero di Coratina a di Canosa di Puglia, Italia",
+      "autore": "Uberverti",
+      "licenza": "CC BY-SA 4.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=134922838",
+      "usata": true,
+      "lingua_titolo": "it"
+    },
+    "coratina-maturazione": {
+      "file": "coratina-maturazione.jpg",
+      "w": 1400,
+      "h": 1400,
+      "ritaglio": "",
+      "titolo": "Coratina at different stages of ripening",
+      "autore": "MerchantAdventurer",
+      "licenza": "CC BY-SA 4.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=61663347",
+      "usata": true
+    },
+    "raccolta-reti": {
+      "file": "raccolta-reti.jpg",
+      "w": 1400,
+      "h": 933,
+      "ritaglio": "",
+      "titolo": "Raccolta olive con abbacchiatore elettrico a batteria",
+      "autore": "PROPOLI87",
+      "licenza": "CC BY-SA 4.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=83459074",
+      "usata": true,
+      "lingua_titolo": "it"
+    },
+    "uliveto-muretto": {
+      "file": "uliveto-muretto.jpg",
+      "w": 1400,
+      "h": 933,
+      "ritaglio": "",
+      "titolo": "Olive Groves in Puglia Countryside - panoramio",
+      "autore": "Patrick Nouhailler",
+      "licenza": "CC BY-SA 3.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=54524493",
+      "usata": true
+    },
+    "uliveto-luce": {
+      "file": "uliveto-luce.jpg",
+      "w": 1400,
+      "h": 933,
+      "ritaglio": "",
+      "titolo": "Olive Groves in Puglia Countryside - panoramio (1)",
+      "autore": "Patrick Nouhailler",
+      "licenza": "CC BY-SA 3.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=54524501",
+      "usata": false
+    },
+    "mani-cassetta": {
+      "file": "mani-cassetta.jpg",
+      "w": 1400,
+      "h": 933,
+      "ritaglio": "",
+      "titolo": "Tradizioni familiari Raccolta olive wlk olive in cassetta",
+      "autore": "Anna.Massini",
+      "licenza": "CC BY-SA 4.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=145008777",
+      "usata": true,
+      "lingua_titolo": "it"
+    },
+    "frantoio-moderno": {
+      "file": "frantoio-moderno.jpg",
+      "w": 1400,
+      "h": 684,
+      "ritaglio": "",
+      "titolo": "Modern olive oil mill",
+      "autore": "Amenduni",
+      "licenza": "CC BY-SA 4.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=124784119",
+      "usata": true,
+      "lingua_titolo": "en"
+    },
+    "olio-beccuccio": {
+      "file": "olio-beccuccio.jpg",
+      "w": 1400,
+      "h": 933,
+      "ritaglio": "",
+      "titolo": "Fresh olive oil coming out of the mill",
+      "autore": "CorovitaDenizSen",
+      "licenza": "CC BY-SA 4.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=195617853",
+      "usata": true,
+      "lingua_titolo": "en"
+    },
+    "olio-nuovo": {
+      "file": "olio-nuovo.jpg",
+      "w": 1400,
+      "h": 933,
+      "ritaglio": "",
+      "titolo": "Toscana (Italy) Olio in uscita dal frantoio",
+      "autore": "PROPOLI87",
+      "licenza": "CC BY-SA 4.0",
+      "url_licenza": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "pagina": "https://commons.wikimedia.org/w/index.php?curid=128816990",
+      "usata": true,
+      "lingua_titolo": "it"
+    }
+  },
+  "pagine": {
+    "tradizione": "mani-cassetta",
+    "raccolta": "raccolta-reti",
+    "molitura": "frantoio-moderno",
+    "coratina": "coratina-canosa"
+  }
+}

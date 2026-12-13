@@ -1,0 +1,661 @@
+{
+  "codice": "sq",
+  "dir": "ltr",
+  "ui": {
+    "sito": "Vaji i Coratos",
+    "salta": "Shko te përmbajtja",
+    "menu": "Menu",
+    "menu_principale": "Menuja kryesore",
+    "lingua_scegli": "Gjuha",
+    "lettura": "Leximi",
+    "lettura_lungo": "Si dëshiron të lexosh?",
+    "ascolta": "Dëgjo",
+    "ferma": "Ndalo",
+    "grandezza": "Madhësia e tekstit",
+    "piu_piccolo": "A− më i vogël",
+    "piu_grande": "A+ më i madh",
+    "colori": "Ngjyrat",
+    "come_dispositivo": "Si pajisja",
+    "chiaro": "E çelët",
+    "scuro": "E errët",
+    "contrasto": "Kontrasti",
+    "normale": "Normal",
+    "alto": "I lartë",
+    "spazi": "Hapësira dhe lëvizje",
+    "spazi_normali": "Hapësira normale",
+    "piu_spazio": "Më shumë hapësirë",
+    "anim_si": "Animacione po",
+    "anim_no": "Animacione jo",
+    "ripristina": "Kthehu si më parë",
+    "nota_pannello": "Zgjedhjet mbeten në këtë pajisje, faqja nuk i merr. Esc mbyll.",
+    "msg_cambiata": "Cilësimi u ndryshua:",
+    "msg_ripristinate": "Cilësimet u rikthyen dhe u fshinë nga kjo pajisje",
+    "msg_grande": "Tekst më i madh",
+    "msg_piccolo": "Tekst më i vogël",
+    "msg_novoce": "Në këtë pajisje nuk ka zë për këtë gjuhë. Mund të përdorësh lexuesin e ekranit të sistemit.",
+    "continua": "Vazhdo rrugëtimin",
+    "parole_pagina": "Fjalët e kësaj faqeje",
+    "piede_descr": "Një projekt formimi i Shërbimit Civil Universal në Itali. Tregojmë vajin e Coratos me zërin e atyre që e bëjnë.",
+    "piede_tutti": "Për këdo",
+    "licenza": "Tekste dhe ilustrime me licencë",
+    "nocookie": "Pa cookies, pa statistika.",
+    "nav": {
+      "index": "Fillimi",
+      "tradizione": "Tradita",
+      "raccolta": "Vjelja",
+      "molitura": "Fabrika",
+      "coratina": "Coratina",
+      "intervista": "Intervista",
+      "glossario": "Fjalët e zanatit",
+      "accessibilita": "Aksesueshmëria",
+      "privacy": "Privatësia"
+    },
+    "semplice": "Me fjalë të thjeshta",
+    "foto": "Foto",
+    "licenza_video": "Video me licencë",
+    "a_cura": "Përgatitur nga",
+    "progetto_di": "Projekt i",
+    "segnala": "Raporto një problem në GitHub"
+  },
+  "index": {
+    "titolo": "Fillimi",
+    "h1": "Vaji i Coratos",
+    "descrizione": "Si vilen ullinjtë dhe si bëhet vaji në Corato, në Pulja, Itali. Me një intervistë video me titra në nëntë gjuhë.",
+    "luogo": "Corato, provinca e Barit, Itali",
+    "attacco": "Në vjeshtë, kur kalon pranë një fabrike vaji, ndien erën e vajit të ri: bar i prerë, angjinare, pak piper. Kjo faqe tregon nga vjen.",
+    "alt": "Ilustrim: një degë ulliri me gjethe të gjelbra e të argjendta dhe ullinj të zgjatur, disa të gjelbër, disa vjollcë të errët.",
+    "bott_video": "Shiko intervistën",
+    "cifre_h2": "Coratina në tre numra",
+    "cifre_intro": "Coratina lindi këtu. Sot është varieteti i ullirit më i kultivuar në Pulja.",
+    "cifre": [
+      [
+        "70.000",
+        "hektarë Coratina në Pulja, pothuajse të gjithë në provincën e Barit",
+        "afërsisht · Città dell'Olio"
+      ],
+      [
+        "20-23 kg",
+        "vaj nga 100 kg ullinj: rendiment i lartë",
+        "Këshilli Ndërkombëtar i Ullirit"
+      ],
+      [
+        "Nëntori",
+        "gjysma e dytë është koha më e mirë për ta vjelë",
+        "Universiteti i Barit"
+      ]
+    ],
+    "perc_h2": "Nga pema te vaji",
+    "capitoli": {
+      "tradizione": "Ullinjtë shekullorë, familjet, vaji që duhet të mjaftojë gjithë vitin.",
+      "raccolta": "Rrjeta, shkopinj dhe duar të ftohta në nëntor.",
+      "molitura": "Nga guri i mullirit te fabrika e sotme.",
+      "coratina": "Pse vaji i saj djeg dhe çfarë po vendos Evropa.",
+      "intervista": "Një person nga Corato tregon për vjeljen, fabrikën e vajit dhe një objekt familjar."
+    }
+  },
+  "tradizione": {
+    "titolo": "Tradita",
+    "descrizione": "Ullinjtë shekullorë, familjet dhe fabrikat e vajit në Corato: tradita e vajit e treguar thjesht.",
+    "attacco": "Kur del nga Corato, pothuajse në çdo drejtim, ecën mes ullinjve.",
+    "alt": "Ilustrim: një ulli shekullor me trung të gjerë, të zbrazët e të përdredhur, mbi tokë të kuqe.",
+    "breve": [
+      "Në Corato ullinjtë kultivohen prej shekujsh.",
+      "Disa pemë kanë qindra vjet.",
+      "Vjelja ishte punë e gjithë familjes.",
+      "Vaji i shtëpisë mbahej në enë të mëdha dhe duhej të mjaftonte një vit."
+    ],
+    "capitoli": [
+      "Qyteti",
+      "Pemët",
+      "Vaji në shtëpi",
+      "Fabrikat e vajit"
+    ],
+    "s0_frase": "Një qytet mes detit dhe <mark>Murgjas</mark>.",
+    "s0_righe": [
+      [
+        "Ku",
+        "Në brendësi të provincës së Barit"
+      ],
+      [
+        "Mes",
+        "Detit Adriatik dhe pllajës së Murgjas"
+      ],
+      [
+        "Anëtar i",
+        "Shoqatës kombëtare të Qyteteve të Vajit"
+      ],
+      [
+        "Ullishtat",
+        "Kalojnë brez pas brezi, të ndara me çdo trashëgimi"
+      ]
+    ],
+    "s1_frase": "Trungje të mëdha, të zbrazëta, <mark>të përdredhura</mark>.",
+    "s1_sotto": "Mes Andrias, Barlettës, Kanozës dhe Coratos ka ende ullinj të vetmuar, shpesh buzë rrugëve të vjetra. Tregojnë si ishte fshati shekuj më parë.",
+    "s2_frase": "Vaji i shtëpisë duhej të mjaftonte <mark>gjithë vitin</mark>.",
+    "s2_righe": [
+      [
+        "Për",
+        "Gatim, erëza dhe, dikur, për të ndezur llambat"
+      ],
+      [
+        "Ku",
+        "Në errësirë dhe në freski"
+      ],
+      [
+        "Në çfarë",
+        "Enë të mëdha balte të llustruar: capase"
+      ]
+    ],
+    "s3_frase": "Dikur nën tokë, sot në <mark>fshat</mark>.",
+    "s3_righe": [
+      [
+        "Dikur",
+        "Të gërmuara nën nivelin e rrugës"
+      ],
+      [
+        "Pse",
+        "Më shumë vend dhe temperaturë e qëndrueshme: vaji nuk duhet të ngrijë as të nxehet"
+      ],
+      [
+        "Sot",
+        "Në fshat ose në zonat artizanale, me makineri moderne"
+      ]
+    ]
+  },
+  "raccolta": {
+    "titolo": "Vjelja",
+    "descrizione": "Kur dhe si vilen ullinjtë në Corato: me dorë, me shkopinj, me makineri.",
+    "attacco": "Në agim shtrihen rrjetat. Deri në mbrëmje arkat duhet të jenë tashmë në fabrikë.",
+    "alt": "Ilustrim: ullishte me një rrjetë të gjelbër të shtrirë nën pemë dhe një arkë plot me ullinj.",
+    "breve": [
+      "Ullinjtë vilen në vjeshtë, mes tetorit dhe dhjetorit.",
+      "Nën pemë shtrihen rrjeta.",
+      "Ullinjtë rrëzohen me dorë, me shkopinj ose me makineri.",
+      "Pastaj çohen shpejt në fabrikë, mirë është po atë ditë."
+    ],
+    "quando_h2": "Kur",
+    "mesi": [
+      "Sht",
+      "Tet",
+      "Nën",
+      "Dhj",
+      "Jan"
+    ],
+    "mesi_aria": "Muajt e vjeljes: nëntori është muaji më i mirë, tetori dhe dhjetori janë mirë.",
+    "mesi_nota": "Me të verdhë, koha më e mirë për Coratinën.",
+    "come_h2": "Si vilen",
+    "passi": [
+      [
+        "Rrjetat",
+        "Shtrihen nën kurorë, që ullinjtë të mos humbasin e të mos ndoten me dhé."
+      ],
+      [
+        "Me dorë",
+        "Dikur vileshin degë pas dege, ose degët rriheshin me shkopinj të gjatë."
+      ],
+      [
+        "Me makineri",
+        "Sot krehra me motor shkundin degët. Në fushat e mëdha një kapëse mbi traktor dridh trungun."
+      ],
+      [
+        "Në arka",
+        "Hiqen gjethet dhe degëzat. Arkat lënë ajrin të kalojë: në thasë të mbyllur ullinjtë fermentojnë."
+      ],
+      [
+        "Në fabrikë",
+        "Brenda pak orësh, maksimumi një a dy ditë. Sa më shumë pritet, aq më keq del vaji."
+      ]
+    ],
+    "chi_h2": "Kush i vilte",
+    "numero": "Nëntori",
+    "sotto": "gjysma e dytë: koha më e mirë për Coratinën, sipas Universitetit të Barit.",
+    "s0_righe": [
+      [
+        "Quhet",
+        "Fushata e vajit: nga tetori në dhjetor"
+      ],
+      [
+        "Më herët",
+        "Vaj më i gjelbër dhe më i fortë"
+      ],
+      [
+        "Më vonë",
+        "Më shumë vaj, më i butë, por ruhet më keq"
+      ],
+      [
+        "Dita e duhur",
+        "Çdo familje ka idenë e vet"
+      ]
+    ],
+    "s2_frase": "Punë e ngadaltë, e <mark>gjithë familjes</mark>.",
+    "s2_righe": [
+      [
+        "Kush",
+        "Familja dhe njerëz që punonin me ditë, shpesh gra"
+      ],
+      [
+        "Edhe",
+        "Fëmijët, për ullinjtë që binin jashtë rrjetave"
+      ],
+      [
+        "Sot",
+        "Mjaftojnë pak njerëz dhe disa makineri"
+      ]
+    ],
+    "passi_frase": "Nga pema te fabrika e vajit në <mark>pesë hapa</mark>."
+  },
+  "molitura": {
+    "titolo": "Fabrika e vajit",
+    "descrizione": "Fazat e fabrikës së vajit, dikur me gurë mulliri dhe sot me makineri që punojnë pa pushim.",
+    "attacco": "Në nëntor, brenda një fabrike vaji, vjen erë bari të prerë dhe zhurma nuk ndalet kurrë.",
+    "alt": "Ilustrim: dy rrota të mëdha guri në një govatë plot me brumë ullinjsh, brenda një fabrike të gërmuar në shkëmb, e ndriçuar nga një kandil.",
+    "breve": [
+      "Ullinjtë lahen dhe shtypen. Bëhen brumë.",
+      "Brumi përzihet ngadalë.",
+      "Pastaj vaji ndahet nga uji dhe nga copat e ullirit.",
+      "Dikur kishte gurë mulliri. Sot ka makineri."
+    ],
+    "fasi_h2": "Gjashtë hapa, nga ulliri te vaji",
+    "fasi": [
+      [
+        "Pastrimi",
+        "Një ventilator heq gjethet, pastaj ullinjtë lahen me ujë."
+      ],
+      [
+        "Shtypja",
+        "Ullinjtë shtypen bashkë me bërthamën. Del një brumë i errët."
+      ],
+      [
+        "Përzierja",
+        "Brumi rrotullohet ngadalë rreth gjysmë ore. Pikat e vajit bashkohen."
+      ],
+      [
+        "Nxjerrja",
+        "Lëngu, vaj dhe ujë, ndahet nga pjesa e ngurtë: bërsia."
+      ],
+      [
+        "Ndarja",
+        "Vaji ndahet nga uji."
+      ],
+      [
+        "Ruajtja",
+        "Enë të mbyllura, në errësirë dhe në freski."
+      ]
+    ],
+    "tab_caption": "Fabrika dje dhe sot",
+    "tab_head": [
+      "Faza",
+      "Dje",
+      "Sot"
+    ],
+    "tab_righe": [
+      [
+        "Shtypja",
+        "Gurë të mëdhenj mulliri që rrotullohen në një govatë, të tërhequr nga kafshë, pastaj nga motorë",
+        "Shtypëse metalike, me çekiçë ose me disqe"
+      ],
+      [
+        "Nxjerrja",
+        "Brumi shtrihet mbi fiscoli, disqe fibre të vendosura njëri mbi tjetrin nën një presë",
+        "Dekanteri, një centrifugë që rrotullohet shumë shpejt"
+      ],
+      [
+        "Ndarja",
+        "Lihet të qetësohet: vaji është më i lehtë dhe del sipër",
+        "Një ndarës centrifugal, në pak sekonda"
+      ],
+      [
+        "Orari",
+        "Turne ditën dhe natën gjatë gjithë sezonit",
+        "Cikël i vazhdueshëm: ullinjtë hyjnë nga njëra anë, vaji del nga tjetra"
+      ]
+    ],
+    "nuovo_h2": "Vaji i ri",
+    "capitoli": [
+      "Hapat",
+      "Dikur dhe sot",
+      "Vaji i ri"
+    ],
+    "nuovo_frase": "Sapo bëhet është i turbullt, i gjelbër dhe <mark>të djeg në fyt</mark>.",
+    "nuovo_righe": [
+      [
+        "Nuk është defekt",
+        "Janë polifenolet: e mbrojnë vajin dhe bëjnë mirë për shëndetin"
+      ],
+      [
+        "Shija e parë",
+        "Mbi një fetë bukë të thekur"
+      ]
+    ]
+  },
+  "coratina": {
+    "titolo": "Coratina",
+    "descrizione": "Varieteti Coratina: origjina, karakteristikat dhe debati evropian i vitit 2026 për sterolet.",
+    "attacco": "Ulliri që mban emrin e qytetit.",
+    "alt": "Ilustrim: një degë ulliri me gjethe të gjelbra e të argjendta dhe ullinj të zgjatur, disa të gjelbër, disa vjollcë të errët.",
+    "breve": [
+      "Coratina është një lloj ulliri. Emri vjen nga Corato.",
+      "Është ulliri më i kultivuar në Pulja.",
+      "Vaji i saj është i hidhur dhe pikant. Kjo është cilësi.",
+      "Në 2026 ka një problem me një rregull evropian. E shpjegojmë më poshtë."
+    ],
+    "tempo": [
+      [
+        "Korrik 2026",
+        "Këshilli i Ullirit pranon 800 për Coratinën."
+      ],
+      [
+        "Vjeshtë 2026",
+        "Evropa bën përjashtimin për dy varietete të tjera. Jo për të."
+      ],
+      [
+        "Nëntor 2026",
+        "Komisioni Evropian nis procedurën për ta shtuar."
+      ],
+      [
+        "Prill 2027",
+        "Vendimi pritet."
+      ]
+    ],
+    "conclusione": "Rregulli mbron këdo që blen. Pa një përjashtim, do të godiste pikërisht një <mark>vaj të vërtetë</mark>.",
+    "capitoli": [
+      "Nga vjen",
+      "Pse djeg",
+      "Lajmet"
+    ],
+    "in_pagina": "Në këtë faqe",
+    "righe": [
+      [
+        "Ku kultivohet",
+        "Pothuajse i gjithi në provincën e Barit"
+      ],
+      [
+        "Emra të tjerë",
+        "Cima di Corato, Racemo di Corato"
+      ],
+      [
+        "Ndoshta vjen nga",
+        "Frantoio dhe Lezze, dy varietete të tjera"
+      ],
+      [
+        "Kultivohet edhe në",
+        "Amerikën e Jugut, Kaliforni, Australi"
+      ]
+    ],
+    "frase": "Vaji i saj është <mark>i hidhur dhe pikant</mark>. Kjo është cilësi.",
+    "resa": [
+      "20-23 kg",
+      "vaj nga 100 kg ullinj. Pema është e fortë dhe prodhon shumë."
+    ],
+    "ettari": [
+      "70.000",
+      "hektarë në Puglia. Është ulliri më i kultivuar i rajonit."
+    ],
+    "righe2": [
+      [
+        "Arsyeja",
+        "Polifenolet: vaji i Coratinës është ndër më të pasurit"
+      ],
+      [
+        "Aroma",
+        "Angjinare, bar i sapokorrur"
+      ],
+      [
+        "Për më tepër",
+        "Ruhet më gjatë"
+      ]
+    ],
+    "mese": "dhjetor 2026",
+    "notizie_frase": "Një vaj i vërtetë që mund të duket <mark>jashtë rregullave</mark>.",
+    "confronto": [
+      "sterole: minimumi ligjor për një vaj ekstra të virgjër.",
+      "kufiri që Këshilli Ndërkombëtar i Ullirit pranon për Coratinën, që nga natyra ka më pak."
+    ],
+    "steroli": [
+      "Çfarë janë sterolet",
+      "Substanca natyrore të vajit. Matja e tyre tregon nëse vaji i ullirit është përzier me vajra të tjerë."
+    ],
+    "resa_aria": "Sa vaj jep"
+  },
+  "intervista": {
+    "titolo": "Intervista",
+    "descrizione": "Intervistë video me Roberto D'Introno nga Corato për vajin, me titra në nëntë gjuhë, zëra sintetikë dhe transkriptim të plotë.",
+    "attacco": "Roberto D'Introno tregon për vjeljen, fabrikën e vajit dhe Coratinën. Dhjetë minuta, me zërin e vet.",
+    "alt": "Ilustrim: dielli i ulët mbi një ullishte.",
+    "video_h2": "Videoja",
+    "video_desc": "Intervistë me një person nga Corato për vjeljen e ullinjve dhe fabrikën e vajit. Nën video është transkriptimi i plotë, me përshkrimin e pamjeve.",
+    "descrizioni": "Audio-përshkrim (italisht)",
+    "fallback": "Shfletuesi nuk mund ta shfaqë videon. Mund të lexosh transkriptimin më poshtë.",
+    "scarica": "Shkarko videon",
+    "voce_label": "Gjuha e zërit",
+    "voce_orig": "Italisht · zëri origjinal",
+    "voce_sint": "zë sintetik",
+    "avviso": "Ky zë është krijuar me një program inteligjence artificiale, duke u nisur nga përkthimi i fjalëve origjinale. Nuk është zëri i personit të intervistuar.",
+    "modi": [
+      [
+        "Titra",
+        "Butoni CC në lexues. Në italisht tregojnë edhe tingujt: zhurma, të qeshura, muzikë."
+      ],
+      [
+        "Nëntë gjuhë",
+        "Italisht, anglisht, frëngjisht, spanjisht, arabisht, rumanisht, shqip, ukrainisht, japonisht. Në gjuhët e tjera ka edhe një zë sintetik."
+      ],
+      [
+        "Transkriptim",
+        "Më poshtë, me përshkrimin e asaj që shihet. Punon me ekran braille."
+      ]
+    ],
+    "trasc_h2": "Transkriptimi",
+    "segui": "Lëviz tekstin bashkë me videon",
+    "vai": "Shko te minuta {t} e videos",
+    "chi_volontaria": "Vullnetarja",
+    "chi_intervistato": "Roberto",
+    "ogg_h2": "Objekti: Oki",
+    "ogg_p": "Roberto D'Introno është 38 vjeç dhe punon si programues. Vjel ullinj në tokat e familjes që kur ishte gjashtë vjeç. Si objekt solli Okin, një qetësues dhimbjesh: sipas tij, është e vetmja gjë që të ndihmon të durosh dhimbjet e vjeljes.",
+    "ogg_alt": "Roberto, ulur para një muri me gurë të çelët, buzëqesh dhe i tregon kamerës një kuti Oki.",
+    "descr": {
+      "apertura": "Titull mbi sfond të gjelbër të errët: L'olio di Corato (Vaji i Coratos). Corato, provinca e Barit.",
+      "ritratto": "Roberto është ulur para një muri me gurë të çelët, me duart mbështetur mbi një shkop. Pranë tij ka një arkë ullinjsh.",
+      "scritte": "Në ekran shfaqen pyetjet e shkruara dhe disa fjalë kyçe të theksuara me të verdhë.",
+      "cap_raccolta": "Titulli i kapitullit: Vjelja.",
+      "cap_frantoio": "Titulli i kapitullit: Fabrika e vajit.",
+      "cap_coratina": "Titulli i kapitullit: Coratina.",
+      "controluce": "Një ulli i vjetër, me diellin mes gjetheve.",
+      "ramo": "Një degë ulliri plot me ullinj.",
+      "reti": "Në një ullishte, disa njerëz shkundin degët; ullinjtë bien mbi rrjetat e shtruara në tokë.",
+      "drone": "Ullishte të para nga lart, në rreshta të rregullt.",
+      "vento": "Një ulli që lëviz nga era.",
+      "gramola": "Në një fabrikë vaji, pasta e ullinjve rrotullohet ngadalë në një vaskë çeliku.",
+      "bottiglia": "Vaj i gjelbër i derdhur nga një shishe qelqi.",
+      "pane": "Vaj i derdhur mbi një fetë buke.",
+      "oki": "Roberto i tregon kamerës një kuti Oki dhe buzëqesh.",
+      "coda": "Titrat e fundit.",
+      "chiusura": "Logoja, një pikë vaji e gjelbër dhe e bardhë, dhe titulli L'olio di Corato."
+    }
+  },
+  "glossario": {
+    "titolo": "Fjalët e zanatit",
+    "descrizione": "Fjalët e vajit dhe të fabrikës së vajit të shpjeguara thjesht.",
+    "attacco": "Fjalët e vajit të shpjeguara thjesht, sipas rendit alfabetik.",
+    "alt": "Ilustrim: një degë ulliri me ullinj.",
+    "in_italiano": "Në italisht",
+    "voci": {
+      "agevolatore": [
+        "Krehër vibrues",
+        "Vegël me motor me krehra në majë të një shkopi. Shkund degët dhe i rrëzon ullinjtë."
+      ],
+      "bacchiatura": [
+        "Rrahja",
+        "Vjelja e ullinjve duke rrahur degët me shkopinj të gjatë."
+      ],
+      "brucatura": [
+        "Vjelja me dorë",
+        "Vjelja e ullinjve me dorë, duke i shkëputur nga dega një nga një."
+      ],
+      "campagna-olearia": [
+        "Fushata e vajit",
+        "Periudha e vitit kur vilen ullinjtë dhe bëhet vaji. Afërsisht nga tetori në janar."
+      ],
+      "capasa": [
+        "Capasa",
+        "Enë e madhe balte me smalt. Në Pulja përdorej për të ruajtur vajin në shtëpi."
+      ],
+      "coi": [
+        "KNU (COI)",
+        "Këshilli Ndërkombëtar i Ullirit: organizata e vendeve që prodhojnë vaj ulliri. Vendos rregullat e përbashkëta të cilësisë."
+      ],
+      "coratina": [
+        "Coratina",
+        "Varietet ulliri që e merr emrin nga Corato. Është më i kultivuari në Pulja."
+      ],
+      "cultivar": [
+        "Kultivar",
+        "Varietet i një bime të kultivuar. Coratina, Ogliarola dhe Leccino janë kultivarë ulliri."
+      ],
+      "decanter": [
+        "Dekanter",
+        "Makineri e fabrikës moderne. Rrotullohet shumë shpejt dhe e ndan vajin nga brumi i ullinjve."
+      ],
+      "extravergine": [
+        "Ekstra i virgjër",
+        "Vaji i ullirit me cilësinë më të lartë. Bëhet vetëm duke shtrydhur ullinjtë, pa kimikate, dhe duhet të kalojë analiza e shijime."
+      ],
+      "fiscolo": [
+        "Fiscolo",
+        "Disk prej fibre të thurur. Në fabrikat e vjetra brumi i ullinjve shtrihej mbi to, pastaj shtypej."
+      ],
+      "frangitura": [
+        "Shtypja",
+        "Faza kur ullinjtë shtypen dhe bëhen brumë."
+      ],
+      "frantoio": [
+        "Fabrika e vajit",
+        "Vendi, dhe edhe makineria, ku ullinjtë bëhen vaj."
+      ],
+      "gramolatura": [
+        "Përzierja",
+        "Brumi i ullinjve rrotullohet ngadalë në një govatë, që pikat e vajit të bashkohen."
+      ],
+      "molitura": [
+        "Bluarja",
+        "E gjithë puna e fabrikës: nga ullinjtë te vaji."
+      ],
+      "monovarietale": [
+        "Me një varietet",
+        "Vaj i bërë me një lloj të vetëm ulliri, për shembull vetëm Coratina."
+      ],
+      "pertica": [
+        "Shkop",
+        "Shkop i gjatë, prej druri ose kallami, për të rrahur degët."
+      ],
+      "polifenoli": [
+        "Polifenole",
+        "Substanca natyrale të ullinjve. I japin vajit shijen e hidhur dhe pikante. E mbrojnë vajin dhe bëjnë mirë."
+      ],
+      "sansa": [
+        "Bërsi",
+        "Ajo që mbetet nga ullinjtë pasi hiqet vaji: lëkura, tuli dhe bërthama."
+      ],
+      "scuotitore": [
+        "Shkundës trungu",
+        "Makineri e lidhur me traktorin. Kap trungun dhe e dridh: ullinjtë bien të gjithë bashkë."
+      ],
+      "steroli": [
+        "Sterole",
+        "Substanca natyrale të vajrave. Maten për të zbuluar nëse vaji i ullirit është përzier me vajra të tjerë."
+      ]
+    }
+  },
+  "accessibilita": {
+    "titolo": "Aksesueshmëria",
+    "descrizione": "Çfarë bëmë që faqja të përdoret nga kushdo, dhe si të na sinjalizosh një problem.",
+    "attacco": "U përpoqëm të bënim një faqe që mund ta përdorë kushdo. Këtu shpjegojmë si, dhe çfarë mungon ende.",
+    "alt": "Ilustrim: një ulli shekullor.",
+    "come_h2": "Si ta përdorësh faqen",
+    "passi": [
+      [
+        "Me tastierë",
+        "Tab për të ecur përpara, Shift+Tab për t'u kthyer. Lidhja e parë të çon drejt te përmbajtja."
+      ],
+      [
+        "Me lexues ekrani",
+        "NVDA, JAWS, VoiceOver, TalkBack. Tituj me radhë, imazhe të përshkruara."
+      ],
+      [
+        "Leximi",
+        "Tekst më i madh, ngjyra të çelëta ose të errëta, kontrast i lartë, më shumë hapësirë, pa animacione."
+      ],
+      [
+        "Dëgjo",
+        "Përdor zërin që është tashmë në pajisje. Teksti nuk i dërgohet askujt."
+      ],
+      [
+        "Gjuha",
+        "E gjithë faqja është në nëntë gjuhë. Zgjidh tënden te globi lart."
+      ]
+    ],
+    "regole_h2": "Çfarë ndoqëm",
+    "regole_p": [
+      "Udhëzimet ndërkombëtare WCAG 2.2 në nivelin AA dhe udhëzimet italiane të AgID për aksesueshmërinë. Ngjyra të kontrolluara për kontrastin, asnjë informacion vetëm me ngjyrë, tekst që zmadhohet deri në 200% pa humbur asgjë, pa ndezje.",
+      "Shkronja e tekstit është Atkinson Hyperlegible, e krijuar nga Braille Institute për njerëzit që shohin pak: shkronjat që ngatërrohen lehtë, si b dhe d ose I dhe l, kanë forma të ndryshme."
+    ],
+    "video_h2": "Videoja",
+    "video_p": "Titra në italisht me tingujt për njerëzit që nuk dëgjojnë, titra dhe zëra sintetikë në tetë gjuhë të tjera, transkriptim i plotë me përshkrimin e pamjeve. Videoja nuk niset vetë. Në telefon videoja është vertikale.",
+    "manca_h2": "Çfarë mungon",
+    "manca_p": "Përkthimet e faqes duhet ende të rilexohen nga njerëz me gjuhë amtare.",
+    "problema_h2": "Diçka nuk shkon?",
+    "problema_p": "Na thuaj dhe do të përpiqemi ta rregullojmë.",
+    "controllo": "Kontrolli i fundit: dhjetor 2026."
+  },
+  "privacy": {
+    "titolo": "Privatësia",
+    "descrizione": "Kjo faqe nuk përdor cookies, as statistika dhe nuk ngarkon asgjë nga faqe të tjera.",
+    "attacco": "Kjo faqe nuk mbledh të dhëna për njerëzit që e vizitojnë.",
+    "alt": "Ilustrim: një ulli shekullor.",
+    "sezioni": [
+      [
+        "Çfarë mbetet në pajisjen tënde",
+        [
+          "Nëse përdor panelin Leximi, shfletuesi i mban mend zgjedhjet e tua (për shembull tekstin e madh) në një hapësirë të vogël në pajisjen tënde, që quhet localStorage. Ne nuk i shohim dhe nuk i shkojnë askujt. I fshin me «Kthehu si më parë», ose duke fshirë të dhënat e faqes në shfletues."
+        ]
+      ],
+      [
+        "Kush e strehon faqen",
+        [
+          "Faqja strehohet në GitHub Pages, një shërbim i GitHub Inc. Si çdo server, GitHub mund të regjistrojë adresën IP të njerëzve që e vizitojnë për arsye sigurie. Ne nuk kemi qasje në këto të dhëna. Rregullat e GitHub janë në <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" hreflang=\"en\">deklaratën e tij të privatësisë</a>."
+        ]
+      ],
+      [
+        "Njerëzit në video",
+        [
+          "Kush shfaqet në video dhe në foto ka nënshkruar një leje dhe e di ku do të publikohen. Mund të na kërkojë në çdo kohë të korrigjojmë ose të heqim kontributin e vet."
+        ]
+      ],
+      [
+        "Përkthimi automatik i shfletuesit",
+        [
+          "Faqja është tashmë e përkthyer në nëntë gjuhë. Nëse përdor përkthimin automatik të Chrome, Edge ose Safari, teksti i faqes u dërgohet serverëve të Google, Microsoft ose Apple: është funksion i shfletuesit, jo i faqes."
+        ]
+      ]
+    ],
+    "crediti_h2": "Nga vijnë fotot",
+    "crediti_p": "Fotot që nuk janë tonat vijnë nga Wikimedia Commons dhe kanë licenca të lira. Vetëm i kemi zvogëluar dhe prerë. Janë ruajtur në këtë faqe: kur i shikon, nuk lidhesh me asnjë shërbim tjetër.",
+    "chi_h2": "Kush e drejton projektin",
+    "chi_p": "Faqja përgatitet nga {nomi}, brenda një projekti të {ente}. Për korrigjime ose kërkesa mund të hapet një sinjalizim publik në GitHub, pa na dërguar të dhëna personale.",
+    "crediti_video_h3": "Në video",
+    "altri_pexels": "video të tjera nga Pexels",
+    "musica": "muzikë"
+  },
+  "foto_alt": {
+    "frantoio-ipogeo": "Një fabrikë vaji e gërmuar në shkëmb: një govatë guri me gurin e mullirit, një gur tjetër i mbështetur te muri dhe një shkallë që ngjitet drejt dritës.",
+    "coratina-canosa": "Ullinj Coratina me trung të trashë e të përdredhur, në një fushë me tokë të kuqe të sapolëruar, nën qiell blu.",
+    "coratina-maturazione": "Degëza Coratina mbi një fletore me katrorë: ullinj jeshil të çelët, jeshilë dhe vjollcë të errët, në shkallë të ndryshme pjekurie.",
+    "raccolta-reti": "Një burrë, nga pas, shkund degët me një krehër elektrik me bateri; nën ulli janë shtrirë rrjeta jeshile dhe të verdha.",
+    "uliveto-muretto": "Një ullishte në Pulja pas një muri guri të thatë: trungje të vjetër e të përdredhur, tokë e punuar dhe, në fund, një fije tymi.",
+    "uliveto-luce": "Ullinj shekullorë me trungje të gjerë e të zbrazët; dielli i ulët ndriçon tokën mes pemëve.",
+    "mani-cassetta": "Dy duar derdhin ullinj të zinj dhe gjethe nga një arkë e gjelbër mbi një rrjetë të shtrirë në tokë.",
+    "frantoio-moderno": "Një fabrikë vaji moderne: një rresht i gjatë dekanterësh çeliku të bardhë e blu, të lidhur me tuba, në një sallë të pastër e të ndritshme.",
+    "olio-beccuccio": "Vaj i sapo nxjerrë, i verdhë dhe i gjelbër, që rrjedh nga një grykë çeliku në një enë.",
+    "olio-nuovo": "Një fije vaji jeshil i ndritshëm që del nga tubi i ndarësit dhe bie në një govatë çeliku."
+  }
+}

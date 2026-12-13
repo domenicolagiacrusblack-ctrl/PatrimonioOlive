@@ -1,0 +1,661 @@
+{
+  "codice": "en",
+  "dir": "ltr",
+  "ui": {
+    "sito": "The Oil of Corato",
+    "salta": "Skip to content",
+    "menu": "Menu",
+    "menu_principale": "Main menu",
+    "lingua_scegli": "Language",
+    "lettura": "Reading",
+    "lettura_lungo": "How do you want to read?",
+    "ascolta": "Listen",
+    "ferma": "Stop",
+    "grandezza": "Text size",
+    "piu_piccolo": "A− smaller",
+    "piu_grande": "A+ bigger",
+    "colori": "Colours",
+    "come_dispositivo": "Like my device",
+    "chiaro": "Light",
+    "scuro": "Dark",
+    "contrasto": "Contrast",
+    "normale": "Normal",
+    "alto": "High",
+    "spazi": "Spacing and motion",
+    "spazi_normali": "Normal spacing",
+    "piu_spazio": "More space",
+    "anim_si": "Animations on",
+    "anim_no": "Animations off",
+    "ripristina": "Reset",
+    "nota_pannello": "Your choices stay on this device. The site does not receive them. Esc closes.",
+    "msg_cambiata": "Setting changed:",
+    "msg_ripristinate": "Settings reset and deleted from this device",
+    "msg_grande": "Bigger text",
+    "msg_piccolo": "Smaller text",
+    "msg_novoce": "There is no voice for this language on this device. You can use your system's screen reader.",
+    "continua": "Continue the journey",
+    "parole_pagina": "Words on this page",
+    "piede_descr": "A training project of the Italian Universal Civil Service. We tell the story of Corato's olive oil through the voices of the people who make it.",
+    "piede_tutti": "For everyone",
+    "licenza": "Texts and illustrations under the licence",
+    "nocookie": "No cookies, no statistics.",
+    "nav": {
+      "index": "Home",
+      "tradizione": "Tradition",
+      "raccolta": "Harvest",
+      "molitura": "Milling",
+      "coratina": "Coratina",
+      "intervista": "Interview",
+      "glossario": "Words of the trade",
+      "accessibilita": "Accessibility",
+      "privacy": "Privacy"
+    },
+    "semplice": "In simple words",
+    "foto": "Photo",
+    "licenza_video": "Video under the licence",
+    "a_cura": "Edited by",
+    "progetto_di": "A project by",
+    "segnala": "Report a problem on GitHub"
+  },
+  "index": {
+    "titolo": "Home",
+    "h1": "The Oil of Corato",
+    "descrizione": "How olives are harvested and how oil is made in Corato, in Apulia, southern Italy. With a video interview subtitled in nine languages.",
+    "luogo": "Corato, province of Bari, Italy",
+    "attacco": "In autumn, when you walk past an olive mill, you can smell the new oil: cut grass, artichoke, a little pepper. This site tells you where it comes from.",
+    "alt": "Illustration: an olive branch with green and silver leaves and long olives, some green, some dark purple.",
+    "bott_video": "Watch the interview",
+    "cifre_h2": "The Coratina in three numbers",
+    "cifre_intro": "The Coratina was born here. Today it is the most widely grown olive variety in Apulia.",
+    "cifre": [
+      [
+        "70,000",
+        "hectares of Coratina in Apulia, almost all in the province of Bari",
+        "approx. · Città dell'Olio"
+      ],
+      [
+        "20-23 kg",
+        "of oil from 100 kg of olives: a high yield",
+        "International Olive Council"
+      ],
+      [
+        "November",
+        "the second half is the best time to harvest it",
+        "University of Bari"
+      ]
+    ],
+    "perc_h2": "From the tree to the oil",
+    "capitoli": {
+      "tradizione": "Centuries-old trees, families, and oil that must last all year.",
+      "raccolta": "Nets, poles and cold hands in November.",
+      "molitura": "From the stone millstone to today's olive mill.",
+      "coratina": "Why its oil stings, and what Europe is deciding.",
+      "intervista": "A person from Corato talks about the harvest, the mill and a family object."
+    }
+  },
+  "tradizione": {
+    "titolo": "The tradition",
+    "descrizione": "Ancient olive trees, families and olive mills in Corato: the oil tradition explained in simple words.",
+    "attacco": "Leave Corato in almost any direction and you are walking among olive trees.",
+    "alt": "Illustration: a centuries-old olive tree with a wide, hollow, twisted trunk, on red soil.",
+    "breve": [
+      "Olive trees have been grown in Corato for centuries.",
+      "Some trees are hundreds of years old.",
+      "The harvest was work for the whole family.",
+      "Home-made oil was kept in large jars and had to last a year."
+    ],
+    "capitoli": [
+      "The town",
+      "The trees",
+      "Oil at home",
+      "The mills"
+    ],
+    "s0_frase": "A town between the sea and the <mark>Murgia</mark>.",
+    "s0_righe": [
+      [
+        "Where",
+        "Inland, in the province of Bari"
+      ],
+      [
+        "Between",
+        "The Adriatic Sea and the Murgia plateau"
+      ],
+      [
+        "Member of",
+        "The national association of Oil Cities"
+      ],
+      [
+        "The groves",
+        "Handed down through generations, split with every inheritance"
+      ]
+    ],
+    "s1_frase": "Huge trunks, hollow and <mark>twisted</mark>.",
+    "s1_sotto": "Between Andria, Barletta, Canosa and Corato there are still lone olive trees, often along the old roads. They show what the countryside looked like centuries ago.",
+    "s2_frase": "The family's oil had to last <mark>the whole year</mark>.",
+    "s2_righe": [
+      [
+        "For",
+        "Cooking, dressing food and, long ago, lighting lamps"
+      ],
+      [
+        "Where",
+        "In the dark, somewhere cool"
+      ],
+      [
+        "In what",
+        "Large glazed terracotta jars: the capase"
+      ]
+    ],
+    "s3_frase": "Once underground, now in the <mark>countryside</mark>.",
+    "s3_righe": [
+      [
+        "Once",
+        "Dug below street level"
+      ],
+      [
+        "Why",
+        "More space and a steady temperature: oil must not freeze or get too warm"
+      ],
+      [
+        "Today",
+        "In the countryside or in industrial areas, with modern machines"
+      ]
+    ]
+  },
+  "raccolta": {
+    "titolo": "The harvest",
+    "descrizione": "When and how olives are harvested in Corato: by hand, with poles, with machines.",
+    "attacco": "The nets go down at dawn. By evening the crates must already be at the mill.",
+    "alt": "Illustration: an olive grove with a green net spread under the tree and a crate full of olives.",
+    "breve": [
+      "Olives are harvested in autumn, between October and December.",
+      "Nets are spread under the trees.",
+      "The olives are knocked down by hand, with sticks or with machines.",
+      "Then they go to the mill quickly, ideally the same day."
+    ],
+    "quando_h2": "When",
+    "mesi": [
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dec",
+      "Jan"
+    ],
+    "mesi_aria": "Harvest months: November is the best month, October and December are fine.",
+    "mesi_nota": "In yellow, the best time for the Coratina.",
+    "come_h2": "How olives are harvested",
+    "passi": [
+      [
+        "The nets",
+        "They are spread under the branches, so the olives are not lost and do not get dirty."
+      ],
+      [
+        "By hand",
+        "Once, olives were picked branch by branch, or the branches were beaten with long poles."
+      ],
+      [
+        "With machines",
+        "Today motorised combs shake the branches. In big fields a clamp on the tractor shakes the trunk."
+      ],
+      [
+        "Into crates",
+        "Leaves and twigs are removed. Crates let air through: in closed sacks the olives ferment."
+      ],
+      [
+        "To the mill",
+        "Within a few hours, a day or two at most. The longer you wait, the worse the oil."
+      ]
+    ],
+    "chi_h2": "Who did the harvest",
+    "numero": "November",
+    "sotto": "the second half: the best time for the Coratina, according to the University of Bari.",
+    "s0_righe": [
+      [
+        "It is called",
+        "The oil season: October to December"
+      ],
+      [
+        "Pick earlier",
+        "Greener, stronger oil"
+      ],
+      [
+        "Wait longer",
+        "More oil and milder, but it keeps less well"
+      ],
+      [
+        "The right day",
+        "Every family has its own idea"
+      ]
+    ],
+    "s2_frase": "Slow work, for <mark>the whole family</mark>.",
+    "s2_righe": [
+      [
+        "Who",
+        "Families and day labourers, often women"
+      ],
+      [
+        "Also",
+        "Children, picking up olives that fell outside the nets"
+      ],
+      [
+        "Today",
+        "A few people and a few machines are enough"
+      ]
+    ],
+    "passi_frase": "From tree to mill in <mark>five steps</mark>."
+  },
+  "molitura": {
+    "titolo": "Milling",
+    "descrizione": "The stages of the olive mill, once with stone millstones and today with continuous machines.",
+    "attacco": "In November, inside an olive mill, it smells of cut grass and the noise never stops.",
+    "alt": "Illustration: two large stone wheels in a basin full of olive paste, inside a mill dug into the rock, lit by an oil lamp.",
+    "breve": [
+      "The olives are washed and crushed. They become a paste.",
+      "The paste is mixed slowly.",
+      "Then the oil is separated from the water and the bits of olive.",
+      "Once there were stone millstones. Today there are machines."
+    ],
+    "fasi_h2": "Six steps, from olive to oil",
+    "fasi": [
+      [
+        "Cleaning",
+        "A fan blows away the leaves, then the olives are washed in water."
+      ],
+      [
+        "Crushing",
+        "The olives are crushed, stones and all. A dark paste comes out."
+      ],
+      [
+        "Malaxing",
+        "The paste turns slowly for about half an hour. The drops of oil join together."
+      ],
+      [
+        "Extraction",
+        "The liquid, oil and water, is separated from the solid part: the pomace."
+      ],
+      [
+        "Separation",
+        "The oil is separated from the water."
+      ],
+      [
+        "Storage",
+        "Closed containers, in the dark and cool."
+      ]
+    ],
+    "tab_caption": "The olive mill, then and now",
+    "tab_head": [
+      "Step",
+      "Then",
+      "Now"
+    ],
+    "tab_righe": [
+      [
+        "Crushing",
+        "Large stone millstones turning in a basin, pulled by animals, later by engines",
+        "Metal crushers, with hammers or discs"
+      ],
+      [
+        "Extraction",
+        "The paste is spread on fiscoli, woven fibre mats stacked under a press",
+        "The decanter, a centrifuge that spins very fast"
+      ],
+      [
+        "Separation",
+        "It is left to rest: oil is lighter and rises to the top",
+        "A centrifugal separator, in a few seconds"
+      ],
+      [
+        "Working hours",
+        "Day and night shifts for the whole season",
+        "Continuous cycle: olives go in one end, oil comes out the other"
+      ]
+    ],
+    "nuovo_h2": "New oil",
+    "capitoli": [
+      "The steps",
+      "Then and now",
+      "New oil"
+    ],
+    "nuovo_frase": "Fresh from the mill it is cloudy, green, and it <mark>stings the throat</mark>.",
+    "nuovo_righe": [
+      [
+        "Not a defect",
+        "Polyphenols: they protect the oil and are good for health"
+      ],
+      [
+        "The first taste",
+        "On a slice of toasted bread"
+      ]
+    ]
+  },
+  "coratina": {
+    "titolo": "The Coratina",
+    "descrizione": "The Coratina olive variety: origins, features and the 2026 European debate on sterols.",
+    "attacco": "The olive that carries the town's name.",
+    "alt": "Illustration: an olive branch with green and silver leaves and long olives, some green, some dark purple.",
+    "breve": [
+      "Coratina is a type of olive. The name comes from Corato.",
+      "It is the most widely grown olive in Apulia.",
+      "Its oil is bitter and peppery. That is a quality.",
+      "In 2026 there is a problem with a European rule. We explain it below."
+    ],
+    "tempo": [
+      [
+        "July 2026",
+        "The Olive Council accepts 800 for the Coratina."
+      ],
+      [
+        "Autumn 2026",
+        "The EU makes the exception for two other varieties. Not for this one."
+      ],
+      [
+        "November 2026",
+        "The European Commission starts the procedure to add it."
+      ],
+      [
+        "April 2027",
+        "Decision expected."
+      ]
+    ],
+    "conclusione": "The rule protects people who buy oil. Without an exception, it would hit a <mark>genuine oil</mark>.",
+    "capitoli": [
+      "Where it comes from",
+      "Why its oil stings",
+      "The news"
+    ],
+    "in_pagina": "On this page",
+    "righe": [
+      [
+        "Where it grows",
+        "Almost all in the province of Bari"
+      ],
+      [
+        "Other names",
+        "Cima di Corato, Racemo di Corato"
+      ],
+      [
+        "Possibly from",
+        "Frantoio and Lezze, two other varieties"
+      ],
+      [
+        "Also grown in",
+        "South America, California, Australia"
+      ]
+    ],
+    "frase": "Its oil is <mark>bitter and peppery</mark>. That is a quality.",
+    "resa": [
+      "20-23 kg",
+      "of oil from 100 kg of olives. The tree is strong and productive."
+    ],
+    "ettari": [
+      "70,000",
+      "hectares in Apulia. It is the most widely grown olive in the region."
+    ],
+    "righe2": [
+      [
+        "The reason",
+        "Polyphenols: Coratina oil is among the richest"
+      ],
+      [
+        "Aroma",
+        "Artichoke, freshly cut grass"
+      ],
+      [
+        "Also",
+        "It keeps for longer"
+      ]
+    ],
+    "mese": "December 2026",
+    "notizie_frase": "A genuine oil that can look <mark>against the rules</mark>.",
+    "confronto": [
+      "of sterols: the legal minimum for extra virgin olive oil.",
+      "the limit the International Olive Council accepts for the Coratina, which naturally has fewer."
+    ],
+    "steroli": [
+      "What sterols are",
+      "Natural substances in oil. Measuring them shows whether olive oil has been mixed with other oils."
+    ],
+    "resa_aria": "How much oil it gives"
+  },
+  "intervista": {
+    "titolo": "The interview",
+    "descrizione": "Video interview with Roberto D'Introno from Corato about olive oil, with subtitles in nine languages, synthetic voices and a full transcript.",
+    "attacco": "Roberto D'Introno talks about the harvest, the mill and Coratina. Ten minutes, in his own voice.",
+    "alt": "Illustration: a low sun over an olive grove.",
+    "video_h2": "The video",
+    "video_desc": "Interview with a resident of Corato about the olive harvest and the mill. Below the video there is a full transcript, with a description of the images.",
+    "descrizioni": "Audio description (Italian)",
+    "fallback": "Your browser cannot show the video. You can read the transcript below.",
+    "scarica": "Download the video",
+    "voce_label": "Voice language",
+    "voce_orig": "Italian · original voice",
+    "voce_sint": "synthetic voice",
+    "avviso": "This voice was created with an artificial intelligence program, starting from a translation of the original words. It is not the voice of the person interviewed.",
+    "modi": [
+      [
+        "Subtitles",
+        "CC button in the player. The Italian ones also describe sounds: noises, laughter, music."
+      ],
+      [
+        "Nine languages",
+        "Italian, English, French, Spanish, Arabic, Romanian, Albanian, Ukrainian, Japanese. In the other languages there is also a synthetic voice."
+      ],
+      [
+        "Transcript",
+        "Below, with a description of what you see. It works with a braille display."
+      ]
+    ],
+    "trasc_h2": "Transcript",
+    "segui": "Scroll the text along with the video",
+    "vai": "Go to minute {t} of the video",
+    "chi_volontaria": "Volunteer",
+    "chi_intervistato": "Roberto",
+    "ogg_h2": "The object: Oki",
+    "ogg_p": "Roberto D'Introno is 38 and works as a programmer. He has been harvesting olives on his family's land since he was six. The object he brought is Oki, a painkiller: in his view it is the only thing that helps you cope with the aches of the harvest.",
+    "ogg_alt": "Roberto, sitting in front of a light stone wall, smiles and shows a box of Oki to the camera.",
+    "descr": {
+      "apertura": "Title on a dark green background: L'olio di Corato (Olive oil from Corato). Corato, province of Bari.",
+      "ritratto": "Roberto sits in front of a light stone wall, his hands resting on a stick. Next to him is an olive crate.",
+      "scritte": "The questions appear written on screen, along with some key words highlighted in yellow.",
+      "cap_raccolta": "Chapter card: The harvest.",
+      "cap_frantoio": "Chapter card: The mill.",
+      "cap_coratina": "Chapter card: Coratina.",
+      "controluce": "An ancient olive tree, with the sun shining through the leaves.",
+      "ramo": "An olive branch heavy with olives.",
+      "reti": "In an olive grove some people shake the branches; the olives fall onto nets laid on the ground.",
+      "drone": "Olive groves seen from above, in neat rows.",
+      "vento": "An olive tree moving in the wind.",
+      "gramola": "In a mill, olive paste turns slowly in a steel tank.",
+      "bottiglia": "Green oil poured from a glass bottle.",
+      "pane": "Oil poured onto a slice of bread.",
+      "oki": "Roberto shows a box of Oki to the camera and smiles.",
+      "coda": "End credits.",
+      "chiusura": "The logo, a green and white drop of oil, and the title L'olio di Corato."
+    }
+  },
+  "glossario": {
+    "titolo": "Words of the trade",
+    "descrizione": "The words of olive oil and the olive mill, explained simply.",
+    "attacco": "The words of olive oil explained simply, in alphabetical order.",
+    "alt": "Illustration: an olive branch with olives.",
+    "in_italiano": "In Italian",
+    "voci": {
+      "agevolatore": [
+        "Harvesting comb",
+        "A motorised tool with combs on the end of a pole. It shakes the branches and makes the olives fall."
+      ],
+      "bacchiatura": [
+        "Beating",
+        "Harvesting olives by beating the branches with long sticks, called poles."
+      ],
+      "brucatura": [
+        "Hand-picking",
+        "Harvesting olives by hand, pulling them off the branch one by one."
+      ],
+      "campagna-olearia": [
+        "Oil season",
+        "The time of year when olives are harvested and oil is made. Roughly from October to January."
+      ],
+      "capasa": [
+        "Capasa",
+        "A large glazed terracotta jar. In Apulia it was used to store oil at home."
+      ],
+      "coi": [
+        "IOC",
+        "International Olive Council: the organisation of olive-oil producing countries. It sets common quality rules."
+      ],
+      "coratina": [
+        "Coratina",
+        "An olive variety named after Corato. It is the most widely grown in Apulia."
+      ],
+      "cultivar": [
+        "Cultivar",
+        "A variety of a cultivated plant. Coratina, Ogliarola and Leccino are olive cultivars."
+      ],
+      "decanter": [
+        "Decanter",
+        "A machine in a modern mill. It spins very fast and separates the oil from the olive paste."
+      ],
+      "extravergine": [
+        "Extra virgin",
+        "The highest-quality olive oil. It is made only by pressing olives, without chemicals, and must pass tests and tastings."
+      ],
+      "fiscolo": [
+        "Fiscolo",
+        "A mat of woven fibre. In old mills the olive paste was spread on these mats and then pressed."
+      ],
+      "frangitura": [
+        "Crushing",
+        "The step in which the olives are crushed and become a paste."
+      ],
+      "frantoio": [
+        "Olive mill",
+        "The place, and also the machine, where olives become oil."
+      ],
+      "gramolatura": [
+        "Malaxing",
+        "The olive paste turns slowly in a tank so the drops of oil join together."
+      ],
+      "molitura": [
+        "Milling",
+        "All the work of the olive mill: from olives to oil."
+      ],
+      "monovarietale": [
+        "Single-variety",
+        "Oil made from one type of olive only, for example only Coratina."
+      ],
+      "pertica": [
+        "Pole",
+        "A long stick, of wood or cane, for beating the branches."
+      ],
+      "polifenoli": [
+        "Polyphenols",
+        "Natural substances in olives. They give oil its bitter, peppery taste. They protect the oil and are good for you."
+      ],
+      "sansa": [
+        "Pomace",
+        "What is left of the olives after the oil is removed: skin, pulp and stone."
+      ],
+      "scuotitore": [
+        "Trunk shaker",
+        "A machine attached to a tractor. It grips the trunk and shakes it: the olives all fall together."
+      ],
+      "steroli": [
+        "Sterols",
+        "Natural substances in oils. They are measured to find out whether olive oil has been mixed with other oils."
+      ]
+    }
+  },
+  "accessibilita": {
+    "titolo": "Accessibility",
+    "descrizione": "What we did so that everyone can use this site, and how to report a problem.",
+    "attacco": "We tried to make a site that everyone can use. Here we explain how, and what is still missing.",
+    "alt": "Illustration: a centuries-old olive tree.",
+    "come_h2": "How to use the site",
+    "passi": [
+      [
+        "With the keyboard",
+        "Tab to go forward, Shift+Tab to go back. The first link takes you straight to the content."
+      ],
+      [
+        "With a screen reader",
+        "NVDA, JAWS, VoiceOver, TalkBack. Headings in order, images described."
+      ],
+      [
+        "Reading",
+        "Bigger text, light or dark colours, high contrast, more space, no animations."
+      ],
+      [
+        "Listen",
+        "Uses the voice already installed on your device. The text is not sent to anyone."
+      ],
+      [
+        "Language",
+        "The whole site is in nine languages. Choose yours from the globe at the top."
+      ]
+    ],
+    "regole_h2": "What we followed",
+    "regole_p": [
+      "The international WCAG 2.2 guidelines at level AA and the Italian AgID accessibility guidelines. Colours checked for contrast, no information given by colour alone, text that can be enlarged to 200% without losing content, no flashing.",
+      "The text font is Atkinson Hyperlegible, designed by the Braille Institute for people with low vision: letters that are easy to confuse, like b and d or I and l, have different shapes."
+    ],
+    "video_h2": "The video",
+    "video_p": "Italian subtitles with sounds for deaf people, subtitles and synthetic voices in eight other languages, a full transcript with a description of the images. The video does not start by itself. On phones the video is vertical.",
+    "manca_h2": "What is missing",
+    "manca_p": "The translations of the site still need to be checked by native speakers.",
+    "problema_h2": "Something wrong?",
+    "problema_p": "Tell us and we will try to fix it.",
+    "controllo": "Last checked: December 2026."
+  },
+  "privacy": {
+    "titolo": "Privacy",
+    "descrizione": "This site uses no cookies, no statistics and loads nothing from other sites.",
+    "attacco": "This site does not collect data about its visitors.",
+    "alt": "Illustration: a centuries-old olive tree.",
+    "sezioni": [
+      [
+        "What stays on your device",
+        [
+          "If you use the Reading panel, your browser remembers your choices (for example, big text) in a small space on your device called localStorage. We cannot see them and they are not sent to anyone. You can delete them with «Reset», or by clearing the site's data in your browser."
+        ]
+      ],
+      [
+        "Who hosts the site",
+        [
+          "The site is hosted on GitHub Pages, a service of GitHub Inc. Like any server, GitHub may record visitors' IP addresses for security reasons. We have no access to this data. GitHub's rules are in its <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\">privacy statement</a>."
+        ]
+      ],
+      [
+        "The people in the video",
+        [
+          "Everyone who appears in the video and photos has signed a release form and knows where they will be published. They can ask us at any time to correct or remove their contribution."
+        ]
+      ],
+      [
+        "Your browser's automatic translation",
+        [
+          "The site is already translated into nine languages. If you use automatic translation in Chrome, Edge or Safari instead, the page text is sent to Google, Microsoft or Apple servers: that is a feature of the browser, not of the site."
+        ]
+      ]
+    ],
+    "crediti_h2": "Where the photos come from",
+    "crediti_p": "The photos that are not ours come from Wikimedia Commons and have free licences. We only resized and cropped them. They are stored on this site: viewing them does not connect you to any other service.",
+    "chi_h2": "Who runs the project",
+    "chi_p": "The site is run by {nomi}, as part of a project by {ente}. For corrections or requests you can open a public issue on GitHub, without sending us any personal data.",
+    "crediti_video_h3": "In the video",
+    "altri_pexels": "other videos from Pexels",
+    "musica": "music"
+  },
+  "foto_alt": {
+    "frantoio-ipogeo": "An olive mill dug into the rock: a stone basin with its millstone, another millstone against the wall and steps rising towards the light.",
+    "coratina-canosa": "Coratina olive trees with thick, twisted trunks in a field of freshly ploughed red soil, under a blue sky.",
+    "coratina-maturazione": "Coratina sprigs on a squared notebook: pale green, green and dark purple olives, at different stages of ripeness.",
+    "raccolta-reti": "A man, seen from behind, shakes the branches with a battery-powered harvester; green and yellow nets are spread under the olive tree.",
+    "uliveto-muretto": "An Apulian olive grove behind a dry-stone wall: old twisted trunks, worked soil and, in the distance, a wisp of smoke.",
+    "uliveto-luce": "Centuries-old olive trees with wide, hollow trunks; a low sun lights the soil between the trees.",
+    "mani-cassetta": "Two hands pour black olives and leaves from a green crate onto a net spread on the ground.",
+    "frantoio-moderno": "A modern olive mill: a long row of white and blue steel decanters, connected by pipes, in a clean, bright hall.",
+    "olio-beccuccio": "Freshly extracted oil, yellow and green, pouring from a steel spout into a container.",
+    "olio-nuovo": "A stream of bright green oil coming out of the separator pipe and falling into a steel tank."
+  }
+}

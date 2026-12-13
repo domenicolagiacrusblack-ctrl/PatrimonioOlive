@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520">
+  <title>Olivo secolare con il tronco attorcigliato</title>
+  <defs>
+    <linearGradient id="c" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cfdac5"/><stop offset="1" stop-color="#f1dea0"/></linearGradient>
+  </defs>
+  <rect width="640" height="520" fill="url(#c)"/>
+  <path d="M0 380 C160 368 460 366 640 376 L640 520 L0 520Z" fill="#a9532f"/>
+  <path d="M0 360 C180 344 420 350 640 340 L640 384 C440 372 200 374 0 386Z" fill="#97a682"/>
+  <ellipse cx="330" cy="452" rx="230" ry="26" fill="#7d351a" opacity=".55"/>
+  <!-- Tronco cavo e attorcigliato: luce da sinistra -->
+  <path d="M220 456 C238 420 226 380 246 340 C262 306 240 270 262 236 L300 236 C290 280 312 300 300 340 C292 372 316 400 306 456Z" fill="#5a4330"/>
+  <path d="M330 456 C322 410 348 380 336 340 C326 300 352 276 340 236 L384 236 C392 280 372 304 386 346 C398 384 380 420 404 456Z" fill="#4a3626"/>
+  <path d="M300 456 C306 420 296 392 312 360 C322 340 318 300 322 270 C330 300 326 340 336 360 C348 390 330 420 336 456Z" fill="#2c2016"/>
+  <path d="M226 452 C242 418 232 380 252 342 C266 310 246 272 266 238" fill="none" stroke="#8a6c50" stroke-width="7" stroke-linecap="round"/>
+  <path d="M342 452 C334 410 358 380 346 342" fill="none" stroke="#6d5440" stroke-width="5" stroke-linecap="round"/>
+  <path d="M262 240 C240 200 200 190 170 170 M300 238 C300 190 320 160 300 120 M352 238 C380 200 430 190 470 160 M370 236 C400 222 450 230 500 210"
+        fill="none" stroke="#4a3626" stroke-width="16" stroke-linecap="round"/>
+  <!-- Chioma -->
+  <path d="M70 190 C50 130 110 80 170 96 C190 40 280 26 330 64 C380 20 480 40 500 92 C570 90 610 150 580 196 C600 240 560 280 510 262 C480 296 410 290 390 262 C350 290 290 290 270 262 C230 290 160 290 140 256 C90 266 50 236 70 190Z" fill="#6f835a"/>
+  <path d="M580 196 C600 240 560 280 510 262 C480 296 410 290 390 262 C350 290 290 290 270 262 C230 290 160 290 140 256 C190 240 250 250 300 226 C360 240 420 220 470 222 C520 220 560 212 580 196Z" fill="#4f623e"/>
+  <path d="M70 190 C50 130 110 80 170 96 C190 40 280 26 330 64 C290 60 240 70 220 110 C160 110 110 140 100 196Z" fill="#a3b48c"/>
+  <g fill="#c3cfb2" opacity=".8"><circle cx="120" cy="150" r="4"/><circle cx="180" cy="118" r="4"/><circle cx="240" cy="84" r="3.5"/><circle cx="150" cy="186" r="3"/><circle cx="290" cy="70" r="3"/></g>
+  <g fill="#3a2440"><ellipse cx="200" cy="240" rx="6" ry="8"/><ellipse cx="420" cy="250" rx="6" ry="8"/><ellipse cx="520" cy="230" rx="6" ry="8"/><ellipse cx="330" cy="256" rx="6" ry="8"/></g>
+</svg>

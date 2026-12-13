@@ -1,0 +1,10 @@
+# File di lavoro pesanti: girato, montaggio, esportazioni
+montaggio/
+*.mp4.tmp
+# Copia del video per l'intervistato
+Per Roberto/
+# Caratteri giapponesi completi (22 MB): nel sito ci sono quelli ridotti
+strumenti/video/font-jp/*.otf
+__pycache__/
+# Foto delle slide del corso (con QR personale): restano solo sul PC
+materiale informativo/

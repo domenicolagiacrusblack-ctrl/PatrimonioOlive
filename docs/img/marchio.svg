@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 80">
+  <title>L'olio di Corato</title>
+  <!-- La foglia che diventa goccia: metà verde scuro, metà argento come la foglia d'olivo -->
+  <path d="M32 3 C26 20 8 38 8 54 A24 24 0 0 0 56 54 C56 38 38 20 32 3Z" fill="#17301f"/>
+  <path d="M32 3 C38 20 56 38 56 54 A24 24 0 0 1 33 78 C35 56 33 30 32 3Z" fill="#c8d044"/>
+</svg>

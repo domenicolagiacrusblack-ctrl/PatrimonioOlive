@@ -1,0 +1,5852 @@
+{
+ "it": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "Presentati: chi sei, cosa fai e che rapporto hai con gli olivi?"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "Sono Roberto D’Introno, sono un programmatore e mi occupo delle olive nella misura in cui abbiamo dei terreni di famiglia,"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "e quindi è, penso, dall’età di sei anni che frequento i campi di famiglia per la raccolta delle olive."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "Considerate che ne ho 38: vuol dire che sono 32 anni di raccolta delle olive che mi faccio."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "A novembre in campagna cosa senti? Odori, rumori, il freddo?"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "A novembre, durante la raccolta delle olive, si sente l’odore della rugiada, dell’umidità,"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "si sente l’odore dello scuotitore, della benzina bruciata,"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "e dell’attrito che lo scuotitore fa contro il legno, che ha un odore tipo di nocciolina."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "Sì, il freddo è quello che la fa da padrone, però soltanto nei primi minuti, perché poi, una volta che ti riscaldi, non hai freddo, diciamo così."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "Spesso senti uccelli, senti altre persone che stanno condividendo la stessa sofferenza nella raccolta delle olive,"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "quindi è vero che gli scuotitori influiscono."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "Raccontaci una giornata di raccolta di oggi, da quando ti alzi a quando porti le olive al frantoio."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "In genere mi alzo alle sei; per le sei e mezza carichiamo i mezzi, carichiamo i panni, carichiamo l’attrezzatura necessaria,"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "e per le sette abbiamo già messo i panni nei terreni e iniziamo la raccolta."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "Ognuno, diciamo, ha il suo ruolo, il suo compito ben definito,"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "che può essere portare lo scuotitore, portare l’abbacchiatore, avere la verga,"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "tirare i panni, caricare le olive."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "E, diciamo, la giornata si cerca di farla passare nel miglior modo possibile."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "Cosa è cambiato rispetto a quando raccoglievano i tuoi genitori o i tuoi nonni?"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "Beh, è cambiato tantissimo, già dai panni, perché prima i panni erano fatti in cotone molto pesante,"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "e quindi questi si bagnavano, si sporcavano di fango"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "e diventavano più pesanti delle olive stesse che si trasportavano."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "Poi questi panni sono stati sostituiti da dei panni in nylon"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "che, diciamo, fortunatamente non hanno questo tipo di problemi."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "Poi c’è da dire anche che era impensabile magari utilizzare verghe"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "o dare colpi molto forti all’albero, perché non lo si voleva rovinare,"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "e quindi molto spesso si procedeva davvero più lentamente,"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "avendo molta più cura della pianta."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "Infatti, diciamo, quando veniva la nonna, quando raccoglievamo le olive,"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "era abbastanza traumatico, perché naturalmente lei era abituata a come le raccoglieva lei,"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "e quindi ogni volta: «Non dare colpi alla pianta, raccogli le olive da terra»,"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "e quindi la raccolta si duplicava in durata"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "solo, diciamo, perché c’era questa estrema sensibilità"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "nei confronti della raccolta."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "Cosa succede quando porti le olive al frantoio? Cosa guardi? Cosa controlli?"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "Quando porto le olive al frantoio, vabbè, la prima cosa da fare"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "è fare sempre attenzione durante la pesa delle olive,"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "perché, diciamo, è il momento in cui è più facile magari"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "che ci possano essere degli errori o imbrogli da parte del frantoio:"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "quindi la doppia pesata, quella d’ingresso e quella d’uscita."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "E poi soprattutto assicurarsi che le olive, diciamo,"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "vengano messe tutte nella stessa posizione"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "e che nulla vada disperso."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "Poi, all’atto della molitura stessa, naturalmente controllare sempre"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "che tutti i cassoni delle olive che hai conferito vengano moliti"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "e assicurarsi che magari non si mischino con le partite di altre persone,"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "perché naturalmente, diciamo, quello che avviene"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "è che, una volta fatta la frangitura, le olive"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "vengono messe nei miscelatori,"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "e se durante questa fase malauguratamente resta aperta la valvola del tuo vicino,"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "le tue olive vanno a finire al tuo vicino."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "Insomma, bisogna controllare un po’ tutto quanto,"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "più che altro per evitare di essere fregati, sostanzialmente."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "Come capisci se l’olio è buono?"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "Ma diciamo che più che altro è quello che nel corso del tempo ti è stato detto,"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "nel senso che quanto è più verde, tanto è più buono."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "E quindi magari, se vedi un bell’olio verde,"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "è perché è stato fatto da delle olive molto verdi,"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "e quindi è un prodotto più fresco."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "Se invece le olive hanno già raggiunto un certo grado di maturazione,"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "l’olio è un po’ più scuro e magari ha più sedimenti."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "E quindi, diciamo, dipende anche un po’ dall’annata, da quello che vai a raccogliere,"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "però tendenzialmente, diciamo, almeno in famiglia, è sul colore che facciamo affidamento."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "A casa tua c’è un’usanza per l’olio nuovo?"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "Beh sì, appena moliamo l’olio nuovo, quello che si fa è assaggiarlo sul pane"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "e poi sulle cime di rape."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "Una volta superato il test del pane e delle cime di rape,"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "si può iniziare con l’olio nuovo."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "Come spiegheresti la Coratina a chi non l’ha mai assaggiata?"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "L’olio della Coratina è un olio molto importante,"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "nel senso che, a differenza di altri oli, è molto aromatico, estremamente aromatico."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "Quindi, diciamo, soprattutto quando è appena molito, fa a cazzotti un po’ con tutti gli ingredienti di un piatto,"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "e quindi quando è fresco è bene metterlo su piatti paradossalmente poveri,"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "in cui non hai grande spinta."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "Poi, man mano che matura e che perde quelle note molto forti,"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "può essere utilizzato per tutto,"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "sostanzialmente. È quello che noi facciamo."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "Hai seguito la storia della regola europea sugli steroli?"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "Cosa ha voluto dire per chi produce a Corato?"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "Sinceramente non sono a conoscenza di questa legge sugli steroli,"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "anche perché la maggior parte dell’olio che noi produciamo è per uso personale:"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "lo regaliamo a parenti, al massimo ad amici."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "Quindi, diciamo, in un certo qual senso non ci tocca più di tanto."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "Il nostro olio viene utilizzato ampiamente come olio da taglio,"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "soprattutto al Nord Italia: infatti la maggior parte delle olive che vengono raccolte qui da noi"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "vengono poi spedite al Nord per il taglio degli oli del Nord,"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "per conferirgli una maggiore sapidità, note più decise."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "Quindi in qualche modo si sta penalizzando un prodotto che di per sé è già penalizzato dal mercato,"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "perché non c’è una gestione a mo’ di cooperativa, a mo’ di consorzio, del prodotto stesso."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "Per cui si vende il nostro prodotto e non si sa dove va a finire,"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "e molto spesso va a finire magari in oli che vengono venduti a prezzi molto più alti del nostro,"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "a discapito del nostro stesso prodotto."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "Cosa diresti a chi pensa di lasciar perdere gli olivi di famiglia?"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "Beh, credo che rinuncerebbe a parte della propria storia,"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "nel senso che la raccolta delle olive da sempre, almeno in famiglia, ha rappresentato un momento di ritrovo con i parenti,"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "un momento di ritrovo della famiglia stessa."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "Quindi lasciare gli olivi di famiglia è un po’ come lasciare le proprie radici, come far morire le proprie radici."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "Cos’è l’oggetto che hai portato e da dove viene?"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "L’oggetto che ho portato è l’Oki."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "Questo perché naturalmente, non essendo abituati alla raccolta delle olive,"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "l’unica cosa che ti aiuta il giorno prima e il giorno dopo a sopportare tutti i dolori che ti vengono durante la raccolta è proprio l’Oki."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "Ci sarebbero stati tanti altri oggetti da poter portare, come magari la mazza o i panni,"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "però naturalmente le mazze cambiano di anno in anno, quindi non ce n’è una stabile."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "C’è una parola anche in dialetto che riassume la raccolta delle olive?"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "«Dèu gràzzie»: significa «Dio, grazie»."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "E solitamente i contadini, all’inizio della raccolta delle olive, la proferivano tutti quanti insieme,"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "quasi tipo un auspicio, quasi come l’itadakimasu in Giappone prima di mangiare."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "Era questa formula di rito, che serviva appunto a ingraziarsi Dio affinché tutto procedesse nel migliore dei modi possibili."
+  }
+ ],
+ "en": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "Introduce yourself: who are you, what do you do, and what is your connection to the olive trees?"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "I’m Roberto D’Introno, I’m a programmer, and I look after olives because we have some family land,"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "so I think it’s since I was six that I’ve been going to the family fields for the olive harvest."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "Keep in mind I’m 38: that means I’ve done 32 years of olive harvests."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "In November, out in the fields, what do you feel? Smells, sounds, the cold?"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "In November, during the olive harvest, you smell the dew, the damp,"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "you smell the shaker, the burnt petrol,"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "and the friction of the shaker against the wood, which smells a bit like peanuts."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "Yes, the cold rules everything, but only for the first few minutes, because once you warm up you’re not cold anymore, let’s say."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "You often hear birds, you hear other people sharing the same hard work of the olive harvest,"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "so it’s true that the shakers make a difference."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "Tell us about a harvest day today, from when you get up to when you take the olives to the mill."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "I usually get up at six; by half past six we load the vehicles, we load the nets, we load all the equipment we need,"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "and by seven the nets are already laid out in the fields and we start harvesting."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "Everyone, let’s say, has their own role, their own clear task,"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "which might be carrying the shaker, carrying the olive beater, holding the pole,"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "pulling the nets, loading the olives."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "And, let’s say, we try to get through the day as well as we can."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "What has changed since your parents or grandparents did the harvest?"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "Well, a huge amount has changed, starting with the nets, because the nets used to be made of very heavy cotton,"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "so they got wet, they got muddy,"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "and they became heavier than the olives they were carrying."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "Then those nets were replaced with nylon nets,"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "which, luckily, don’t have that kind of problem."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "And it was also unthinkable to use poles"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "or to hit the tree very hard, because nobody wanted to damage it,"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "so very often things went much more slowly,"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "taking much more care of the tree."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "In fact, let’s say, when my grandmother came along, when we were harvesting,"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "it was quite traumatic, because of course she was used to the way she harvested,"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "so every time: “Don’t hit the tree, pick the olives up off the ground”,"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "and so the harvest took twice as long"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "just, let’s say, because of that extreme sensitivity"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "towards the harvest."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "What happens when you take the olives to the mill? What do you look at? What do you check?"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "When I take the olives to the mill, well, the first thing to do"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "is always to pay attention while the olives are weighed,"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "because, let’s say, that’s the moment when it’s easiest"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "for there to be mistakes or tricks on the mill’s side:"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "so the double weighing, on the way in and on the way out."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "And above all making sure that the olives, let’s say,"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "all get put in the same place"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "and that nothing gets lost."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "Then, during the milling itself, of course always checking"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "that every crate of olives you brought in actually gets milled"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "and making sure they don’t get mixed up with other people’s batches,"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "because of course, let’s say, what happens"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "is that once the olives have been crushed,"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "they go into the mixers,"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "and if during that stage your neighbour’s valve is unluckily left open,"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "your olives end up with your neighbour."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "So you have to keep an eye on pretty much everything,"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "mostly to avoid getting ripped off, basically."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "How can you tell if the oil is good?"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "Well, let’s say it’s mostly what you’ve been told over time,"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "meaning that the greener it is, the better it is."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "So if you see a nice green oil,"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "it’s because it was made from very green olives,"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "and so it’s a fresher product."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "If instead the olives have already reached a certain ripeness,"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "the oil is a bit darker and maybe has more sediment."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "So, let’s say, it also depends a bit on the year, on what you end up harvesting,"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "but generally, let’s say, at least in my family, we rely on the colour."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "Does your family have a custom for the new oil?"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "Well yes, as soon as we mill the new oil, what we do is taste it on bread"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "and then on turnip greens."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "Once it has passed the bread and turnip greens test,"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "you can start using the new oil."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "How would you explain Coratina to someone who has never tasted it?"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "Coratina oil is a very important oil,"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "in the sense that, unlike other oils, it’s very aromatic, extremely aromatic."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "So, let’s say, especially when it’s just been milled, it clashes a bit with every ingredient in a dish,"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "so when it’s fresh it’s best to put it on dishes that are, paradoxically, simple,"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "without much strong flavour of their own."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "Then, as it matures and loses those very strong notes,"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "it can be used for everything,"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "basically. That’s what we do."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "Have you followed the story of the European rule on sterols?"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "What has it meant for people who produce oil in Corato?"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "Honestly, I don’t know about this law on sterols,"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "partly because most of the oil we produce is for our own use:"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "we give it to relatives, at most to friends."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "So, let’s say, in a way it doesn’t affect us that much."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "Our oil is widely used as a blending oil,"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "especially in northern Italy: in fact most of the olives harvested here"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "are then sent north to be blended with northern oils,"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "to give them more savouriness and stronger notes."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "So in a way we’re penalising a product that’s already penalised by the market,"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "because there’s no cooperative-style, consortium-style management of the product itself."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "So our product gets sold and nobody knows where it ends up,"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "and very often it ends up in oils that sell at much higher prices than ours,"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "to the detriment of our own product."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "What would you say to someone thinking of giving up the family olive trees?"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "Well, I think they’d be giving up part of their own history,"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "in the sense that the olive harvest has always, at least in my family, been a time to get together with relatives,"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "a time for the family itself to come together."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "So giving up the family olive trees is a bit like leaving your roots behind, like letting your roots die."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "What is the object you brought, and where does it come from?"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "The object I brought is Oki, a common Italian painkiller."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "That’s because, of course, since we’re not used to harvesting olives,"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "the only thing that helps you, the day before and the day after, to cope with all the aches you get during the harvest is Oki."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "There were lots of other objects I could have brought, like the pole or the nets,"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "but of course the poles change from year to year, so there isn’t one that lasts."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "Is there a word in dialect that sums up the olive harvest?"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "“Dèu gràzzie”: it means “God, thank you”."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "And usually the farm workers, at the start of the olive harvest, would all say it together,"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "almost like a good-luck wish, almost like itadakimasu in Japan before eating."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "It was this ritual formula, meant to win God’s favour so that everything would go as well as possible."
+  }
+ ],
+ "fr": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "Présente-toi : qui es-tu, que fais-tu et quel lien as-tu avec les oliviers ?"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "Je suis Roberto D’Introno, je suis programmeur et je m’occupe des olives parce que nous avons des terres familiales,"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "et donc c’est depuis l’âge de six ans, je pense, que je vais dans les champs de la famille pour la récolte des olives."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "Sachez que j’ai 38 ans : ça fait 32 ans de récolte des olives."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "En novembre, à la campagne, que ressens-tu ? Les odeurs, les bruits, le froid ?"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "En novembre, pendant la récolte des olives, on sent l’odeur de la rosée, de l’humidité,"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "on sent l’odeur du vibreur, de l’essence brûlée,"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "et du frottement du vibreur contre le bois, qui sent un peu la cacahuète."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "Oui, c’est le froid qui domine, mais seulement les premières minutes, parce qu’une fois réchauffé, on n’a plus froid, disons."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "On entend souvent des oiseaux, on entend d’autres personnes qui partagent la même peine pendant la récolte,"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "donc c’est vrai que les vibreurs jouent un rôle."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "Raconte-nous une journée de récolte aujourd’hui, du lever jusqu’au moment où tu portes les olives au moulin."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "En général je me lève à six heures ; vers six heures et demie on charge les véhicules, les filets, tout le matériel nécessaire,"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "et à sept heures les filets sont déjà posés sur les terres et on commence la récolte."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "Chaque personne, disons, a son rôle, sa tâche bien définie,"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "qui peut être de porter le vibreur, porter le peigne électrique, tenir la gaule,"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "tirer les filets, charger les olives."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "Et, disons, on essaie de passer la journée le mieux possible."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "Qu’est-ce qui a changé depuis l’époque où tes parents ou tes grands-parents récoltaient ?"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "Eh bien, beaucoup de choses ont changé, à commencer par les filets, parce qu’avant ils étaient en coton très lourd,"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "alors ils se mouillaient, se couvraient de boue"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "et devenaient plus lourds que les olives qu’ils transportaient."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "Puis ces filets ont été remplacés par des filets en nylon"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "qui, heureusement, n’ont pas ce genre de problème."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "Il faut dire aussi qu’il était impensable d’utiliser des gaules"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "ou de frapper l’arbre très fort, parce qu’on ne voulait pas l’abîmer,"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "et donc très souvent on avançait beaucoup plus lentement,"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "en prenant beaucoup plus soin de l’arbre."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "D’ailleurs, quand ma grand-mère venait, quand on récoltait les olives,"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "c’était assez traumatisant, parce qu’elle était habituée à sa façon de récolter,"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "alors à chaque fois : « Ne frappe pas l’arbre, ramasse les olives par terre »,"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "et la récolte durait deux fois plus longtemps,"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "seulement, disons, à cause de cette extrême délicatesse"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "envers la récolte."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "Que se passe-t-il quand tu portes les olives au moulin ? Que regardes-tu ? Que vérifies-tu ?"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "Quand je porte les olives au moulin, bon, la première chose à faire"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "c’est de toujours faire attention pendant la pesée des olives,"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "parce que, disons, c’est le moment où il est le plus facile"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "qu’il y ait des erreurs ou des tricheries de la part du moulin :"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "d’où la double pesée, à l’entrée et à la sortie."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "Et puis surtout s’assurer que les olives, disons,"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "soient toutes placées au même endroit"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "et que rien ne se perde."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "Ensuite, pendant le pressage lui-même, bien sûr, toujours vérifier"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "que toutes les caisses d’olives apportées soient pressées"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "et s’assurer qu’elles ne se mélangent pas avec les lots d’autres personnes,"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "parce que, disons, ce qui se passe,"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "c’est qu’une fois les olives broyées,"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "elles passent dans les malaxeurs,"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "et si pendant cette phase la vanne de ton voisin reste ouverte par malheur,"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "tes olives finissent chez ton voisin."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "Bref, il faut surveiller un peu tout,"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "surtout pour éviter de se faire avoir, en fait."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "Comment sais-tu si l’huile est bonne ?"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "Disons que c’est surtout ce qu’on t’a dit au fil du temps,"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "c’est-à-dire que plus elle est verte, meilleure elle est."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "Donc si tu vois une belle huile verte,"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "c’est qu’elle a été faite avec des olives très vertes,"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "et que c’est un produit plus frais."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "Si au contraire les olives ont déjà atteint un certain degré de maturité,"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "l’huile est un peu plus foncée et a peut-être plus de dépôts."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "Donc, disons, ça dépend aussi un peu de l’année, de ce que tu récoltes,"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "mais en général, au moins dans la famille, c’est sur la couleur qu’on se fie."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "Chez toi, il y a une coutume pour l’huile nouvelle ?"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "Eh oui, dès qu’on presse l’huile nouvelle, on la goûte sur du pain"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "et puis sur des cime di rapa, des pousses de navet."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "Une fois le test du pain et des cime di rapa réussi,"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "on peut commencer l’huile nouvelle."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "Comment expliquerais-tu la Coratina à qui ne l’a jamais goûtée ?"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "L’huile de Coratina est une huile très puissante,"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "dans le sens où, contrairement à d’autres huiles, elle est très aromatique, extrêmement aromatique."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "Donc, surtout quand elle vient d’être pressée, elle se bagarre un peu avec tous les ingrédients d’un plat,"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "alors quand elle est fraîche, il vaut mieux la mettre sur des plats, paradoxalement, simples,"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "qui n’ont pas beaucoup de goût propre."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "Puis, à mesure qu’elle mûrit et perd ces notes très fortes,"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "elle peut servir pour tout,"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "en fait. C’est ce que nous faisons."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "As-tu suivi l’histoire de la règle européenne sur les stérols ?"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "Qu’est-ce que ça a changé pour les producteurs et productrices de Corato ?"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "Sincèrement, je ne connais pas cette loi sur les stérols,"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "aussi parce que la plupart de l’huile que nous produisons est pour notre usage personnel :"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "on l’offre à la famille, au maximum à des amis."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "Donc, disons, d’une certaine façon, ça ne nous touche pas tant que ça."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "Notre huile est largement utilisée comme huile de coupage,"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "surtout dans le nord de l’Italie : en fait la plupart des olives récoltées chez nous"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "sont ensuite envoyées au nord pour le coupage des huiles du nord,"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "pour leur donner plus de saveur et des notes plus marquées."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "Donc, d’une certaine manière, on pénalise un produit qui est déjà pénalisé par le marché,"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "parce qu’il n’y a pas de gestion du produit sous forme de coopérative ou de consortium."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "Si bien que notre produit se vend et on ne sait pas où il finit,"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "et très souvent il finit dans des huiles vendues bien plus cher que la nôtre,"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "au détriment de notre propre produit."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "Que dirais-tu à qui pense abandonner les oliviers de la famille ?"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "Eh bien, je pense que ce serait renoncer à une partie de sa propre histoire,"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "dans le sens où la récolte des olives a toujours été, au moins dans la famille, un moment de retrouvailles avec les proches,"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "un moment où la famille elle-même se retrouve."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "Donc abandonner les oliviers de la famille, c’est un peu comme abandonner ses racines, comme laisser mourir ses racines."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "Quel est l’objet que tu as apporté et d’où vient-il ?"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "L’objet que j’ai apporté, c’est l’Oki, un antidouleur courant en Italie."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "Parce que, bien sûr, comme on n’est pas habitué à la récolte des olives,"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "la seule chose qui t’aide la veille et le lendemain à supporter toutes les douleurs de la récolte, c’est justement l’Oki."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "Il y avait beaucoup d’autres objets à apporter, comme la gaule ou les filets,"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "mais bien sûr les gaules changent d’une année à l’autre, donc il n’y en a pas une qui dure."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "Y a-t-il un mot en dialecte qui résume la récolte des olives ?"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "« Dèu gràzzie » : ça veut dire « Dieu, merci »."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "Et d’habitude, au début de la récolte des olives, les gens de la campagne le disaient toutes et tous ensemble,"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "un peu comme un vœu, un peu comme l’itadakimasu au Japon avant de manger."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "C’était cette formule rituelle, qui servait justement à s’attirer la grâce de Dieu pour que tout se passe le mieux possible."
+  }
+ ],
+ "es": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "Preséntate: ¿quién eres, a qué te dedicas y qué relación tienes con los olivos?"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "Soy Roberto D’Introno, soy programador y me ocupo de las aceitunas porque tenemos unas tierras de la familia,"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "así que creo que desde los seis años voy a los campos de la familia para la cosecha de la aceituna."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "Tened en cuenta que tengo 38: eso quiere decir que llevo 32 años de cosechas de aceituna."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "En noviembre, en el campo, ¿qué sientes? ¿Olores, ruidos, el frío?"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "En noviembre, durante la cosecha de la aceituna, se huele el rocío, la humedad,"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "se huele el vibrador, la gasolina quemada,"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "y el roce del vibrador contra la madera, que huele un poco a cacahuete."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "Sí, el frío es el que manda, pero solo en los primeros minutos, porque luego, cuando entras en calor, ya no tienes frío, digamos."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "A menudo oyes pájaros, oyes a otras personas que comparten el mismo sufrimiento de la cosecha,"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "así que es verdad que los vibradores influyen."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "Cuéntanos un día de cosecha de hoy, desde que te levantas hasta que llevas las aceitunas a la almazara."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "Normalmente me levanto a las seis; a las seis y media cargamos los vehículos, cargamos las mallas, cargamos todo el equipo necesario,"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "y a las siete ya hemos tendido las mallas en el terreno y empezamos a cosechar."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "Cada persona, digamos, tiene su papel, su tarea bien definida,"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "que puede ser llevar el vibrador, llevar el vareador eléctrico, manejar la vara,"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "tirar de las mallas, cargar las aceitunas."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "Y, digamos, se intenta pasar el día de la mejor manera posible."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "¿Qué ha cambiado desde que cosechaban tus padres o tus abuelos?"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "Bueno, ha cambiado muchísimo, empezando por las mallas, porque antes eran de algodón muy pesado,"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "así que se mojaban, se llenaban de barro"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "y acababan pesando más que las propias aceitunas que llevaban."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "Luego esas mallas se sustituyeron por mallas de nailon"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "que, por suerte, no tienen ese tipo de problemas."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "Además, era impensable usar varas"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "o dar golpes muy fuertes al árbol, porque no se quería estropear,"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "así que muchas veces se iba mucho más despacio,"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "cuidando mucho más la planta."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "De hecho, cuando venía mi abuela, cuando cosechábamos,"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "era bastante traumático, porque ella estaba acostumbrada a su manera de cosechar,"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "y cada vez: «No le des golpes a la planta, recoge las aceitunas del suelo»,"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "y así la cosecha duraba el doble,"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "solo, digamos, por esa sensibilidad extrema"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "hacia la cosecha."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "¿Qué pasa cuando llevas las aceitunas a la almazara? ¿Qué miras? ¿Qué compruebas?"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "Cuando llevo las aceitunas a la almazara, bueno, lo primero que hay que hacer"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "es prestar siempre atención durante el pesaje de las aceitunas,"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "porque, digamos, es el momento en que es más fácil"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "que haya errores o trampas por parte de la almazara:"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "por eso la doble pesada, la de entrada y la de salida."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "Y sobre todo asegurarse de que las aceitunas, digamos,"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "se pongan todas en el mismo sitio"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "y de que no se pierda nada."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "Luego, durante la molienda misma, claro, comprobar siempre"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "que todas las cajas de aceitunas que has entregado se muelan"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "y asegurarse de que no se mezclen con las partidas de otras personas,"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "porque, claro, digamos, lo que pasa"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "es que, una vez molidas las aceitunas,"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "pasan a las batidoras,"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "y si durante esa fase, por mala suerte, se queda abierta la válvula de tu vecino,"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "tus aceitunas acaban en la de tu vecino."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "En fin, hay que controlarlo todo un poco,"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "sobre todo para que no te engañen, básicamente."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "¿Cómo sabes si el aceite es bueno?"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "Bueno, digamos que sobre todo es lo que te han dicho con el tiempo,"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "es decir, que cuanto más verde, más bueno."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "Así que si ves un aceite bien verde,"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "es porque se ha hecho con aceitunas muy verdes,"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "y por tanto es un producto más fresco."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "Si, en cambio, las aceitunas ya han alcanzado cierto grado de maduración,"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "el aceite es un poco más oscuro y quizá tiene más posos."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "Así que, digamos, también depende un poco del año, de lo que vayas a cosechar,"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "pero en general, digamos, al menos en la familia, nos fiamos del color."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "En tu casa, ¿hay alguna costumbre con el aceite nuevo?"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "Pues sí, en cuanto molemos el aceite nuevo, lo que se hace es probarlo en pan"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "y luego en grelos, las cime di rapa."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "Una vez superada la prueba del pan y de los grelos,"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "se puede empezar con el aceite nuevo."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "¿Cómo explicarías la Coratina a quien nunca la ha probado?"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "El aceite de Coratina es un aceite con mucho carácter,"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "en el sentido de que, a diferencia de otros aceites, es muy aromático, extremadamente aromático."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "Así que, digamos, sobre todo cuando está recién molido, se pelea un poco con todos los ingredientes de un plato,"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "y por eso, cuando es fresco, conviene ponerlo en platos, paradójicamente, sencillos,"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "sin mucho sabor propio."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "Luego, a medida que madura y pierde esas notas tan fuertes,"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "se puede usar para todo,"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "básicamente. Es lo que hacemos nosotros."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "¿Has seguido la historia de la norma europea sobre los esteroles?"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "¿Qué ha supuesto para quien produce en Corato?"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "Sinceramente, no conozco esa ley sobre los esteroles,"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "también porque la mayor parte del aceite que producimos es para uso personal:"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "se lo regalamos a la familia, como mucho a amistades."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "Así que, digamos, en cierto modo no nos afecta tanto."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "Nuestro aceite se usa mucho como aceite de corte,"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "sobre todo en el norte de Italia: de hecho, la mayoría de las aceitunas que se cosechan aquí"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "se mandan luego al norte para el corte de los aceites del norte,"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "para darles más sabor y notas más intensas."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "Así que, de algún modo, se está penalizando un producto que ya está penalizado por el mercado,"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "porque no hay una gestión del producto como cooperativa o como consorcio."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "Por eso nuestro producto se vende y no se sabe dónde acaba,"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "y muchas veces acaba en aceites que se venden a precios mucho más altos que el nuestro,"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "en perjuicio de nuestro propio producto."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "¿Qué le dirías a quien piensa en abandonar los olivos de la familia?"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "Bueno, creo que renunciaría a parte de su propia historia,"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "en el sentido de que la cosecha de la aceituna siempre, al menos en la familia, ha sido un momento de reunión con los parientes,"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "un momento de reunión de la propia familia."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "Así que dejar los olivos de la familia es un poco como dejar las propias raíces, como dejar morir las propias raíces."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "¿Qué objeto has traído y de dónde viene?"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "El objeto que he traído es el Oki, un analgésico muy común en Italia."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "Esto es porque, claro, como no estamos acostumbrados a la cosecha,"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "lo único que te ayuda el día antes y el día después a aguantar todos los dolores de la cosecha es precisamente el Oki."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "Había muchos otros objetos que podía traer, como la vara o las mallas,"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "pero las varas cambian de un año a otro, así que no hay una fija."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "¿Hay alguna palabra en dialecto que resuma la cosecha de la aceituna?"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "«Dèu gràzzie»: significa «Dios, gracias»."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "Y normalmente, al empezar la cosecha, la gente del campo la decía en voz alta, toda junta,"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "casi como un buen augurio, casi como el itadakimasu en Japón antes de comer."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "Era esta fórmula ritual, que servía precisamente para ganarse el favor de Dios y que todo saliera lo mejor posible."
+  }
+ ],
+ "ar": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "عرّف بنفسك: من أنت، وماذا تعمل، وما علاقتك بأشجار الزيتون؟"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "أنا روبرتو دينترونو، أعمل مبرمجًا، وأعتني بالزيتون لأن لدينا أراضي للعائلة،"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "وأظن أنني منذ السادسة من عمري أذهب إلى حقول العائلة لقطف الزيتون."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "عمري اليوم 38 سنة: أي أنني قضيت 32 سنة في قطف الزيتون."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "في نوفمبر، في الحقل، بماذا تشعر؟ الروائح، الأصوات، البرد؟"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "في نوفمبر، خلال قطف الزيتون، تُشمّ رائحة الندى والرطوبة،"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "وتُشمّ رائحة آلة الهزّ، ورائحة البنزين المحترق،"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "ورائحة احتكاك آلة الهزّ بالخشب، وهي تشبه رائحة الفول السوداني."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "نعم، البرد هو المسيطر، لكن في الدقائق الأولى فقط، لأنه بعد أن يدفأ الجسم لا يعود هناك برد."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "كثيرًا ما تُسمع أصوات الطيور، وأصوات أشخاص آخرين يتقاسمون مشقّة القطف نفسها،"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "لذلك صحيح أن آلات الهزّ تؤثّر."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "احكِ لنا عن يوم قطف اليوم، من لحظة استيقاظك حتى تأخذ الزيتون إلى المعصرة."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "عادةً أستيقظ في السادسة، وفي السادسة والنصف نحمّل السيارات والشباك وكل المعدّات اللازمة،"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "وفي السابعة تكون الشباك قد فُرشت في الأرض ونبدأ القطف."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "لكل شخص دوره ومهمّته المحدّدة،"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "مثل حمل آلة الهزّ، أو حمل الممشط الكهربائي، أو استعمال العصا الطويلة،"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "أو سحب الشباك، أو تحميل الزيتون."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "ونحاول أن يمرّ اليوم على أفضل وجه ممكن."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "ما الذي تغيّر منذ أيام قطف والديك أو أجدادك؟"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "تغيّر الكثير جدًا، بدءًا من الشباك، لأنها كانت في الماضي من القطن الثقيل جدًا،"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "فكانت تبتلّ وتتّسخ بالطين"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "وتصبح أثقل من الزيتون الذي تحمله."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "ثم استُبدلت هذه الشباك بشباك من النايلون"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "التي، لحسن الحظ، ليست فيها هذه المشكلة."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "وكان من غير الوارد أيضًا استعمال العصي"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "أو ضرب الشجرة بقوة، لأنه لم يكن أحد يريد إيذاءها،"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "فكان العمل في الغالب أبطأ بكثير،"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "مع عناية أكبر بكثير بالشجرة."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "وفعلًا، عندما كانت جدّتي تأتي معنا للقطف،"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "كان الأمر صعبًا بعض الشيء، لأنها كانت معتادة على طريقتها في القطف،"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "وفي كل مرة تقول: «لا تضرب الشجرة، اجمع الزيتون من الأرض»،"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "فكان القطف يستغرق ضعف الوقت،"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "فقط بسبب هذه الحساسية الشديدة"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "تجاه القطف."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "ماذا يحدث عندما تأخذ الزيتون إلى المعصرة؟ إلى ماذا تنظر؟ ماذا تتحقّق؟"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "عندما آخذ الزيتون إلى المعصرة، أول شيء يجب فعله"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "هو الانتباه دائمًا أثناء وزن الزيتون،"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "لأن تلك هي اللحظة التي يسهل فيها"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "أن تقع أخطاء أو غشّ من جهة المعصرة:"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "لذلك الوزن المزدوج، عند الدخول وعند الخروج."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "وقبل كل شيء التأكّد من أن الزيتون"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "يوضع كلّه في المكان نفسه"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "وأن لا يضيع منه شيء."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "ثم، أثناء العصر نفسه، يجب التحقّق دائمًا"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "من أن كل صناديق الزيتون التي سلّمتها قد عُصرت،"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "والتأكّد من أنها لا تختلط بدفعات أشخاص آخرين،"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "لأن ما يحدث"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "هو أنه بعد طحن الزيتون"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "يوضع في الخلّاطات،"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "وإذا بقي صمّام جارك مفتوحًا بالصدفة خلال هذه المرحلة،"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "يذهب زيتونك إلى جارك."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "باختصار، يجب مراقبة كل شيء تقريبًا،"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "وذلك قبل كل شيء لتجنّب الغشّ."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "كيف تعرف إن كان الزيت جيدًا؟"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "في الغالب هو ما قيل لك مع مرور الزمن،"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "أي أنه كلما كان أكثر خضرة كان أطيب."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "فإذا رأيت زيتًا أخضر جميلًا،"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "فذلك لأنه صُنع من زيتون أخضر جدًا،"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "وبالتالي هو منتج أكثر طزاجة."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "أما إذا كان الزيتون قد بلغ درجة معيّنة من النضج،"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "فيكون الزيت أغمق قليلًا وربما فيه رواسب أكثر."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "والأمر يتوقّف أيضًا على الموسم وعلى ما تقطفه،"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "لكن عمومًا، على الأقل في عائلتنا، نعتمد على اللون."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "هل لدى عائلتك عادة مع الزيت الجديد؟"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "نعم، ما إن نعصر الزيت الجديد حتى نتذوّقه على الخبز"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "ثم على براعم اللفت (تشيمه دي رابا)."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "وبعد أن ينجح في اختبار الخبز وبراعم اللفت،"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "يمكن البدء باستعمال الزيت الجديد."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "كيف تشرح زيت الكوراتينا لمن لم يتذوّقه أبدًا؟"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "زيت الكوراتينا زيت قويّ الحضور،"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "بمعنى أنه، على عكس زيوت أخرى، عطري جدًا، عطري للغاية."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "وخاصة عندما يكون معصورًا للتوّ، يتصارع قليلًا مع كل مكوّنات الطبق،"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "لذلك عندما يكون طازجًا يُفضّل وضعه على أطباق بسيطة، على عكس المتوقّع،"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "ليس لها طعم قوي خاص بها."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "ثم، مع نضجه وفقدانه تلك النكهات القوية جدًا،"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "يمكن استعماله لكل شيء،"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "تقريبًا. وهذا ما نفعله نحن."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "هل تابعت قصة القاعدة الأوروبية حول الستيرولات؟"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "ماذا عنت لمن ينتج الزيت في كوراتو؟"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "بصراحة، لا أعرف هذا القانون حول الستيرولات،"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "لأن معظم الزيت الذي ننتجه هو للاستعمال الشخصي:"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "نهديه للأقارب، وعلى الأكثر للأصدقاء."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "لذلك، بشكل ما، لا يمسّنا كثيرًا."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "زيتنا يُستعمل على نطاق واسع كزيت للخلط،"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "خاصة في شمال إيطاليا: في الواقع معظم الزيتون الذي يُقطف هنا"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "يُرسل بعد ذلك إلى الشمال لخلطه مع زيوت الشمال،"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "لإعطائها نكهة أغنى ولمسات أقوى."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "وهكذا يُظلم منتج هو أصلًا مظلوم في السوق،"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "لأنه لا توجد إدارة للمنتج على شكل تعاونية أو اتحاد منتجين."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "فيُباع منتجنا ولا يُعرف أين ينتهي،"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "وكثيرًا ما ينتهي في زيوت تُباع بأسعار أعلى بكثير من زيتنا،"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "على حساب منتجنا نفسه."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "ماذا تقول لمن يفكّر في التخلّي عن زيتون العائلة؟"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "أظن أنه تخلٍّ عن جزء من التاريخ الشخصي،"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "بمعنى أن قطف الزيتون كان دائمًا، على الأقل في عائلتنا، وقتًا للالتقاء بالأقارب،"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "وقتًا تجتمع فيه العائلة نفسها."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "لذلك فإن ترك زيتون العائلة يشبه ترك الجذور، يشبه ترك الجذور تموت."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "ما الشيء الذي أحضرته، ومن أين يأتي؟"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "الشيء الذي أحضرته هو «أوكي»، وهو مسكّن ألم شائع في إيطاليا."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "لأننا، طبعًا، غير معتادين على قطف الزيتون،"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "والشيء الوحيد الذي يساعد في اليوم السابق واليوم التالي على تحمّل كل الآلام التي تأتي مع القطف هو «أوكي»."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "كانت هناك أشياء أخرى كثيرة يمكن إحضارها، مثل العصا أو الشباك،"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "لكن العصي تتغيّر من سنة إلى أخرى، فلا توجد واحدة ثابتة."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "هل هناك كلمة باللهجة المحلية تلخّص قطف الزيتون؟"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "«ديو غراتسيه»: تعني «شكرًا يا الله»."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "وعادةً كان أهل الريف، في بداية القطف، يقولونها معًا بصوت واحد،"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "كأنها دعاء بالخير، مثل «إيتاداكيماس» في اليابان قبل الأكل."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "كانت عبارة طقسية، الغرض منها طلب رضا الله حتى يجري كل شيء على أفضل وجه ممكن."
+  }
+ ],
+ "ro": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "Prezintă-te: cine ești, ce faci și ce legătură ai cu măslinii?"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "Sunt Roberto D’Introno, sunt programator și mă ocup de măsline pentru că avem niște terenuri ale familiei,"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "așa că, de la vârsta de șase ani, cred, merg pe câmpurile familiei la culesul măslinelor."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "Gândiți-vă că am 38 de ani: asta înseamnă 32 de ani de cules de măsline."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "În noiembrie, la câmp, ce simți? Mirosuri, zgomote, frigul?"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "În noiembrie, la culesul măslinelor, se simte mirosul de rouă, de umezeală,"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "se simte mirosul scuturătorului, al benzinei arse,"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "și al frecării scuturătorului de lemn, care miroase cam a alune."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "Da, frigul e stăpân, dar doar în primele minute, pentru că apoi, după ce te încălzești, nu-ți mai e frig, să zicem."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "Des auzi păsări, auzi alte persoane care împart aceeași trudă a culesului,"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "deci e adevărat că scuturătoarele contează."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "Povestește-ne o zi de cules de azi, de când te trezești până când duci măslinele la presă."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "De obicei mă trezesc la șase; pe la șase și jumătate încărcăm mașinile, încărcăm plasele, încărcăm toate uneltele necesare,"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "iar la șapte plasele sunt deja întinse pe teren și începem culesul."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "Fiecare persoană, să zicem, are rolul ei, sarcina ei bine stabilită,"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "care poate fi să ducă scuturătorul, să ducă pieptenele electric, să țină prăjina,"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "să tragă plasele, să încarce măslinele."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "Și, să zicem, încercăm să trecem ziua cât mai bine cu putință."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "Ce s-a schimbat față de vremea când culegeau părinții sau bunicii tăi?"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "Păi, s-a schimbat enorm, începând cu plasele, pentru că înainte erau din bumbac foarte greu,"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "așa că se udau, se umpleau de noroi"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "și ajungeau mai grele decât măslinele pe care le cărau."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "Apoi plasele acestea au fost înlocuite cu plase de nailon"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "care, din fericire, nu au astfel de probleme."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "Apoi trebuie spus că era de neconceput să folosești prăjini"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "sau să lovești copacul foarte tare, pentru că nimeni nu voia să-l strice,"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "așa că de multe ori se lucra mult mai încet,"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "cu mult mai multă grijă pentru copac."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "De fapt, când venea bunica, când culegeam măslinele,"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "era destul de greu, pentru că ea era obișnuită cu felul ei de a culege,"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "și de fiecare dată: „Nu lovi copacul, adună măslinele de pe jos”,"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "așa că culesul dura de două ori mai mult,"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "doar, să zicem, din cauza acestei sensibilități extreme"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "față de cules."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "Ce se întâmplă când duci măslinele la presă? La ce te uiți? Ce verifici?"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "Când duc măslinele la presă, mă rog, primul lucru de făcut"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "e să urmărești mereu cântărirea măslinelor,"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "pentru că, să zicem, e momentul în care e cel mai ușor"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "să apară greșeli sau înșelătorii din partea presei:"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "de aceea cântărirea dublă, la intrare și la ieșire."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "Și mai ales să te asiguri că măslinele, să zicem,"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "sunt puse toate în același loc"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "și că nu se pierde nimic."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "Apoi, la presare, desigur, verifici mereu"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "că toate lăzile de măsline pe care le-ai adus sunt presate"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "și te asiguri că nu se amestecă cu loturile altor persoane,"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "pentru că, să zicem, ce se întâmplă"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "e că, după ce măslinele sunt zdrobite,"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "ajung în malaxoare,"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "și dacă în faza asta, din ghinion, rămâne deschisă valva vecinului,"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "măslinele tale ajung la vecin."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "Pe scurt, trebuie să verifici cam tot,"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "mai ales ca să nu te păcălească nimeni, practic."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "Cum îți dai seama dacă uleiul e bun?"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "Păi, să zicem că mai ales e ce ți s-a spus de-a lungul timpului,"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "adică, cu cât e mai verde, cu atât e mai bun."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "Deci, dacă vezi un ulei verde frumos,"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "e pentru că a fost făcut din măsline foarte verzi,"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "și deci e un produs mai proaspăt."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "Dacă în schimb măslinele au ajuns deja la un anumit grad de coacere,"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "uleiul e puțin mai închis și poate are mai mult depozit."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "Deci, să zicem, depinde și de an, de ce ajungi să culegi,"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "dar în general, cel puțin în familie, ne bazăm pe culoare."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "Acasă la tine există un obicei pentru uleiul nou?"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "Păi da, imediat ce presăm uleiul nou, îl gustăm pe pâine"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "și apoi pe cime di rapa, frunze de nap."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "După ce trece testul pâinii și al frunzelor de nap,"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "se poate începe cu uleiul nou."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "Cum ai explica Coratina cuiva care n-a gustat-o niciodată?"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "Uleiul de Coratina e un ulei foarte puternic,"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "în sensul că, spre deosebire de alte uleiuri, e foarte aromat, extrem de aromat."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "Așa că, mai ales când e proaspăt presat, se bate puțin cu toate ingredientele unui fel de mâncare,"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "și de aceea, când e proaspăt, e bine să-l pui pe mâncăruri, paradoxal, simple,"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "care nu au un gust prea puternic."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "Apoi, pe măsură ce se maturizează și pierde acele note foarte puternice,"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "poate fi folosit la orice,"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "practic. Asta facem noi."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "Ai urmărit povestea regulii europene despre steroli?"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "Ce a însemnat pentru cine produce ulei la Corato?"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "Sincer, nu știu de această lege despre steroli,"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "și pentru că cea mai mare parte din uleiul pe care îl producem e pentru uz personal:"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "îl dăruim rudelor, cel mult prietenilor."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "Deci, să zicem, într-un fel nu ne atinge prea mult."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "Uleiul nostru e folosit pe scară largă ca ulei de amestec,"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "mai ales în nordul Italiei: de fapt, majoritatea măslinelor culese aici la noi"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "sunt trimise apoi în nord pentru amestecul uleiurilor din nord,"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "ca să le dea mai mult gust și note mai puternice."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "Deci, într-un fel, se penalizează un produs care e deja penalizat de piață,"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "pentru că nu există o gestionare a produsului ca într-o cooperativă sau un consorțiu."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "Așa că produsul nostru se vinde și nu se știe unde ajunge,"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "și de multe ori ajunge în uleiuri vândute la prețuri mult mai mari decât al nostru,"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "în detrimentul propriului nostru produs."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "Ce i-ai spune cuiva care se gândește să renunțe la măslinii familiei?"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "Păi, cred că ar renunța la o parte din propria istorie,"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "în sensul că, dintotdeauna, cel puțin în familie, culesul măslinelor a fost un moment de reîntâlnire cu rudele,"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "un moment în care familia însăși se adună."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "Deci a lăsa măslinii familiei e cam ca și cum ți-ai lăsa rădăcinile, ca și cum ți-ai lăsa rădăcinile să moară."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "Ce obiect ai adus și de unde vine?"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "Obiectul pe care l-am adus e Oki, un analgezic obișnuit în Italia."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "Asta pentru că, desigur, nefiind obișnuiți cu culesul măslinelor,"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "singurul lucru care te ajută în ziua de dinainte și în ziua de după să suporți toate durerile de la cules e chiar Oki."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "Ar fi fost multe alte obiecte de adus, cum ar fi prăjina sau plasele,"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "dar prăjinile se schimbă de la an la an, deci nu există una care să rămână."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "Există un cuvânt în dialect care să rezume culesul măslinelor?"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "„Dèu gràzzie”: înseamnă „Doamne, mulțumesc”."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "Și de obicei, la începutul culesului, oamenii de la țară îl rosteau cu toții împreună,"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "ca un fel de urare, aproape ca itadakimasu în Japonia înainte de masă."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "Era această formulă de ritual, care servea tocmai ca să câștige bunăvoința lui Dumnezeu, ca totul să meargă cât mai bine."
+  }
+ ],
+ "sq": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "Prezantohu: kush je, çfarë bën dhe çfarë lidhjeje ke me ullinjtë?"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "Jam Roberto D’Introno, jam programues dhe merrem me ullinjtë sepse kemi disa toka të familjes,"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "kështu që, mendoj, që nga mosha gjashtë vjeç shkoj në arat e familjes për vjeljen e ullinjve."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "Kini parasysh që jam 38 vjeç: do të thotë 32 vjet vjelje ullinjsh."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "Në nëntor, në fushë, çfarë ndien? Erëra, zhurma, të ftohtin?"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "Në nëntor, gjatë vjeljes së ullinjve, ndihet era e vesës, e lagështisë,"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "ndihet era e shkundësit, e benzinës së djegur,"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "dhe e fërkimit të shkundësit me drurin, që ka një erë si kikiriku."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "Po, i ftohti është zot, por vetëm në minutat e para, sepse pastaj, kur ngrohesh, nuk ke më ftohtë, le të themi."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "Shpesh dëgjon zogj, dëgjon njerëz të tjerë që ndajnë të njëjtin mundim të vjeljes,"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "pra është e vërtetë që shkundësit ndikojnë."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "Na trego një ditë vjeljeje sot, nga kur zgjohesh deri kur i çon ullinjtë në fabrikën e vajit."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "Zakonisht zgjohem në gjashtë; deri në gjashtë e gjysmë ngarkojmë mjetet, ngarkojmë rrjetat, ngarkojmë pajisjet e nevojshme,"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "dhe në shtatë i kemi shtruar rrjetat në tokë dhe fillojmë vjeljen."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "Secili person, le të themi, ka rolin e vet, detyrën e vet të qartë,"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "që mund të jetë të mbajë shkundësin, të mbajë krehrin elektrik, të përdorë shkopin,"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "të tërheqë rrjetat, të ngarkojë ullinjtë."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "Dhe, le të themi, përpiqemi ta kalojmë ditën sa më mirë."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "Çfarë ka ndryshuar nga koha kur vilnin prindërit ose gjyshërit e tu?"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "Epo, ka ndryshuar shumë, që nga rrjetat, sepse më parë rrjetat ishin prej pambuku shumë të rëndë,"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "prandaj laheshin, mbusheshin me baltë"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "dhe bëheshin më të rënda se vetë ullinjtë që mbanin."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "Pastaj këto rrjeta u zëvendësuan me rrjeta najloni"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "që, për fat, nuk e kanë këtë problem."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "Pastaj duhet thënë se ishte e paimagjinueshme të përdoreshin shkopinj"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "ose t’i bjerë pemës shumë fort, sepse nuk donte njeri ta dëmtonte,"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "prandaj shpesh puna ecte shumë më ngadalë,"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "duke u kujdesur shumë më tepër për pemën."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "Në fakt, kur vinte gjyshja, kur vilnim ullinjtë,"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "ishte mjaft e vështirë, sepse ajo ishte mësuar me mënyrën e saj të vjeljes,"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "dhe çdo herë: «Mos i bjer pemës, mblidhi ullinjtë nga toka»,"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "dhe kështu vjelja zgjaste dyfish,"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "vetëm, le të themi, për shkak të kësaj ndjeshmërie të skajshme"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "ndaj vjeljes."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "Çfarë ndodh kur i çon ullinjtë në fabrikën e vajit? Çfarë shikon? Çfarë kontrollon?"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "Kur i çoj ullinjtë në fabrikë, mirë, gjëja e parë që duhet bërë"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "është t’i kushtosh gjithmonë vëmendje peshimit të ullinjve,"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "sepse, le të themi, është momenti kur është më e lehtë"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "që të ndodhin gabime ose mashtrime nga ana e fabrikës:"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "prandaj peshimi i dyfishtë, në hyrje dhe në dalje."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "Dhe mbi të gjitha të sigurohesh që ullinjtë, le të themi,"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "të vendosen të gjithë në të njëjtin vend"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "dhe që të mos humbasë asgjë."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "Pastaj, gjatë shtrydhjes, sigurisht, kontrollon gjithmonë"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "që të gjitha arkat e ullinjve që ke sjellë të shtrydhen"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "dhe sigurohesh që të mos përzihen me ngarkesat e njerëzve të tjerë,"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "sepse, le të themi, ajo që ndodh"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "është që, pasi ullinjtë bluhen,"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "futen në përzierëset,"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "dhe nëse gjatë kësaj faze, për fatkeqësi, mbetet hapur valvula e fqinjit,"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "ullinjtë e tu përfundojnë te fqinji."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "Me pak fjalë, duhet kontrolluar pak a shumë gjithçka,"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "kryesisht që të mos të mashtrojë njeri, në thelb."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "Si e kupton nëse vaji është i mirë?"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "Epo, le të themi se kryesisht është ajo që të kanë thënë me kalimin e kohës,"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "domethënë, sa më i gjelbër, aq më i mirë."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "Pra, nëse sheh një vaj të gjelbër të bukur,"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "është sepse është bërë nga ullinj shumë të gjelbër,"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "dhe pra është një produkt më i freskët."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "Nëse përkundrazi ullinjtë kanë arritur tashmë një shkallë pjekurie,"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "vaji është pak më i errët dhe ndoshta ka më shumë llum."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "Pra, le të themi, varet edhe pak nga viti, nga ajo që vjel,"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "por në përgjithësi, të paktën në familje, i besojmë ngjyrës."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "Në shtëpinë tënde ka ndonjë zakon për vajin e ri?"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "Epo po, sapo shtrydhim vajin e ri, e shijojmë mbi bukë"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "dhe pastaj mbi cime di rapa, gjethe rrepe."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "Pasi kalon provën e bukës dhe të gjetheve të rrepës,"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "mund të fillohet me vajin e ri."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "Si do ta shpjegoje Coratinën për dikë që nuk e ka provuar kurrë?"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "Vaji i Coratinës është një vaj shumë i fortë,"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "në kuptimin që, ndryshe nga vajrat e tjerë, është shumë aromatik, jashtëzakonisht aromatik."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "Prandaj, sidomos kur është sapo shtrydhur, zihet pak me të gjithë përbërësit e një gjelle,"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "dhe kur është i freskët, është mirë ta hedhësh mbi gjellë, çuditërisht, të thjeshta,"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "që nuk kanë shije shumë të fortë."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "Pastaj, ndërsa piqet dhe humbet ato nota shumë të forta,"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "mund të përdoret për gjithçka,"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "në thelb. Kështu bëjmë ne."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "A e ke ndjekur historinë e rregullës evropiane për sterolet?"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "Çfarë ka sjellë për ata që prodhojnë në Corato?"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "Sinqerisht, nuk e di këtë ligj për sterolet,"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "edhe sepse pjesa më e madhe e vajit që prodhojmë është për përdorim personal:"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "ua dhurojmë të afërmve, më së shumti miqve."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "Pra, le të themi, në një farë mënyre nuk na prek shumë."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "Vaji ynë përdoret gjerësisht si vaj për përzierje,"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "sidomos në Italinë e Veriut: në fakt, shumica e ullinjve që vilen këtu tek ne"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "dërgohen pastaj në veri për përzierjen e vajrave të veriut,"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "për t’u dhënë më shumë shije dhe nota më të forta."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "Pra, në një farë mënyre, po penalizohet një produkt që tashmë është i penalizuar nga tregu,"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "sepse nuk ka një menaxhim të produktit si kooperativë apo konsorcium."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "Kështu produkti ynë shitet dhe nuk dihet ku përfundon,"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "dhe shumë shpesh përfundon në vajra që shiten me çmime shumë më të larta se i yni,"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "në dëm të produktit tonë."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "Çfarë do t’i thoshe dikujt që mendon të heqë dorë nga ullinjtë e familjes?"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "Epo, mendoj se do të hiqte dorë nga një pjesë e historisë së vet,"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "në kuptimin që vjelja e ullinjve gjithmonë, të paktën në familje, ka qenë një moment takimi me të afërmit,"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "një moment kur vetë familja bashkohet."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "Pra, të lësh ullinjtë e familjes është pak si të lësh rrënjët, si t’i lësh rrënjët të vdesin."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "Cili është objekti që ke sjellë dhe nga vjen?"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "Objekti që kam sjellë është Oki, një qetësues dhimbjesh i zakonshëm në Itali."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "Kjo sepse, sigurisht, duke mos qenë të mësuar me vjeljen e ullinjve,"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "e vetmja gjë që të ndihmon një ditë më parë dhe një ditë më pas të durosh të gjitha dhimbjet e vjeljes është pikërisht Oki."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "Do të kishte shumë objekte të tjera për të sjellë, si shkopi ose rrjetat,"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "por shkopinjtë ndryshojnë nga viti në vit, prandaj nuk ka një që të mbetet."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "A ka një fjalë në dialekt që e përmbledh vjeljen e ullinjve?"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "«Dèu gràzzie»: do të thotë «Zot, faleminderit»."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "Dhe zakonisht, në fillim të vjeljes, njerëzit e fshatit e thoshin të gjithë së bashku,"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "si një urim, pothuajse si itadakimasu në Japoni para ngrënies."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "Ishte kjo formulë rituale, që shërbente pikërisht për të fituar hirin e Zotit, që gjithçka të shkonte sa më mirë."
+  }
+ ],
+ "uk": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "Представся: хто ти, чим займаєшся і який у тебе зв’язок з оливами?"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "Я Роберто Д’Інтроно, я програміст і доглядаю за оливками, бо в нас є сімейна земля,"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "тож, думаю, ще з шести років я їжджу на сімейні поля збирати оливки."
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "Зважте, що мені 38: це означає 32 роки збору оливок."
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "Що ти відчуваєш у полі в листопаді? Запахи, звуки, холод?"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "У листопаді, під час збору оливок, відчувається запах роси, вологи,"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "відчувається запах струшувача, горілого бензину,"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "і тертя струшувача об деревину — це пахне трохи як арахіс."
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "Так, холод панує, але тільки в перші хвилини, бо потім, коли зігрієшся, вже не холодно, скажімо так."
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "Часто чути птахів, чути інших людей, які поділяють ту саму працю збору,"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "тож це правда, що струшувачі впливають."
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "Розкажи про день збору сьогодні: від підйому до того, як везеш оливки на олійню."
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "Зазвичай я встаю о шостій; до пів на сьому ми вантажимо машини, сітки, усе потрібне знаряддя,"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "а о сьомій сітки вже розстелені на землі, і ми починаємо збір."
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "У кожної людини, скажімо, своя роль, своє чітке завдання:"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "нести струшувач, нести електричний гребінь, орудувати жердиною,"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "тягнути сітки, вантажити оливки."
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "І, скажімо, день намагаємося провести якнайкраще."
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "Що змінилося відтоді, як збирали твої батьки чи дідусі й бабусі?"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "Ну, змінилося дуже багато, починаючи із сіток, бо раніше вони були з дуже важкої бавовни,"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "тож вони намокали, бруднилися в болоті"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "й ставали важчими за самі оливки, які в них несли."
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "Потім ці сітки замінили нейлоновими,"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "у яких, на щастя, немає такої проблеми."
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "Треба сказати й те, що тоді було немислимо користуватися жердинами"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "чи сильно бити по дереву, бо його не хотіли пошкодити,"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "тож дуже часто працювали значно повільніше,"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "набагато дбайливіше ставлячись до дерева."
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "Власне, коли приходила бабуся, коли ми збирали оливки,"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "було доволі важко, бо вона звикла збирати по-своєму,"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "і щоразу: «Не бий дерево, збирай оливки з землі»,"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "тож збір тривав удвічі довше,"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "лише, скажімо, через цю надзвичайну делікатність"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "у ставленні до збору."
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "Що відбувається, коли ти привозиш оливки на олійню? На що дивишся? Що перевіряєш?"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "Коли я привожу оливки на олійню, ну, перше, що треба зробити, —"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "це завжди уважно стежити за зважуванням оливок,"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "бо, скажімо, саме тоді найлегше"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "можуть статися помилки чи шахрайство з боку олійні:"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "тому подвійне зважування, на вході й на виході."
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "А головне — переконатися, що оливки, скажімо,"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "кладуть усі в одне місце"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "і що нічого не губиться."
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "Потім, під час самого віджиму, звісно, треба завжди перевіряти,"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "щоб усі ящики оливок, які привезли, справді віджали,"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "і стежити, щоб вони не змішалися з партіями інших людей,"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "бо, скажімо, відбувається ось що:"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "коли оливки подрібнили,"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "їх кладуть у мішалки,"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "і якщо на цьому етапі, на лихо, лишається відкритим клапан сусіда,"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "твої оливки потрапляють до сусіда."
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "Одне слово, треба стежити майже за всім,"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "головним чином для того, щоб тебе не обдурили."
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "Як зрозуміти, чи олія добра?"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "Ну, скажімо, здебільшого це те, що тобі казали з роками:"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "чим зеленіша, тим смачніша."
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "Тож якщо бачиш гарну зелену олію,"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "це тому, що її зробили з дуже зелених оливок,"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "отже, продукт свіжіший."
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "А якщо оливки вже досягли певної стиглості,"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "олія трохи темніша й, можливо, має більше осаду."
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "Тож, скажімо, це залежить і від року, від того, що збираєш,"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "але загалом, принаймні в нашій родині, ми покладаємося на колір."
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "Чи є у твоїй родині звичай, пов’язаний з новою олією?"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "Так, щойно ми вичавили нову олію, її куштують на хлібі,"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "а потім на чіме ді рапа — листі ріпи."
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "Коли олія пройшла випробування хлібом і листям ріпи,"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "можна починати нову олію."
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "Як би ти пояснив Коратину тому, хто її ніколи не куштував?"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "Олія Коратина — дуже яскрава олія,"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "у тому сенсі, що, на відміну від інших, вона дуже ароматна, надзвичайно ароматна."
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "Тож, скажімо, особливо коли вона щойно віджата, вона трохи «б’ється» з усіма інгредієнтами страви,"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "і тому, поки вона свіжа, її краще додавати до, як не дивно, простих страв,"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "які не мають сильного власного смаку."
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "Потім, коли вона дозріває й втрачає ці дуже сильні ноти,"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "її можна використовувати для всього,"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "по суті. Так ми й робимо."
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "Чи стежив ти за історією європейського правила щодо стеролів?"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "Що воно означало для тих, хто виробляє олію в Корато?"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "Чесно кажучи, я не знаю цього закону про стероли,"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "ще й тому, що більшість олії, яку ми виробляємо, — для власного вжитку:"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "ми даруємо її родичам, щонайбільше друзям."
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "Тож, скажімо, певною мірою це нас не дуже стосується."
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "Нашу олію широко використовують як олію для купажу,"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "особливо на півночі Італії: насправді більшість оливок, які збирають у нас,"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "потім відправляють на північ для купажу з північними оліями,"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "щоб надати їм більше смаку й сильніших нот."
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "Тож певним чином ми ставимо в гірше становище продукт, який і так у невигідному становищі на ринку,"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "бо немає управління продуктом у формі кооперативу чи консорціуму."
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "Тому наш продукт продають, і невідомо, куди він потрапляє,"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "і дуже часто він опиняється в оліях, які продають значно дорожче за нашу,"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "на шкоду нашому ж продукту."
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "Що б ти сказав тим, хто думає покинути сімейні оливи?"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "Ну, думаю, це означало б відмовитися від частини власної історії,"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "у тому сенсі, що збір оливок завжди, принаймні в нашій родині, був часом зустрічі з родичами,"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "часом, коли збирається сама родина."
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "Тож покинути сімейні оливи — це трохи як покинути своє коріння, як дати своєму корінню загинути."
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "Що за предмет ти приніс і звідки він?"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "Предмет, який я приніс, — це «Окі», поширене в Італії знеболювальне."
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "Бо, звісно, ми не звикли до збору оливок,"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "і єдине, що допомагає напередодні й наступного дня витримати всі болі від збору, — це саме «Окі»."
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "Можна було б принести багато інших речей, наприклад жердину чи сітки,"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "але жердини змінюються з року в рік, тож немає однієї постійної."
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "Чи є слово діалектом, яке підсумовує збір оливок?"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "«Деу ґраццьє»: це означає «Боже, дякую»."
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "І зазвичай на початку збору оливок сільські люди промовляли його всі разом,"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "майже як побажання, майже як «ітадакімасу» в Японії перед їжею."
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "Це була така ритуальна формула, щоб здобути Божу ласку і щоб усе пройшло якнайкраще."
+  }
+ ],
+ "ja": [
+  {
+   "inizio": 6.14,
+   "fine": 10.0,
+   "domanda": true,
+   "testo": "自己紹介をお願いします。どんな仕事をしていて、オリーブの木とはどんな関わりがありますか？"
+  },
+  {
+   "inizio": 10.96,
+   "fine": 22.52,
+   "domanda": false,
+   "testo": "ロベルト・ディントローノです。プログラマーですが、家族の土地があるので、オリーブの世話もしています。"
+  },
+  {
+   "inizio": 23.18,
+   "fine": 31.9,
+   "domanda": false,
+   "testo": "たぶん6歳のころから、オリーブの収穫のために家族の畑に通っています。"
+  },
+  {
+   "inizio": 31.9,
+   "fine": 38.64,
+   "domanda": false,
+   "testo": "今38歳なので、オリーブの収穫はもう32年やっていることになります。"
+  },
+  {
+   "inizio": 42.79,
+   "fine": 47.51,
+   "domanda": true,
+   "testo": "11月の畑では何を感じますか？ におい、音、寒さは？"
+  },
+  {
+   "inizio": 48.55,
+   "fine": 55.57,
+   "domanda": false,
+   "testo": "11月の収穫の時期には、朝露のにおい、湿気のにおいがします。"
+  },
+  {
+   "inizio": 55.67,
+   "fine": 62.73,
+   "domanda": false,
+   "testo": "振動機のにおい、燃えたガソリンのにおいもします。"
+  },
+  {
+   "inizio": 63.75,
+   "fine": 69.07,
+   "domanda": false,
+   "testo": "それから、振動機が木の幹にこすれるにおい。ピーナッツのようなにおいです。"
+  },
+  {
+   "inizio": 71.35,
+   "fine": 83.71,
+   "domanda": false,
+   "testo": "そうですね、寒さがいちばんきついです。でも最初の数分だけで、体が温まれば寒くなくなります。"
+  },
+  {
+   "inizio": 83.85,
+   "fine": 90.99,
+   "domanda": false,
+   "testo": "よく鳥の声が聞こえますし、同じように収穫の苦労を分け合っている人たちの声も聞こえます。"
+  },
+  {
+   "inizio": 91.21,
+   "fine": 93.73,
+   "domanda": false,
+   "testo": "だから、振動機の音の影響は確かにありますね。"
+  },
+  {
+   "inizio": 95.11,
+   "fine": 101.05,
+   "domanda": true,
+   "testo": "今の収穫の一日を教えてください。起きてから、オリーブを搾油所に運ぶまで。"
+  },
+  {
+   "inizio": 102.11,
+   "fine": 113.15,
+   "domanda": false,
+   "testo": "たいてい6時に起きて、6時半には車に荷物を積みます。ネットや必要な道具を積み込みます。"
+  },
+  {
+   "inizio": 113.27,
+   "fine": 119.15,
+   "domanda": false,
+   "testo": "7時にはもう畑にネットを広げて、収穫を始めます。"
+  },
+  {
+   "inizio": 119.17,
+   "fine": 122.73,
+   "domanda": false,
+   "testo": "一人ひとりに、はっきり決まった役割があります。"
+  },
+  {
+   "inizio": 122.73,
+   "fine": 127.71,
+   "domanda": false,
+   "testo": "振動機を持つ人、電動の叩き棒を持つ人、長い竿を持つ人、"
+  },
+  {
+   "inizio": 127.77,
+   "fine": 131.21,
+   "domanda": false,
+   "testo": "ネットを引っぱる人、オリーブを積む人。"
+  },
+  {
+   "inizio": 132.13,
+   "fine": 136.77,
+   "domanda": false,
+   "testo": "そうやって、一日をできるだけうまく乗り切ろうとします。"
+  },
+  {
+   "inizio": 137.53,
+   "fine": 141.35,
+   "domanda": true,
+   "testo": "ご両親やおじいさん、おばあさんの時代と比べて、何が変わりましたか？"
+  },
+  {
+   "inizio": 142.19,
+   "fine": 151.13,
+   "domanda": false,
+   "testo": "ものすごく変わりました。まずネットです。昔のネットはとても重い綿でできていて、"
+  },
+  {
+   "inizio": 151.13,
+   "fine": 154.61,
+   "domanda": false,
+   "testo": "濡れると泥だらけになって、"
+  },
+  {
+   "inizio": 154.98,
+   "fine": 158.71,
+   "domanda": false,
+   "testo": "運んでいるオリーブよりも重くなってしまいました。"
+  },
+  {
+   "inizio": 158.93,
+   "fine": 162.63,
+   "domanda": false,
+   "testo": "その後、ナイロンのネットに替わりました。"
+  },
+  {
+   "inizio": 162.63,
+   "fine": 167.09,
+   "domanda": false,
+   "testo": "ありがたいことに、ナイロンにはそういう問題がありません。"
+  },
+  {
+   "inizio": 167.27,
+   "fine": 172.19,
+   "domanda": false,
+   "testo": "それに、昔は竿を使うなんて考えられませんでした。"
+  },
+  {
+   "inizio": 172.19,
+   "fine": 177.77,
+   "domanda": false,
+   "testo": "木を強く叩くこともしませんでした。木を傷めたくなかったからです。"
+  },
+  {
+   "inizio": 177.77,
+   "fine": 180.67,
+   "domanda": false,
+   "testo": "だから、作業はずっとゆっくりで、"
+  },
+  {
+   "inizio": 182.79,
+   "fine": 184.95,
+   "domanda": false,
+   "testo": "木をとても大切に扱っていました。"
+  },
+  {
+   "inizio": 186.17,
+   "fine": 190.61,
+   "domanda": false,
+   "testo": "実際、祖母が収穫に来ると、"
+  },
+  {
+   "inizio": 190.61,
+   "fine": 196.07,
+   "domanda": false,
+   "testo": "けっこう大変でした。祖母は自分のやり方に慣れていたので、"
+  },
+  {
+   "inizio": 196.07,
+   "fine": 200.83,
+   "domanda": false,
+   "testo": "毎回「木を叩かないで、地面のオリーブを拾いなさい」と言うんです。"
+  },
+  {
+   "inizio": 200.83,
+   "fine": 203.99,
+   "domanda": false,
+   "testo": "それで収穫に倍の時間がかかりました。"
+  },
+  {
+   "inizio": 203.99,
+   "fine": 210.13,
+   "domanda": false,
+   "testo": "収穫に対して、それほど"
+  },
+  {
+   "inizio": 210.13,
+   "fine": 211.77,
+   "domanda": false,
+   "testo": "繊細だったということです。"
+  },
+  {
+   "inizio": 216.0,
+   "fine": 220.96,
+   "domanda": true,
+   "testo": "オリーブを搾油所に持っていくと、何が起きますか？ 何を見て、何を確かめますか？"
+  },
+  {
+   "inizio": 221.96,
+   "fine": 225.16,
+   "domanda": false,
+   "testo": "オリーブを搾油所に持っていったら、まずやるべきことは、"
+  },
+  {
+   "inizio": 225.16,
+   "fine": 228.84,
+   "domanda": false,
+   "testo": "オリーブの計量のときに、いつも注意することです。"
+  },
+  {
+   "inizio": 230.2,
+   "fine": 234.08,
+   "domanda": false,
+   "testo": "なぜなら、その時がいちばん"
+  },
+  {
+   "inizio": 234.08,
+   "fine": 238.66,
+   "domanda": false,
+   "testo": "搾油所側のミスやごまかしが起きやすいからです。"
+  },
+  {
+   "inizio": 239.68,
+   "fine": 242.82,
+   "domanda": false,
+   "testo": "だから、入るときと出るときの二重計量をします。"
+  },
+  {
+   "inizio": 243.42,
+   "fine": 245.88,
+   "domanda": false,
+   "testo": "そして何より、オリーブが"
+  },
+  {
+   "inizio": 246.15,
+   "fine": 248.22,
+   "domanda": false,
+   "testo": "全部同じ場所に置かれているか、"
+  },
+  {
+   "inizio": 248.22,
+   "fine": 251.92,
+   "domanda": false,
+   "testo": "何もなくなっていないかを確かめます。"
+  },
+  {
+   "inizio": 251.98,
+   "fine": 257.12,
+   "domanda": false,
+   "testo": "それから搾油のときも、もちろん、"
+  },
+  {
+   "inizio": 257.12,
+   "fine": 262.7,
+   "domanda": false,
+   "testo": "持ち込んだオリーブのケースが全部搾られているか、"
+  },
+  {
+   "inizio": 262.7,
+   "fine": 268.3,
+   "domanda": false,
+   "testo": "ほかの人のロットと混ざっていないかを確かめます。"
+  },
+  {
+   "inizio": 268.3,
+   "fine": 273.28,
+   "domanda": false,
+   "testo": "というのも、"
+  },
+  {
+   "inizio": 273.42,
+   "fine": 276.28,
+   "domanda": false,
+   "testo": "オリーブを砕いたあと、"
+  },
+  {
+   "inizio": 277.3,
+   "fine": 281.08,
+   "domanda": false,
+   "testo": "ミキサーに入れるのですが、"
+  },
+  {
+   "inizio": 281.08,
+   "fine": 287.78,
+   "domanda": false,
+   "testo": "その段階で、運悪く隣の人のバルブが開いたままだと、"
+  },
+  {
+   "inizio": 287.78,
+   "fine": 289.86,
+   "domanda": false,
+   "testo": "自分のオリーブが隣の人のところへ行ってしまうんです。"
+  },
+  {
+   "inizio": 293.2,
+   "fine": 295.96,
+   "domanda": false,
+   "testo": "とにかく、全部に目を配らないといけません。"
+  },
+  {
+   "inizio": 295.96,
+   "fine": 302.44,
+   "domanda": false,
+   "testo": "結局は、だまされないためです。"
+  },
+  {
+   "inizio": 303.82,
+   "fine": 305.82,
+   "domanda": true,
+   "testo": "オイルがおいしいかどうかは、どうやって見分けますか？"
+  },
+  {
+   "inizio": 306.82,
+   "fine": 310.98,
+   "domanda": false,
+   "testo": "まあ、長年言い伝えられてきたことが大きいですね。"
+  },
+  {
+   "inizio": 310.98,
+   "fine": 314.5,
+   "domanda": false,
+   "testo": "緑色が濃いほどおいしい、と言われています。"
+  },
+  {
+   "inizio": 314.5,
+   "fine": 316.92,
+   "domanda": false,
+   "testo": "だから、きれいな緑色のオイルなら、"
+  },
+  {
+   "inizio": 316.92,
+   "fine": 321.22,
+   "domanda": false,
+   "testo": "とても青いオリーブから作られたということで、"
+  },
+  {
+   "inizio": 321.22,
+   "fine": 323.54,
+   "domanda": false,
+   "testo": "より新鮮な品だということです。"
+  },
+  {
+   "inizio": 323.54,
+   "fine": 327.44,
+   "domanda": false,
+   "testo": "反対に、オリーブがある程度熟していると、"
+  },
+  {
+   "inizio": 327.44,
+   "fine": 331.6,
+   "domanda": false,
+   "testo": "オイルは少し色が濃くなって、沈殿物も多くなります。"
+  },
+  {
+   "inizio": 331.6,
+   "fine": 337.2,
+   "domanda": false,
+   "testo": "その年の出来や、何を収穫したかにもよりますが、"
+  },
+  {
+   "inizio": 338.2,
+   "fine": 343.84,
+   "domanda": false,
+   "testo": "少なくとも我が家では、色を頼りにしています。"
+  },
+  {
+   "inizio": 344.2,
+   "fine": 346.56,
+   "domanda": true,
+   "testo": "家では、新しいオイルについて何か習わしがありますか？"
+  },
+  {
+   "inizio": 347.56,
+   "fine": 351.84,
+   "domanda": false,
+   "testo": "ええ、新しいオイルを搾ったら、まずパンにかけて味見をします。"
+  },
+  {
+   "inizio": 351.84,
+   "fine": 352.82,
+   "domanda": false,
+   "testo": "それから、チーメ・ディ・ラーパ（菜の花の一種）にかけます。"
+  },
+  {
+   "inizio": 353.16,
+   "fine": 356.74,
+   "domanda": false,
+   "testo": "パンとチーメ・ディ・ラーパの試験に合格したら、"
+  },
+  {
+   "inizio": 356.74,
+   "fine": 358.26,
+   "domanda": false,
+   "testo": "新しいオイルを使い始めます。"
+  },
+  {
+   "inizio": 362.87,
+   "fine": 366.07,
+   "domanda": true,
+   "testo": "食べたことのない人に、コラティーナをどう説明しますか？"
+  },
+  {
+   "inizio": 366.77,
+   "fine": 369.79,
+   "domanda": false,
+   "testo": "コラティーナのオイルは、とても存在感のあるオイルです。"
+  },
+  {
+   "inizio": 369.79,
+   "fine": 376.37,
+   "domanda": false,
+   "testo": "ほかのオイルと違って、香りがとても強い、非常に強いんです。"
+  },
+  {
+   "inizio": 376.37,
+   "fine": 383.13,
+   "domanda": false,
+   "testo": "特に搾りたてのときは、料理のどの材料ともぶつかり合ってしまいます。"
+  },
+  {
+   "inizio": 383.47,
+   "fine": 392.55,
+   "domanda": false,
+   "testo": "だから新しいうちは、意外にも素朴な料理にかけるのがいいんです。"
+  },
+  {
+   "inizio": 392.55,
+   "fine": 394.55,
+   "domanda": false,
+   "testo": "それ自体の味があまり強くない料理です。"
+  },
+  {
+   "inizio": 394.67,
+   "fine": 399.55,
+   "domanda": false,
+   "testo": "そして熟成して、あの強い風味がやわらぐと、"
+  },
+  {
+   "inizio": 399.55,
+   "fine": 402.29,
+   "domanda": false,
+   "testo": "どんな料理にも使えます。"
+  },
+  {
+   "inizio": 402.97,
+   "fine": 404.59,
+   "domanda": false,
+   "testo": "私たちもそうしています。"
+  },
+  {
+   "inizio": 404.59,
+   "fine": 407.63,
+   "domanda": true,
+   "testo": "ステロールに関するヨーロッパの規則の話は知っていますか？"
+  },
+  {
+   "inizio": 408.13,
+   "fine": 410.59,
+   "domanda": true,
+   "testo": "コラートの生産者にとって、どんな意味がありましたか？"
+  },
+  {
+   "inizio": 412.47,
+   "fine": 416.45,
+   "domanda": false,
+   "testo": "正直に言うと、そのステロールの規則のことは知りません。"
+  },
+  {
+   "inizio": 416.45,
+   "fine": 422.19,
+   "domanda": false,
+   "testo": "私たちが作るオイルのほとんどは自分たちで使うものですから。"
+  },
+  {
+   "inizio": 422.19,
+   "fine": 424.95,
+   "domanda": false,
+   "testo": "親戚にあげたり、せいぜい友人にあげたりする程度です。"
+  },
+  {
+   "inizio": 424.95,
+   "fine": 429.91,
+   "domanda": false,
+   "testo": "だから、ある意味、あまり関係がないんです。"
+  },
+  {
+   "inizio": 429.91,
+   "fine": 434.91,
+   "domanda": false,
+   "testo": "私たちのオイルは、ブレンド用のオイルとして広く使われています。"
+  },
+  {
+   "inizio": 434.91,
+   "fine": 439.15,
+   "domanda": false,
+   "testo": "特に北イタリアで。実際、ここで収穫されるオリーブのほとんどは、"
+  },
+  {
+   "inizio": 439.15,
+   "fine": 442.99,
+   "domanda": false,
+   "testo": "北へ送られて、北のオイルとブレンドされます。"
+  },
+  {
+   "inizio": 442.99,
+   "fine": 446.87,
+   "domanda": false,
+   "testo": "味に深みと、はっきりした風味を加えるためです。"
+  },
+  {
+   "inizio": 446.87,
+   "fine": 452.01,
+   "domanda": false,
+   "testo": "つまり、もともと市場で不利な立場にある品を、さらに不利にしているんです。"
+  },
+  {
+   "inizio": 452.01,
+   "fine": 461.03,
+   "domanda": false,
+   "testo": "協同組合や組合のような形で、品物を管理する仕組みがないからです。"
+  },
+  {
+   "inizio": 461.03,
+   "fine": 465.43,
+   "domanda": false,
+   "testo": "だから、私たちの品は売られても、どこへ行くのかわかりません。"
+  },
+  {
+   "inizio": 465.43,
+   "fine": 470.69,
+   "domanda": false,
+   "testo": "そして多くの場合、私たちのオイルよりずっと高い値段で売られるオイルに入ってしまいます。"
+  },
+  {
+   "inizio": 470.69,
+   "fine": 473.23,
+   "domanda": false,
+   "testo": "私たち自身の品が損をしているんです。"
+  },
+  {
+   "inizio": 473.23,
+   "fine": 477.49,
+   "domanda": true,
+   "testo": "家のオリーブの木をやめようと考えている人に、何と言いますか？"
+  },
+  {
+   "inizio": 478.23,
+   "fine": 481.17,
+   "domanda": false,
+   "testo": "そうですね、自分の歴史の一部を手放すことになると思います。"
+  },
+  {
+   "inizio": 481.17,
+   "fine": 488.49,
+   "domanda": false,
+   "testo": "オリーブの収穫は昔から、少なくとも我が家では、親戚が集まる時間でした。"
+  },
+  {
+   "inizio": 488.49,
+   "fine": 491.37,
+   "domanda": false,
+   "testo": "家族そのものが集まる時間でした。"
+  },
+  {
+   "inizio": 491.37,
+   "fine": 499.57,
+   "domanda": false,
+   "testo": "だから家のオリーブの木を手放すのは、自分の根っこを手放すような、根っこを枯らしてしまうようなことです。"
+  },
+  {
+   "inizio": 499.57,
+   "fine": 502.29,
+   "domanda": true,
+   "testo": "持ってきたものは何ですか？ どこから来たものですか？"
+  },
+  {
+   "inizio": 503.29,
+   "fine": 505.15,
+   "domanda": false,
+   "testo": "持ってきたのは「オキ」、イタリアでよく使われる痛み止めです。"
+  },
+  {
+   "inizio": 506.79,
+   "fine": 510.29,
+   "domanda": false,
+   "testo": "というのも、オリーブの収穫に慣れていないので、"
+  },
+  {
+   "inizio": 510.29,
+   "fine": 520.03,
+   "domanda": false,
+   "testo": "収穫の前の日も後の日も、収穫で出てくる体の痛みを乗り切る助けになるのは、オキだけなんです。"
+  },
+  {
+   "inizio": 520.03,
+   "fine": 527.39,
+   "domanda": false,
+   "testo": "ほかにも持ってこられるものはたくさんありました。竿やネットとか。"
+  },
+  {
+   "inizio": 527.39,
+   "fine": 534.41,
+   "domanda": false,
+   "testo": "でも竿は毎年替わるので、ずっと使っているものはないんです。"
+  },
+  {
+   "inizio": 534.41,
+   "fine": 538.81,
+   "domanda": true,
+   "testo": "方言で、オリーブの収穫を表す言葉はありますか？"
+  },
+  {
+   "inizio": 539.87,
+   "fine": 542.57,
+   "domanda": false,
+   "testo": "「デウ・グラッツィエ」。「神様、ありがとう」という意味です。"
+  },
+  {
+   "inizio": 542.57,
+   "fine": 550.97,
+   "domanda": false,
+   "testo": "昔は農家の人たちが、収穫の始まりにみんなで一緒に唱えていました。"
+  },
+  {
+   "inizio": 550.97,
+   "fine": 557.41,
+   "domanda": false,
+   "testo": "願掛けのようなもので、日本で食事の前に言う「いただきます」のようなものです。"
+  },
+  {
+   "inizio": 557.41,
+   "fine": 566.55,
+   "domanda": false,
+   "testo": "すべてができるだけうまくいくように、神様の恵みを願う決まり文句でした。"
+  }
+ ]
+}

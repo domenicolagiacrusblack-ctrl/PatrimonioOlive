@@ -1,0 +1,661 @@
+{
+  "codice": "it",
+  "dir": "ltr",
+  "ui": {
+    "sito": "L'olio di Corato",
+    "salta": "Salta al contenuto",
+    "menu": "Menu",
+    "menu_principale": "Menu principale",
+    "lingua_scegli": "Lingua",
+    "lettura": "Lettura",
+    "lettura_lungo": "Come vuoi leggere?",
+    "ascolta": "Ascolta",
+    "ferma": "Ferma",
+    "grandezza": "Grandezza del testo",
+    "piu_piccolo": "A− più piccolo",
+    "piu_grande": "A+ più grande",
+    "colori": "Colori",
+    "come_dispositivo": "Come il dispositivo",
+    "chiaro": "Chiaro",
+    "scuro": "Scuro",
+    "contrasto": "Contrasto",
+    "normale": "Normale",
+    "alto": "Alto",
+    "spazi": "Spazi e movimento",
+    "spazi_normali": "Spazi normali",
+    "piu_spazio": "Più spazio",
+    "anim_si": "Animazioni sì",
+    "anim_no": "Animazioni no",
+    "ripristina": "Torna come prima",
+    "nota_pannello": "Le scelte restano su questo dispositivo, il sito non le riceve. Esc chiude.",
+    "msg_cambiata": "Impostazione cambiata:",
+    "msg_ripristinate": "Impostazioni ripristinate e cancellate da questo dispositivo",
+    "msg_grande": "Testo più grande",
+    "msg_piccolo": "Testo più piccolo",
+    "msg_novoce": "Su questo dispositivo non c'è una voce per questa lingua. Puoi usare il lettore di schermo del sistema.",
+    "continua": "Continua il percorso",
+    "parole_pagina": "Parole di questa pagina",
+    "piede_descr": "Un progetto di formazione del Servizio Civile Universale. Raccontiamo l'olio di Corato con la voce di chi lo fa.",
+    "piede_tutti": "Per chiunque",
+    "licenza": "Testi e illustrazioni con licenza",
+    "nocookie": "Niente cookie, niente statistiche.",
+    "nav": {
+      "index": "Inizio",
+      "tradizione": "Tradizione",
+      "raccolta": "Raccolta",
+      "molitura": "Molitura",
+      "coratina": "Coratina",
+      "intervista": "Intervista",
+      "glossario": "Parole del mestiere",
+      "accessibilita": "Accessibilità",
+      "privacy": "Privacy"
+    },
+    "semplice": "In parole semplici",
+    "foto": "Foto",
+    "licenza_video": "Video con licenza",
+    "a_cura": "A cura di",
+    "progetto_di": "Progetto di",
+    "segnala": "Segnala un problema su GitHub"
+  },
+  "index": {
+    "titolo": "Inizio",
+    "h1": "L'olio di Corato",
+    "descrizione": "Come si raccolgono le olive e come si fa l'olio a Corato, in Puglia. Con un'intervista video sottotitolata in nove lingue.",
+    "luogo": "Corato, provincia di Bari",
+    "attacco": "In autunno, passando vicino a un frantoio, senti l'odore dell'olio nuovo: erba tagliata, carciofo, un po' di pepe. Questo sito racconta da dove arriva.",
+    "alt": "Illustrazione: un ramo di olivo con foglie verdi e argentate e olive allungate, alcune verdi, alcune viola scuro.",
+    "bott_video": "Guarda l'intervista",
+    "cifre_h2": "La Coratina in tre numeri",
+    "cifre_intro": "La Coratina è nata qui. Oggi è la varietà di olivo più coltivata in Puglia.",
+    "cifre": [
+      [
+        "70.000",
+        "ettari di Coratina in Puglia, quasi tutti in provincia di Bari",
+        "circa · Città dell'Olio"
+      ],
+      [
+        "20-23 kg",
+        "di olio da 100 kg di olive: una resa alta",
+        "Consiglio Oleicolo Internazionale"
+      ],
+      [
+        "Novembre",
+        "la seconda metà è il periodo migliore per raccoglierla",
+        "Università di Bari"
+      ]
+    ],
+    "perc_h2": "Dall'albero all'olio",
+    "capitoli": {
+      "tradizione": "Gli olivi secolari, le famiglie, l'olio che deve bastare tutto l'anno.",
+      "raccolta": "Reti, pertiche e mani fredde a novembre.",
+      "molitura": "Dalla macina di pietra al frantoio di oggi.",
+      "coratina": "Perché il suo olio pizzica, e cosa sta decidendo l'Europa.",
+      "intervista": "Una persona di Corato racconta la raccolta, il frantoio e un oggetto di famiglia."
+    }
+  },
+  "tradizione": {
+    "titolo": "La tradizione",
+    "descrizione": "Gli olivi secolari, le famiglie e i frantoi di Corato: la tradizione dell'olio raccontata in parole semplici.",
+    "attacco": "Uscendo da Corato, in quasi ogni direzione, si cammina tra gli olivi.",
+    "alt": "Illustrazione: un olivo secolare con il tronco largo, cavo e attorcigliato, su terra rossa.",
+    "breve": [
+      "A Corato si coltivano olivi da secoli.",
+      "Alcuni alberi hanno centinaia di anni.",
+      "La raccolta era un lavoro di tutta la famiglia.",
+      "L'olio di casa si teneva in grandi vasi e doveva durare un anno."
+    ],
+    "capitoli": [
+      "Il paese",
+      "Gli alberi",
+      "L'olio in casa",
+      "I frantoi"
+    ],
+    "s0_frase": "Un paese tra il mare e la <mark>Murgia</mark>.",
+    "s0_righe": [
+      [
+        "Dove",
+        "Nell'entroterra della provincia di Bari"
+      ],
+      [
+        "Tra",
+        "Il mare Adriatico e l'altopiano della Murgia"
+      ],
+      [
+        "Fa parte di",
+        "Associazione Nazionale Città dell'Olio"
+      ],
+      [
+        "Gli oliveti",
+        "Passano di generazione in generazione, divisi a ogni eredità"
+      ]
+    ],
+    "s1_frase": "Tronchi enormi, cavi, <mark>attorcigliati</mark>.",
+    "s1_sotto": "Tra Andria, Barletta, Canosa e Corato ci sono ancora olivi isolati, spesso ai bordi delle strade antiche. Raccontano com'era la campagna secoli fa.",
+    "s2_frase": "L'olio di casa doveva bastare <mark>tutto l'anno</mark>.",
+    "s2_righe": [
+      [
+        "Per",
+        "Cucinare, condire e, un tempo, accendere le lampade"
+      ],
+      [
+        "Dove",
+        "Al buio e al fresco"
+      ],
+      [
+        "In cosa",
+        "Grandi vasi di terracotta smaltata: le capase"
+      ]
+    ],
+    "s3_frase": "Ieri sottoterra, oggi in <mark>campagna</mark>.",
+    "s3_righe": [
+      [
+        "Ieri",
+        "Scavati sotto il livello della strada"
+      ],
+      [
+        "Perché",
+        "Più spazio e una temperatura costante: l'olio non deve gelare né scaldarsi"
+      ],
+      [
+        "Oggi",
+        "In campagna o nelle zone artigianali, con macchine moderne"
+      ]
+    ]
+  },
+  "raccolta": {
+    "titolo": "La raccolta",
+    "descrizione": "Quando e come si raccolgono le olive a Corato: a mano, con le pertiche, con le macchine.",
+    "attacco": "All'alba si stendono le reti. A sera le cassette devono essere già al frantoio.",
+    "alt": "Illustrazione: oliveto con una rete verde stesa sotto l'albero e una cassetta piena di olive.",
+    "breve": [
+      "Le olive si raccolgono in autunno, tra ottobre e dicembre.",
+      "Sotto gli alberi si stendono le reti.",
+      "Le olive si fanno cadere a mano, con bastoni o con macchine.",
+      "Poi vanno al frantoio presto, meglio lo stesso giorno."
+    ],
+    "quando_h2": "Quando",
+    "mesi": [
+      "Set",
+      "Ott",
+      "Nov",
+      "Dic",
+      "Gen"
+    ],
+    "mesi_aria": "Mesi della raccolta: novembre è il mese migliore, ottobre e dicembre vanno bene.",
+    "mesi_nota": "In giallo il periodo migliore per la Coratina.",
+    "come_h2": "Come si raccoglie",
+    "passi": [
+      [
+        "Le reti",
+        "Si stendono sotto la chioma, così le olive non si perdono e non si sporcano di terra."
+      ],
+      [
+        "A mano",
+        "Un tempo si staccavano ramo per ramo: la brucatura. Oppure si battevano i rami con le pertiche."
+      ],
+      [
+        "Con le macchine",
+        "Oggi pettini a motore scuotono i rami. Nei campi grandi una pinza sul trattore fa vibrare il tronco."
+      ],
+      [
+        "Nelle cassette",
+        "Si tolgono foglie e rametti. Le cassette lasciano passare l'aria: nei sacchi chiusi le olive fermentano."
+      ],
+      [
+        "Al frantoio",
+        "Entro poche ore, al massimo un giorno o due. Più si aspetta, peggio è l'olio."
+      ]
+    ],
+    "chi_h2": "Chi raccoglieva",
+    "numero": "Novembre",
+    "sotto": "la seconda metà: il periodo migliore per la Coratina, secondo l'Università di Bari.",
+    "s0_righe": [
+      [
+        "Si chiama",
+        "Campagna olearia: da ottobre a dicembre"
+      ],
+      [
+        "Prima si raccoglie",
+        "Olio più verde e più forte"
+      ],
+      [
+        "Più si aspetta",
+        "Più olio, più dolce, ma si conserva peggio"
+      ],
+      [
+        "Il giorno giusto",
+        "Ogni famiglia ha la sua idea"
+      ]
+    ],
+    "s2_frase": "Un lavoro lento, di <mark>tutta la famiglia</mark>.",
+    "s2_righe": [
+      [
+        "Chi",
+        "La famiglia e braccianti a giornata, spesso donne"
+      ],
+      [
+        "Anche",
+        "Chi aveva pochi anni, per le olive cadute fuori dalle reti"
+      ],
+      [
+        "Oggi",
+        "Bastano poche persone e qualche macchina"
+      ]
+    ],
+    "passi_frase": "Dall'albero al frantoio in <mark>cinque gesti</mark>."
+  },
+  "molitura": {
+    "titolo": "La molitura",
+    "descrizione": "Le fasi del frantoio, ieri con le macine di pietra e oggi con le macchine a ciclo continuo.",
+    "attacco": "A novembre, dentro un frantoio, c'è odore di erba tagliata e un rumore che non si ferma mai.",
+    "alt": "Illustrazione: due grandi ruote di pietra in una vasca piena di pasta di olive, dentro un frantoio scavato nella roccia, illuminato da una lucerna.",
+    "breve": [
+      "Le olive si lavano e si schiacciano. Diventano una pasta.",
+      "La pasta si mescola piano.",
+      "Poi si separa l'olio dall'acqua e dai pezzi di oliva.",
+      "Un tempo c'erano macine di pietra. Oggi ci sono macchine."
+    ],
+    "fasi_h2": "Sei passaggi, dall'oliva all'olio",
+    "fasi": [
+      [
+        "Pulizia",
+        "Un ventilatore toglie le foglie, poi le olive si lavano in acqua."
+      ],
+      [
+        "Frangitura",
+        "Le olive si schiacciano con tutto il nocciolo. Esce una pasta scura."
+      ],
+      [
+        "Gramolatura",
+        "La pasta gira piano per circa mezz'ora. Le gocce d'olio si uniscono."
+      ],
+      [
+        "Estrazione",
+        "Si separa il liquido, olio e acqua, dalla parte solida: la sansa."
+      ],
+      [
+        "Separazione",
+        "Si divide l'olio dall'acqua."
+      ],
+      [
+        "Conservazione",
+        "Contenitori chiusi, al buio e al fresco."
+      ]
+    ],
+    "tab_caption": "Ieri e oggi nel frantoio",
+    "tab_head": [
+      "Fase",
+      "Ieri",
+      "Oggi"
+    ],
+    "tab_righe": [
+      [
+        "Frangitura",
+        "Grandi macine di pietra che girano in una vasca, tirate da animali, poi da motori",
+        "Frangitori di metallo, a martelli o a dischi"
+      ],
+      [
+        "Estrazione",
+        "La pasta si stende sui fiscoli, dischi di fibra impilati sotto una pressa",
+        "Il decanter, una centrifuga che gira molto veloce"
+      ],
+      [
+        "Separazione",
+        "Si lascia riposare: l'olio è più leggero e sale in superficie",
+        "Un separatore centrifugo, in pochi secondi"
+      ],
+      [
+        "Tempi",
+        "Turni di giorno e di notte per tutta la stagione",
+        "Ciclo continuo: le olive entrano da una parte, l'olio esce dall'altra"
+      ]
+    ],
+    "nuovo_h2": "L'olio nuovo",
+    "capitoli": [
+      "I passaggi",
+      "Ieri e oggi",
+      "L'olio nuovo"
+    ],
+    "nuovo_frase": "Appena fatto è torbido, verde, e <mark>pizzica in gola</mark>.",
+    "nuovo_righe": [
+      [
+        "Non è un difetto",
+        "Sono i polifenoli: proteggono l'olio e fanno bene alla salute"
+      ],
+      [
+        "Il primo assaggio",
+        "Su una fetta di pane abbrustolito"
+      ]
+    ]
+  },
+  "coratina": {
+    "titolo": "La Coratina",
+    "descrizione": "La cultivar Coratina: origine, caratteristiche e la discussione europea sugli steroli del 2026.",
+    "attacco": "L'oliva che porta il nome del paese.",
+    "alt": "Illustrazione: un ramo di olivo con foglie verdi e argentate e olive allungate, alcune verdi, alcune viola scuro.",
+    "breve": [
+      "Coratina è un tipo di oliva. Il nome viene da Corato.",
+      "È l'oliva più coltivata in Puglia.",
+      "Il suo olio è amaro e piccante. È un pregio.",
+      "Nel 2026 c'è un problema con una regola europea. Lo spieghiamo qui sotto."
+    ],
+    "tempo": [
+      [
+        "Luglio 2026",
+        "Il Consiglio Oleicolo accetta 800 per la Coratina."
+      ],
+      [
+        "Autunno 2026",
+        "L'Europa fa l'eccezione per altre due varietà. Non per lei."
+      ],
+      [
+        "Novembre 2026",
+        "La Commissione europea avvia la procedura per aggiungerla."
+      ],
+      [
+        "Aprile 2027",
+        "Decisione prevista."
+      ]
+    ],
+    "conclusione": "La regola protegge chi compra. Senza un'eccezione, colpirebbe proprio un <mark>olio autentico</mark>.",
+    "capitoli": [
+      "Da dove viene",
+      "Perché pizzica",
+      "Le notizie"
+    ],
+    "in_pagina": "In questa pagina",
+    "righe": [
+      [
+        "Dove si coltiva",
+        "Quasi tutta in provincia di Bari"
+      ],
+      [
+        "Altri nomi",
+        "Cima di Corato, Racemo di Corato"
+      ],
+      [
+        "Forse nasce da",
+        "Frantoio e Lezze, due altre varietà"
+      ],
+      [
+        "Si coltiva anche in",
+        "Sud America, California, Australia"
+      ]
+    ],
+    "frase": "Il suo olio è <mark>amaro e piccante</mark>. È un pregio.",
+    "resa": [
+      "20-23 kg",
+      "di olio da 100 kg di olive. La pianta è robusta e produce molto."
+    ],
+    "ettari": [
+      "70.000",
+      "ettari in Puglia. È l'oliva più coltivata della regione."
+    ],
+    "righe2": [
+      [
+        "Il merito",
+        "Dei polifenoli: l'olio di Coratina è tra i più ricchi"
+      ],
+      [
+        "Profumo",
+        "Carciofo, erba appena tagliata"
+      ],
+      [
+        "In più",
+        "Dura più a lungo"
+      ]
+    ],
+    "mese": "dicembre 2026",
+    "notizie_frase": "Un olio vero che può sembrare <mark>fuori regola</mark>.",
+    "confronto": [
+      "di steroli: il minimo di legge per un extravergine.",
+      "il limite che il Consiglio Oleicolo Internazionale accetta per la Coratina, che per natura ne ha meno."
+    ],
+    "steroli": [
+      "Cosa sono gli steroli",
+      "Sostanze naturali dell'olio. Misurarle serve a scoprire chi mescola olio d'oliva con altri oli."
+    ],
+    "resa_aria": "Quanto olio dà"
+  },
+  "intervista": {
+    "titolo": "L'intervista",
+    "descrizione": "Intervista video a Roberto D'Introno di Corato sull'olio, con sottotitoli in nove lingue, voci sintetiche e trascrizione completa.",
+    "attacco": "Roberto D'Introno racconta la raccolta, il frantoio e la Coratina. Dieci minuti, con la sua voce.",
+    "alt": "Illustrazione: il sole basso sopra un oliveto.",
+    "video_h2": "Il video",
+    "video_desc": "Intervista a una persona di Corato sulla raccolta delle olive e sul frantoio. Sotto il video c'è la trascrizione completa, con la descrizione delle immagini.",
+    "descrizioni": "Audiodescrizione",
+    "fallback": "Il browser non riesce a mostrare il video. Puoi leggere la trascrizione qui sotto.",
+    "scarica": "Scarica il video",
+    "voce_label": "Lingua della voce",
+    "voce_orig": "Italiano · voce originale",
+    "voce_sint": "voce sintetica",
+    "avviso": "Questa voce è stata creata con un programma di intelligenza artificiale, partendo dalla traduzione delle parole originali. Non è la voce della persona intervistata.",
+    "modi": [
+      [
+        "Sottotitoli",
+        "Bottone CC nel lettore. In italiano riportano anche i suoni: rumori, risate, musica."
+      ],
+      [
+        "Nove lingue",
+        "Italiano, inglese, francese, spagnolo, arabo, rumeno, albanese, ucraino, giapponese. Nelle altre lingue c'è anche una voce sintetica."
+      ],
+      [
+        "Trascrizione",
+        "Qui sotto, con la descrizione di quello che si vede. Funziona con il display braille."
+      ]
+    ],
+    "trasc_h2": "Trascrizione",
+    "segui": "Fai scorrere il testo insieme al video",
+    "vai": "Vai al minuto {t} del video",
+    "chi_volontaria": "Volontaria",
+    "chi_intervistato": "Roberto",
+    "ogg_h2": "L'oggetto: l'Oki",
+    "ogg_p": "Roberto D'Introno ha 38 anni e fa il programmatore. Raccoglie le olive nei terreni di famiglia da quando ne aveva sei. Come oggetto ha portato l'Oki, un antidolorifico: secondo lui è l'unica cosa che aiuta a reggere i dolori della raccolta.",
+    "ogg_alt": "Roberto, seduto davanti a un muro di pietra chiara, sorride e mostra alla telecamera una confezione di Oki.",
+    "descr": {
+      "apertura": "Titolo su fondo verde scuro: L'olio di Corato. Corato, provincia di Bari.",
+      "ritratto": "Roberto è seduto davanti a un muro di pietra chiara, con le mani appoggiate su un bastone. Accanto a lui c'è una cassetta da olive.",
+      "scritte": "Sullo schermo compaiono le domande scritte e alcune parole chiave evidenziate in giallo.",
+      "cap_raccolta": "Scheda del capitolo: La raccolta.",
+      "cap_frantoio": "Scheda del capitolo: Il frantoio.",
+      "cap_coratina": "Scheda del capitolo: La Coratina.",
+      "controluce": "Un olivo antico, con il sole tra le foglie.",
+      "ramo": "Un ramo di olivo carico di olive.",
+      "reti": "In un oliveto alcune persone scuotono i rami; le olive cadono sulle reti stese a terra.",
+      "drone": "Oliveti visti dall'alto, in file ordinate.",
+      "vento": "Un olivo mosso dal vento.",
+      "gramola": "In un frantoio, la pasta di olive gira lentamente in una vasca d'acciaio.",
+      "bottiglia": "Olio verde versato da una bottiglia di vetro.",
+      "pane": "Olio versato su una fetta di pane.",
+      "oki": "Roberto mostra alla telecamera una confezione di Oki e sorride.",
+      "coda": "Titoli di coda.",
+      "chiusura": "Il marchio, una goccia d'olio verde e bianca, e il titolo L'olio di Corato."
+    }
+  },
+  "glossario": {
+    "titolo": "Parole del mestiere",
+    "descrizione": "Le parole dell'olio e del frantoio spiegate in modo semplice.",
+    "attacco": "Le parole dell'olio spiegate in modo semplice, in ordine alfabetico.",
+    "alt": "Illustrazione: un ramo di olivo con le olive.",
+    "in_italiano": "In italiano",
+    "voci": {
+      "agevolatore": [
+        "Agevolatore",
+        "Attrezzo a motore con dei pettini in cima a un'asta. Scuote i rami e fa cadere le olive."
+      ],
+      "bacchiatura": [
+        "Bacchiatura",
+        "Raccolta delle olive battendo i rami con lunghi bastoni, le pertiche."
+      ],
+      "brucatura": [
+        "Brucatura",
+        "Raccolta delle olive a mano, staccandole dal ramo una per una."
+      ],
+      "campagna-olearia": [
+        "Campagna olearia",
+        "Il periodo dell'anno in cui si raccolgono le olive e si fa l'olio. Più o meno da ottobre a gennaio."
+      ],
+      "capasa": [
+        "Capasa",
+        "Grande vaso di terracotta smaltata. In Puglia si usava per conservare l'olio in casa."
+      ],
+      "coi": [
+        "COI",
+        "Consiglio Oleicolo Internazionale: l'organizzazione dei Paesi che producono olio d'oliva. Decide le regole comuni sulla qualità."
+      ],
+      "coratina": [
+        "Coratina",
+        "Varietà di olivo che prende il nome da Corato. È la più coltivata in Puglia."
+      ],
+      "cultivar": [
+        "Cultivar",
+        "Varietà di una pianta coltivata. Coratina, Ogliarola e Leccino sono cultivar di olivo."
+      ],
+      "decanter": [
+        "Decanter",
+        "Macchina del frantoio moderno. Gira molto veloce e separa l'olio dalla pasta di olive."
+      ],
+      "extravergine": [
+        "Extravergine",
+        "L'olio d'oliva di qualità più alta. Si fa solo spremendo le olive, senza sostanze chimiche, e deve superare analisi e assaggi."
+      ],
+      "fiscolo": [
+        "Fiscolo",
+        "Disco di fibra intrecciata. Nei frantoi antichi la pasta di olive si stendeva sui fiscoli, poi si pressava."
+      ],
+      "frangitura": [
+        "Frangitura",
+        "La fase in cui le olive vengono schiacciate e diventano una pasta."
+      ],
+      "frantoio": [
+        "Frantoio",
+        "Il luogo, e anche la macchina, dove le olive diventano olio."
+      ],
+      "gramolatura": [
+        "Gramolatura",
+        "La pasta di olive gira lentamente in una vasca, così le gocce d'olio si uniscono."
+      ],
+      "molitura": [
+        "Molitura",
+        "Tutto il lavoro del frantoio: dalle olive all'olio."
+      ],
+      "monovarietale": [
+        "Monovarietale",
+        "Olio fatto con un solo tipo di oliva, per esempio solo Coratina."
+      ],
+      "pertica": [
+        "Pertica",
+        "Bastone lungo, di legno o di canna, per battere i rami."
+      ],
+      "polifenoli": [
+        "Polifenoli",
+        "Sostanze naturali delle olive. Danno all'olio il sapore amaro e piccante. Proteggono l'olio e fanno bene."
+      ],
+      "sansa": [
+        "Sansa",
+        "Quello che resta delle olive dopo aver tolto l'olio: buccia, polpa e nocciolo."
+      ],
+      "scuotitore": [
+        "Scuotitore",
+        "Macchina attaccata al trattore. Afferra il tronco e lo fa vibrare: le olive cadono tutte insieme."
+      ],
+      "steroli": [
+        "Steroli",
+        "Sostanze naturali degli oli. Si misurano per scoprire se un olio d'oliva è stato mescolato con altri oli."
+      ]
+    }
+  },
+  "accessibilita": {
+    "titolo": "Accessibilità",
+    "descrizione": "Cosa abbiamo fatto perché il sito sia usabile da tutte le persone, e come segnalarci un problema.",
+    "attacco": "Abbiamo provato a fare un sito che chiunque possa usare. Qui spieghiamo come, e cosa manca ancora.",
+    "alt": "Illustrazione: un olivo secolare.",
+    "come_h2": "Come usare il sito",
+    "passi": [
+      [
+        "Con la tastiera",
+        "Tab per andare avanti, Maiuscolo+Tab per tornare. Il primo link porta dritto al contenuto."
+      ],
+      [
+        "Con un lettore di schermo",
+        "NVDA, JAWS, VoiceOver, TalkBack. Titoli in ordine, immagini descritte."
+      ],
+      [
+        "Lettura",
+        "Testo più grande, colori chiari o scuri, contrasto alto, più spazio, niente animazioni."
+      ],
+      [
+        "Ascolta",
+        "Usa la voce già installata sul dispositivo. Il testo non viene mandato a nessuno."
+      ],
+      [
+        "Lingua",
+        "Tutto il sito è in nove lingue. Scegli la tua dal globo in alto."
+      ]
+    ],
+    "regole_h2": "Cosa abbiamo seguito",
+    "regole_p": [
+      "Le linee guida internazionali WCAG 2.2 al livello AA e le Linee guida AgID sull'accessibilità. Colori controllati per il contrasto, nessuna informazione affidata solo al colore, testo ingrandibile fino al 200% senza perdere pezzi, niente lampeggiamenti.",
+      "Il carattere del testo è Atkinson Hyperlegible, disegnato dal Braille Institute per chi vede poco: le lettere che si confondono facilmente, come b e d o I e l, hanno forme diverse."
+    ],
+    "video_h2": "Il video",
+    "video_p": "Sottotitoli in italiano con i suoni per le persone sorde, sottotitoli e voci sintetiche in altre otto lingue, trascrizione completa con la descrizione delle immagini. Il video non parte da solo. Sul telefono il video è in verticale.",
+    "manca_h2": "Cosa manca",
+    "manca_p": "Le traduzioni del sito vanno ancora rilette da persone madrelingua.",
+    "problema_h2": "Qualcosa non va?",
+    "problema_p": "Diccelo e proveremo a sistemarlo.",
+    "controllo": "Ultimo controllo: dicembre 2026."
+  },
+  "privacy": {
+    "titolo": "Privacy",
+    "descrizione": "Questo sito non usa cookie, non usa statistiche e non carica nulla da altri siti.",
+    "attacco": "Questo sito non raccoglie dati su chi lo visita.",
+    "alt": "Illustrazione: un olivo secolare.",
+    "sezioni": [
+      [
+        "Cosa resta sul tuo dispositivo",
+        [
+          "Se usi il pannello Lettura, il browser ricorda le tue scelte (per esempio il testo grande) in un piccolo spazio sul tuo dispositivo, chiamato localStorage. Noi non le vediamo e non arrivano a nessuno. Le cancelli con «Torna come prima», oppure cancellando i dati del sito dal browser."
+        ]
+      ],
+      [
+        "Chi ospita il sito",
+        [
+          "Il sito è ospitato su GitHub Pages, un servizio di GitHub Inc. Come qualsiasi server, GitHub può registrare l'indirizzo IP di chi visita per motivi di sicurezza. Noi non abbiamo accesso a questi dati. Le regole di GitHub sono nella sua <a href=\"https://docs.github.com/it/site-policy/privacy-policies/github-general-privacy-statement\" hreflang=\"en\">informativa sulla privacy</a>."
+        ]
+      ],
+      [
+        "Le persone nel video",
+        [
+          "Chi compare nel video e nelle foto ha firmato una liberatoria e sa dove verranno pubblicate. Può chiederci in qualsiasi momento di correggere o togliere il suo contributo."
+        ]
+      ],
+      [
+        "Le traduzioni automatiche del browser",
+        [
+          "Il sito è già tradotto in nove lingue. Se invece usi la traduzione automatica di Chrome, Edge o Safari, il testo della pagina viene mandato ai server di Google, Microsoft o Apple: è una funzione del browser, non del sito."
+        ]
+      ]
+    ],
+    "crediti_h2": "Da dove vengono le foto",
+    "crediti_p": "Le foto non nostre vengono da Wikimedia Commons e hanno licenze libere. Le abbiamo solo ridimensionate e ritagliate. Sono salvate su questo sito: guardarle non collega a nessun altro servizio.",
+    "chi_h2": "Chi cura il progetto",
+    "chi_p": "Il sito è curato da {nomi}, nell'ambito di un progetto di {ente}. Per correzioni o richieste si può aprire una segnalazione pubblica su GitHub, senza mandarci dati personali.",
+    "crediti_video_h3": "Nel video",
+    "altri_pexels": "altri video da Pexels",
+    "musica": "musica"
+  },
+  "foto_alt": {
+    "frantoio-ipogeo": "Un frantoio scavato nella roccia: una vasca di pietra con la macina, un'altra macina appoggiata al muro e una scala che sale verso la luce.",
+    "coratina-canosa": "Olivi di Coratina dal tronco grosso e contorto su un campo di terra rossa appena lavorata, sotto un cielo azzurro.",
+    "coratina-maturazione": "Rametti di Coratina su un quaderno a quadretti: olive verdi chiare, verdi e viola scuro, cioè a diversi punti di maturazione.",
+    "raccolta-reti": "Un uomo, di spalle, scuote i rami con un abbacchiatore a batteria; sotto l'olivo sono stese reti verdi e gialle.",
+    "uliveto-muretto": "Un uliveto pugliese dietro un muretto a secco: tronchi vecchi e contorti, terra lavorata e, in fondo, un filo di fumo.",
+    "uliveto-luce": "Olivi secolari dai tronchi larghi e cavi; il sole basso illumina la terra tra un albero e l'altro.",
+    "mani-cassetta": "Due mani versano olive nere e foglie da una cassetta verde su una rete stesa a terra.",
+    "frantoio-moderno": "Un frantoio moderno: una lunga fila di decanter bianchi e blu in acciaio, collegati da tubi, in un capannone pulito e luminoso.",
+    "olio-beccuccio": "Olio appena estratto, giallo e verde, che scende a getto da un beccuccio d'acciaio in un contenitore.",
+    "olio-nuovo": "Un filo d'olio verde brillante che esce dal tubo del separatore e cade in una vasca d'acciaio."
+  }
+}

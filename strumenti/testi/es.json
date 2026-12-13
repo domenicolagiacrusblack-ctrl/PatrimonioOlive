@@ -1,0 +1,661 @@
+{
+  "codice": "es",
+  "dir": "ltr",
+  "ui": {
+    "sito": "El aceite de Corato",
+    "salta": "Ir al contenido",
+    "menu": "Menú",
+    "menu_principale": "Menú principal",
+    "lingua_scegli": "Idioma",
+    "lettura": "Lectura",
+    "lettura_lungo": "¿Cómo quieres leer?",
+    "ascolta": "Escuchar",
+    "ferma": "Parar",
+    "grandezza": "Tamaño del texto",
+    "piu_piccolo": "A− más pequeño",
+    "piu_grande": "A+ más grande",
+    "colori": "Colores",
+    "come_dispositivo": "Como el dispositivo",
+    "chiaro": "Claro",
+    "scuro": "Oscuro",
+    "contrasto": "Contraste",
+    "normale": "Normal",
+    "alto": "Alto",
+    "spazi": "Espacios y movimiento",
+    "spazi_normali": "Espacios normales",
+    "piu_spazio": "Más espacio",
+    "anim_si": "Animaciones sí",
+    "anim_no": "Animaciones no",
+    "ripristina": "Volver al inicio",
+    "nota_pannello": "Tus elecciones se quedan en este dispositivo, el sitio no las recibe. Esc cierra.",
+    "msg_cambiata": "Ajuste cambiado:",
+    "msg_ripristinate": "Ajustes restablecidos y borrados de este dispositivo",
+    "msg_grande": "Texto más grande",
+    "msg_piccolo": "Texto más pequeño",
+    "msg_novoce": "En este dispositivo no hay una voz para este idioma. Puedes usar el lector de pantalla del sistema.",
+    "continua": "Sigue el recorrido",
+    "parole_pagina": "Palabras de esta página",
+    "piede_descr": "Un proyecto de formación del Servicio Civil Universal italiano. Contamos el aceite de Corato con la voz de quien lo hace.",
+    "piede_tutti": "Para todo el mundo",
+    "licenza": "Textos e ilustraciones con licencia",
+    "nocookie": "Sin cookies, sin estadísticas.",
+    "nav": {
+      "index": "Inicio",
+      "tradizione": "Tradición",
+      "raccolta": "Cosecha",
+      "molitura": "Almazara",
+      "coratina": "Coratina",
+      "intervista": "Entrevista",
+      "glossario": "Palabras del oficio",
+      "accessibilita": "Accesibilidad",
+      "privacy": "Privacidad"
+    },
+    "semplice": "En palabras sencillas",
+    "foto": "Foto",
+    "licenza_video": "Vídeo con licencia",
+    "a_cura": "A cargo de",
+    "progetto_di": "Un proyecto de",
+    "segnala": "Informar de un problema en GitHub"
+  },
+  "index": {
+    "titolo": "Inicio",
+    "h1": "El aceite de Corato",
+    "descrizione": "Cómo se recogen las aceitunas y cómo se hace el aceite en Corato, en Apulia, Italia. Con una entrevista en vídeo subtitulada en nueve idiomas.",
+    "luogo": "Corato, provincia de Bari, Italia",
+    "attacco": "En otoño, al pasar cerca de una almazara, se huele el aceite nuevo: hierba cortada, alcachofa, un poco de pimienta. Este sitio cuenta de dónde viene.",
+    "alt": "Ilustración: una rama de olivo con hojas verdes y plateadas y aceitunas alargadas, unas verdes y otras morado oscuro.",
+    "bott_video": "Ver la entrevista",
+    "cifre_h2": "La Coratina en tres números",
+    "cifre_intro": "La Coratina nació aquí. Hoy es la variedad de olivo más cultivada en Apulia.",
+    "cifre": [
+      [
+        "70.000",
+        "hectáreas de Coratina en Apulia, casi todas en la provincia de Bari",
+        "aprox. · Città dell'Olio"
+      ],
+      [
+        "20-23 kg",
+        "de aceite por cada 100 kg de aceitunas: un rendimiento alto",
+        "Consejo Oleícola Internacional"
+      ],
+      [
+        "Noviembre",
+        "la segunda mitad es el mejor momento para cosecharla",
+        "Universidad de Bari"
+      ]
+    ],
+    "perc_h2": "Del árbol al aceite",
+    "capitoli": {
+      "tradizione": "Los olivos centenarios, las familias, el aceite que tiene que durar todo el año.",
+      "raccolta": "Redes, varas y manos frías en noviembre.",
+      "molitura": "De la muela de piedra a la almazara de hoy.",
+      "coratina": "Por qué su aceite pica, y qué está decidiendo Europa.",
+      "intervista": "Una persona de Corato cuenta la cosecha, la almazara y un objeto de familia."
+    }
+  },
+  "tradizione": {
+    "titolo": "La tradición",
+    "descrizione": "Los olivos centenarios, las familias y las almazaras de Corato: la tradición del aceite contada con palabras sencillas.",
+    "attacco": "Al salir de Corato, en casi cualquier dirección, se camina entre olivos.",
+    "alt": "Ilustración: un olivo centenario con el tronco ancho, hueco y retorcido, sobre tierra roja.",
+    "breve": [
+      "En Corato se cultivan olivos desde hace siglos.",
+      "Algunos árboles tienen cientos de años.",
+      "La cosecha era trabajo de toda la familia.",
+      "El aceite de casa se guardaba en grandes tinajas y tenía que durar un año."
+    ],
+    "capitoli": [
+      "El pueblo",
+      "Los árboles",
+      "El aceite en casa",
+      "Las almazaras"
+    ],
+    "s0_frase": "Un pueblo entre el mar y la <mark>Murgia</mark>.",
+    "s0_righe": [
+      [
+        "Dónde",
+        "En el interior de la provincia de Bari"
+      ],
+      [
+        "Entre",
+        "El mar Adriático y la meseta de la Murgia"
+      ],
+      [
+        "Forma parte de",
+        "La asociación nacional de Ciudades del Aceite"
+      ],
+      [
+        "Los olivares",
+        "Pasan de generación en generación, repartidos en cada herencia"
+      ]
+    ],
+    "s1_frase": "Troncos enormes, huecos, <mark>retorcidos</mark>.",
+    "s1_sotto": "Entre Andria, Barletta, Canosa y Corato aún quedan olivos aislados, a menudo junto a los caminos antiguos. Cuentan cómo era el campo hace siglos.",
+    "s2_frase": "El aceite de casa tenía que durar <mark>todo el año</mark>.",
+    "s2_righe": [
+      [
+        "Para",
+        "Cocinar, aliñar y, antiguamente, encender las lámparas"
+      ],
+      [
+        "Dónde",
+        "A oscuras y en un lugar fresco"
+      ],
+      [
+        "En qué",
+        "Grandes tinajas de barro esmaltado: las capase"
+      ]
+    ],
+    "s3_frase": "Antes bajo tierra, hoy en el <mark>campo</mark>.",
+    "s3_righe": [
+      [
+        "Antes",
+        "Excavadas bajo el nivel de la calle"
+      ],
+      [
+        "Por qué",
+        "Más espacio y una temperatura constante: el aceite no debe helarse ni calentarse"
+      ],
+      [
+        "Hoy",
+        "En el campo o en zonas artesanales, con máquinas modernas"
+      ]
+    ]
+  },
+  "raccolta": {
+    "titolo": "La cosecha",
+    "descrizione": "Cuándo y cómo se recogen las aceitunas en Corato: a mano, con varas, con máquinas.",
+    "attacco": "Al amanecer se extienden las redes. Por la tarde las cajas tienen que estar ya en la almazara.",
+    "alt": "Ilustración: un olivar con una red verde extendida bajo el árbol y una caja llena de aceitunas.",
+    "breve": [
+      "Las aceitunas se recogen en otoño, entre octubre y diciembre.",
+      "Debajo de los árboles se extienden redes.",
+      "Las aceitunas se hacen caer a mano, con palos o con máquinas.",
+      "Luego van pronto a la almazara, mejor el mismo día."
+    ],
+    "quando_h2": "Cuándo",
+    "mesi": [
+      "Sep",
+      "Oct",
+      "Nov",
+      "Dic",
+      "Ene"
+    ],
+    "mesi_aria": "Meses de cosecha: noviembre es el mejor mes, octubre y diciembre están bien.",
+    "mesi_nota": "En amarillo, el mejor momento para la Coratina.",
+    "come_h2": "Cómo se cosecha",
+    "passi": [
+      [
+        "Las redes",
+        "Se extienden bajo la copa, para que las aceitunas no se pierdan ni se ensucien de tierra."
+      ],
+      [
+        "A mano",
+        "Antes se arrancaban rama a rama, o se golpeaban las ramas con varas largas."
+      ],
+      [
+        "Con máquinas",
+        "Hoy unos peines a motor sacuden las ramas. En los campos grandes una pinza en el tractor hace vibrar el tronco."
+      ],
+      [
+        "En cajas",
+        "Se quitan hojas y ramitas. Las cajas dejan pasar el aire: en sacos cerrados las aceitunas fermentan."
+      ],
+      [
+        "A la almazara",
+        "En pocas horas, como mucho uno o dos días. Cuanto más se espera, peor es el aceite."
+      ]
+    ],
+    "chi_h2": "Quién cosechaba",
+    "numero": "Noviembre",
+    "sotto": "la segunda mitad: el mejor momento para la Coratina, según la Universidad de Bari.",
+    "s0_righe": [
+      [
+        "Se llama",
+        "Campaña oleícola: de octubre a diciembre"
+      ],
+      [
+        "Antes",
+        "Aceite más verde y más fuerte"
+      ],
+      [
+        "Más tarde",
+        "Más aceite, más suave, pero se conserva peor"
+      ],
+      [
+        "El día justo",
+        "Cada familia tiene su idea"
+      ]
+    ],
+    "s2_frase": "Un trabajo lento, de <mark>toda la familia</mark>.",
+    "s2_righe": [
+      [
+        "Quién",
+        "La familia y gente a jornal, a menudo mujeres"
+      ],
+      [
+        "También",
+        "Quien tenía pocos años, para las aceitunas caídas fuera de las redes"
+      ],
+      [
+        "Hoy",
+        "Bastan pocas personas y algunas máquinas"
+      ]
+    ],
+    "passi_frase": "Del árbol a la almazara en <mark>cinco gestos</mark>."
+  },
+  "molitura": {
+    "titolo": "La almazara",
+    "descrizione": "Las fases de la almazara, antes con muelas de piedra y hoy con máquinas de ciclo continuo.",
+    "attacco": "En noviembre, dentro de una almazara, huele a hierba cortada y el ruido no para nunca.",
+    "alt": "Ilustración: dos grandes ruedas de piedra en una pila llena de pasta de aceitunas, dentro de una almazara excavada en la roca, iluminada por un candil.",
+    "breve": [
+      "Las aceitunas se lavan y se aplastan. Se convierten en una pasta.",
+      "La pasta se mezcla despacio.",
+      "Luego se separa el aceite del agua y de los trozos de aceituna.",
+      "Antes había muelas de piedra. Hoy hay máquinas."
+    ],
+    "fasi_h2": "Seis pasos, de la aceituna al aceite",
+    "fasi": [
+      [
+        "Limpieza",
+        "Un ventilador quita las hojas y luego las aceitunas se lavan con agua."
+      ],
+      [
+        "Molienda",
+        "Las aceitunas se aplastan con el hueso. Sale una pasta oscura."
+      ],
+      [
+        "Batido",
+        "La pasta gira despacio durante una media hora. Las gotas de aceite se juntan."
+      ],
+      [
+        "Extracción",
+        "Se separa el líquido, aceite y agua, de la parte sólida: el orujo."
+      ],
+      [
+        "Separación",
+        "Se separa el aceite del agua."
+      ],
+      [
+        "Conservación",
+        "Recipientes cerrados, a oscuras y en lugar fresco."
+      ]
+    ],
+    "tab_caption": "La almazara, ayer y hoy",
+    "tab_head": [
+      "Fase",
+      "Ayer",
+      "Hoy"
+    ],
+    "tab_righe": [
+      [
+        "Molienda",
+        "Grandes muelas de piedra que giran en una pila, movidas por animales y luego por motores",
+        "Molinos de metal, de martillos o de discos"
+      ],
+      [
+        "Extracción",
+        "La pasta se extiende sobre capachos (fiscoli), discos de fibra apilados bajo una prensa",
+        "El decantador, una centrifugadora que gira muy rápido"
+      ],
+      [
+        "Separación",
+        "Se deja reposar: el aceite pesa menos y sube a la superficie",
+        "Una separadora centrífuga, en pocos segundos"
+      ],
+      [
+        "Horarios",
+        "Turnos de día y de noche durante toda la temporada",
+        "Ciclo continuo: las aceitunas entran por un lado, el aceite sale por el otro"
+      ]
+    ],
+    "nuovo_h2": "El aceite nuevo",
+    "capitoli": [
+      "Los pasos",
+      "Antes y hoy",
+      "El aceite nuevo"
+    ],
+    "nuovo_frase": "Recién hecho es turbio, verde, y <mark>pica en la garganta</mark>.",
+    "nuovo_righe": [
+      [
+        "No es un defecto",
+        "Son los polifenoles: protegen el aceite y son buenos para la salud"
+      ],
+      [
+        "La primera prueba",
+        "Sobre una rebanada de pan tostado"
+      ]
+    ]
+  },
+  "coratina": {
+    "titolo": "La Coratina",
+    "descrizione": "La variedad Coratina: origen, características y el debate europeo sobre los esteroles de 2026.",
+    "attacco": "La aceituna que lleva el nombre del pueblo.",
+    "alt": "Ilustración: una rama de olivo con hojas verdes y plateadas y aceitunas alargadas, unas verdes y otras morado oscuro.",
+    "breve": [
+      "La Coratina es un tipo de aceituna. El nombre viene de Corato.",
+      "Es la aceituna más cultivada en Apulia.",
+      "Su aceite es amargo y picante. Es una virtud.",
+      "En 2026 hay un problema con una norma europea. Lo explicamos más abajo."
+    ],
+    "tempo": [
+      [
+        "Julio de 2026",
+        "El Consejo Oleícola acepta 800 para la Coratina."
+      ],
+      [
+        "Otoño de 2026",
+        "Europa hace la excepción para otras dos variedades. No para ella."
+      ],
+      [
+        "Noviembre de 2026",
+        "La Comisión Europea inicia el procedimiento para añadirla."
+      ],
+      [
+        "Abril de 2027",
+        "Decisión prevista."
+      ]
+    ],
+    "conclusione": "La norma protege a quien compra. Sin una excepción, perjudicaría justo a un <mark>aceite auténtico</mark>.",
+    "capitoli": [
+      "De dónde viene",
+      "Por qué pica",
+      "Las noticias"
+    ],
+    "in_pagina": "En esta página",
+    "righe": [
+      [
+        "Dónde se cultiva",
+        "Casi toda en la provincia de Bari"
+      ],
+      [
+        "Otros nombres",
+        "Cima di Corato, Racemo di Corato"
+      ],
+      [
+        "Quizá procede de",
+        "Frantoio y Lezze, otras dos variedades"
+      ],
+      [
+        "También se cultiva en",
+        "Sudamérica, California, Australia"
+      ]
+    ],
+    "frase": "Su aceite es <mark>amargo y picante</mark>. Es una virtud.",
+    "resa": [
+      "20-23 kg",
+      "de aceite por cada 100 kg de aceitunas. El árbol es fuerte y produce mucho."
+    ],
+    "ettari": [
+      "70.000",
+      "hectáreas en Apulia. Es la aceituna más cultivada de la región."
+    ],
+    "righe2": [
+      [
+        "El motivo",
+        "Los polifenoles: el aceite de Coratina está entre los más ricos"
+      ],
+      [
+        "Aroma",
+        "Alcachofa, hierba recién cortada"
+      ],
+      [
+        "Además",
+        "Dura más tiempo"
+      ]
+    ],
+    "mese": "diciembre de 2026",
+    "notizie_frase": "Un aceite auténtico que puede parecer <mark>fuera de norma</mark>.",
+    "confronto": [
+      "de esteroles: el mínimo legal para un virgen extra.",
+      "el límite que el Consejo Oleícola Internacional acepta para la Coratina, que por naturaleza tiene menos."
+    ],
+    "steroli": [
+      "Qué son los esteroles",
+      "Sustancias naturales del aceite. Medirlas sirve para descubrir si el aceite de oliva se ha mezclado con otros aceites."
+    ],
+    "resa_aria": "Cuánto aceite da"
+  },
+  "intervista": {
+    "titolo": "La entrevista",
+    "descrizione": "Entrevista en vídeo a Roberto D'Introno, de Corato, sobre el aceite, con subtítulos en nueve idiomas, voces sintéticas y transcripción completa.",
+    "attacco": "Roberto D'Introno habla de la cosecha, la almazara y la Coratina. Diez minutos, con su propia voz.",
+    "alt": "Ilustración: el sol bajo sobre un olivar.",
+    "video_h2": "El vídeo",
+    "video_desc": "Entrevista a una persona de Corato sobre la cosecha de la aceituna y la almazara. Debajo del vídeo está la transcripción completa, con la descripción de las imágenes.",
+    "descrizioni": "Audiodescripción (italiano)",
+    "fallback": "El navegador no puede mostrar el vídeo. Puedes leer la transcripción aquí abajo.",
+    "scarica": "Descargar el vídeo",
+    "voce_label": "Idioma de la voz",
+    "voce_orig": "Italiano · voz original",
+    "voce_sint": "voz sintética",
+    "avviso": "Esta voz se ha creado con un programa de inteligencia artificial, a partir de la traducción de las palabras originales. No es la voz de la persona entrevistada.",
+    "modi": [
+      [
+        "Subtítulos",
+        "Botón CC en el reproductor. En italiano indican también los sonidos: ruidos, risas, música."
+      ],
+      [
+        "Nueve idiomas",
+        "Italiano, inglés, francés, español, árabe, rumano, albanés, ucraniano, japonés. En los demás idiomas también hay una voz sintética."
+      ],
+      [
+        "Transcripción",
+        "Aquí abajo, con la descripción de lo que se ve. Funciona con línea braille."
+      ]
+    ],
+    "trasc_h2": "Transcripción",
+    "segui": "Hacer avanzar el texto junto con el vídeo",
+    "vai": "Ir al minuto {t} del vídeo",
+    "chi_volontaria": "Voluntaria",
+    "chi_intervistato": "Roberto",
+    "ogg_h2": "El objeto: el Oki",
+    "ogg_p": "Roberto D'Introno tiene 38 años y es programador. Cosecha aceitunas en las tierras de su familia desde los seis años. Como objeto trajo el Oki, un analgésico: según él, es lo único que ayuda a aguantar los dolores de la cosecha.",
+    "ogg_alt": "Roberto, sentado delante de un muro de piedra clara, sonríe y enseña a la cámara una caja de Oki.",
+    "descr": {
+      "apertura": "Título sobre fondo verde oscuro: L'olio di Corato (El aceite de Corato). Corato, provincia de Bari.",
+      "ritratto": "Roberto está sentado delante de un muro de piedra clara, con las manos apoyadas en un bastón. A su lado hay una caja de aceitunas.",
+      "scritte": "En la pantalla aparecen las preguntas escritas y algunas palabras clave resaltadas en amarillo.",
+      "cap_raccolta": "Rótulo del capítulo: La cosecha.",
+      "cap_frantoio": "Rótulo del capítulo: La almazara.",
+      "cap_coratina": "Rótulo del capítulo: La Coratina.",
+      "controluce": "Un olivo antiguo, con el sol entre las hojas.",
+      "ramo": "Una rama de olivo cargada de aceitunas.",
+      "reti": "En un olivar, unas personas sacuden las ramas; las aceitunas caen sobre las mallas tendidas en el suelo.",
+      "drone": "Olivares vistos desde arriba, en filas ordenadas.",
+      "vento": "Un olivo movido por el viento.",
+      "gramola": "En una almazara, la pasta de aceituna gira despacio en una batidora de acero.",
+      "bottiglia": "Aceite verde vertido desde una botella de vidrio.",
+      "pane": "Aceite vertido sobre una rebanada de pan.",
+      "oki": "Roberto enseña a la cámara una caja de Oki y sonríe.",
+      "coda": "Créditos finales.",
+      "chiusura": "El logotipo, una gota de aceite verde y blanca, y el título L'olio di Corato."
+    }
+  },
+  "glossario": {
+    "titolo": "Palabras del oficio",
+    "descrizione": "Las palabras del aceite y de la almazara explicadas de forma sencilla.",
+    "attacco": "Las palabras del aceite explicadas de forma sencilla, en orden alfabético.",
+    "alt": "Ilustración: una rama de olivo con aceitunas.",
+    "in_italiano": "En italiano",
+    "voci": {
+      "agevolatore": [
+        "Vareador eléctrico",
+        "Herramienta a motor con peines en la punta de una vara. Sacude las ramas y hace caer las aceitunas."
+      ],
+      "bacchiatura": [
+        "Vareo",
+        "Cosecha de las aceitunas golpeando las ramas con palos largos, las varas."
+      ],
+      "brucatura": [
+        "Ordeño",
+        "Cosecha de las aceitunas a mano, arrancándolas de la rama una a una."
+      ],
+      "campagna-olearia": [
+        "Campaña oleícola",
+        "La época del año en que se recogen las aceitunas y se hace el aceite. Más o menos de octubre a enero."
+      ],
+      "capasa": [
+        "Capasa",
+        "Gran tinaja de barro vidriado. En Apulia se usaba para guardar el aceite en casa."
+      ],
+      "coi": [
+        "COI",
+        "Consejo Oleícola Internacional: la organización de los países que producen aceite de oliva. Decide las reglas comunes de calidad."
+      ],
+      "coratina": [
+        "Coratina",
+        "Variedad de olivo que toma su nombre de Corato. Es la más cultivada en Apulia."
+      ],
+      "cultivar": [
+        "Cultivar",
+        "Variedad de una planta cultivada. Coratina, Ogliarola y Leccino son cultivares de olivo."
+      ],
+      "decanter": [
+        "Decantador",
+        "Máquina de la almazara moderna. Gira muy rápido y separa el aceite de la pasta de aceitunas."
+      ],
+      "extravergine": [
+        "Virgen extra",
+        "El aceite de oliva de mejor calidad. Se hace solo exprimiendo las aceitunas, sin productos químicos, y debe superar análisis y catas."
+      ],
+      "fiscolo": [
+        "Capacho (fiscolo)",
+        "Disco de fibra trenzada. En las almazaras antiguas la pasta de aceitunas se extendía sobre los capachos y luego se prensaba."
+      ],
+      "frangitura": [
+        "Molienda",
+        "La fase en que las aceitunas se aplastan y se convierten en una pasta."
+      ],
+      "frantoio": [
+        "Almazara",
+        "El lugar, y también la máquina, donde las aceitunas se convierten en aceite."
+      ],
+      "gramolatura": [
+        "Batido",
+        "La pasta de aceitunas gira despacio en una pila, para que las gotas de aceite se junten."
+      ],
+      "molitura": [
+        "Molturación",
+        "Todo el trabajo de la almazara: de las aceitunas al aceite."
+      ],
+      "monovarietale": [
+        "Monovarietal",
+        "Aceite hecho con un solo tipo de aceituna, por ejemplo solo Coratina."
+      ],
+      "pertica": [
+        "Vara",
+        "Palo largo, de madera o de caña, para golpear las ramas."
+      ],
+      "polifenoli": [
+        "Polifenoles",
+        "Sustancias naturales de las aceitunas. Dan al aceite el sabor amargo y picante. Protegen el aceite y son buenas para la salud."
+      ],
+      "sansa": [
+        "Orujo",
+        "Lo que queda de las aceitunas después de sacar el aceite: piel, pulpa y hueso."
+      ],
+      "scuotitore": [
+        "Vibrador de tronco",
+        "Máquina unida al tractor. Agarra el tronco y lo hace vibrar: las aceitunas caen todas juntas."
+      ],
+      "steroli": [
+        "Esteroles",
+        "Sustancias naturales de los aceites. Se miden para descubrir si un aceite de oliva se ha mezclado con otros aceites."
+      ]
+    }
+  },
+  "accessibilita": {
+    "titolo": "Accesibilidad",
+    "descrizione": "Lo que hemos hecho para que todas las personas puedan usar el sitio, y cómo avisarnos de un problema.",
+    "attacco": "Hemos intentado hacer un sitio que cualquier persona pueda usar. Aquí explicamos cómo, y qué falta todavía.",
+    "alt": "Ilustración: un olivo centenario.",
+    "come_h2": "Cómo usar el sitio",
+    "passi": [
+      [
+        "Con el teclado",
+        "Tab para avanzar, Mayús+Tab para volver. El primer enlace lleva directamente al contenido."
+      ],
+      [
+        "Con un lector de pantalla",
+        "NVDA, JAWS, VoiceOver, TalkBack. Títulos en orden, imágenes descritas."
+      ],
+      [
+        "Lectura",
+        "Texto más grande, colores claros u oscuros, contraste alto, más espacio, sin animaciones."
+      ],
+      [
+        "Escuchar",
+        "Usa la voz ya instalada en el dispositivo. El texto no se envía a nadie."
+      ],
+      [
+        "Idioma",
+        "Todo el sitio está en nueve idiomas. Elige el tuyo con el globo de arriba."
+      ]
+    ],
+    "regole_h2": "Qué hemos seguido",
+    "regole_p": [
+      "Las pautas internacionales WCAG 2.2 en el nivel AA y las directrices italianas de AgID sobre accesibilidad. Colores comprobados por contraste, ninguna información confiada solo al color, texto ampliable hasta el 200 % sin perder partes, sin parpadeos.",
+      "La letra del texto es Atkinson Hyperlegible, diseñada por el Braille Institute para personas con baja visión: las letras que se confunden fácilmente, como b y d o I y l, tienen formas distintas."
+    ],
+    "video_h2": "El vídeo",
+    "video_p": "Subtítulos en italiano con los sonidos para las personas sordas, subtítulos y voces sintéticas en otros ocho idiomas, transcripción completa con la descripción de las imágenes. El vídeo no empieza solo. En el móvil el vídeo es vertical.",
+    "manca_h2": "Qué falta",
+    "manca_p": "Las traducciones del sitio todavía tienen que revisarlas personas de lengua materna.",
+    "problema_h2": "¿Algo no va bien?",
+    "problema_p": "Dínoslo e intentaremos arreglarlo.",
+    "controllo": "Última revisión: diciembre de 2026."
+  },
+  "privacy": {
+    "titolo": "Privacidad",
+    "descrizione": "Este sitio no usa cookies ni estadísticas y no carga nada de otros sitios.",
+    "attacco": "Este sitio no recoge datos de quien lo visita.",
+    "alt": "Ilustración: un olivo centenario.",
+    "sezioni": [
+      [
+        "Lo que queda en tu dispositivo",
+        [
+          "Si usas el panel Lectura, el navegador recuerda tus elecciones (por ejemplo el texto grande) en un pequeño espacio de tu dispositivo llamado localStorage. No las vemos y no le llegan a nadie. Las borras con «Volver al inicio», o borrando los datos del sitio en el navegador."
+        ]
+      ],
+      [
+        "Quién aloja el sitio",
+        [
+          "El sitio está alojado en GitHub Pages, un servicio de GitHub Inc. Como cualquier servidor, GitHub puede registrar la dirección IP de quien visita por motivos de seguridad. No tenemos acceso a esos datos. Las reglas de GitHub están en su <a href=\"https://docs.github.com/es/site-policy/privacy-policies/github-general-privacy-statement\" hreflang=\"en\">declaración de privacidad</a>."
+        ]
+      ],
+      [
+        "Las personas del vídeo",
+        [
+          "Quien aparece en el vídeo y en las fotos ha firmado una autorización y sabe dónde se publicarán. Puede pedirnos en cualquier momento que corrijamos o quitemos su contribución."
+        ]
+      ],
+      [
+        "La traducción automática del navegador",
+        [
+          "El sitio ya está traducido a nueve idiomas. Si en cambio usas la traducción automática de Chrome, Edge o Safari, el texto de la página se envía a los servidores de Google, Microsoft o Apple: es una función del navegador, no del sitio."
+        ]
+      ]
+    ],
+    "crediti_h2": "De dónde vienen las fotos",
+    "crediti_p": "Las fotos que no son nuestras vienen de Wikimedia Commons y tienen licencias libres. Solo las hemos redimensionado y recortado. Están guardadas en este sitio: verlas no te conecta con ningún otro servicio.",
+    "chi_h2": "Quién lleva el proyecto",
+    "chi_p": "El sitio está a cargo de {nomi}, dentro de un proyecto de {ente}. Para correcciones o peticiones se puede abrir un aviso público en GitHub, sin enviarnos datos personales.",
+    "crediti_video_h3": "En el vídeo",
+    "altri_pexels": "otros vídeos de Pexels",
+    "musica": "música"
+  },
+  "foto_alt": {
+    "frantoio-ipogeo": "Una almazara excavada en la roca: una pila de piedra con su muela, otra muela apoyada en la pared y una escalera que sube hacia la luz.",
+    "coratina-canosa": "Olivos de Coratina de tronco grueso y retorcido en un campo de tierra roja recién labrada, bajo un cielo azul.",
+    "coratina-maturazione": "Ramitas de Coratina sobre un cuaderno cuadriculado: aceitunas verde claro, verdes y morado oscuro, en distintos grados de maduración.",
+    "raccolta-reti": "Un hombre, de espaldas, sacude las ramas con un vareador eléctrico de batería; bajo el olivo hay redes verdes y amarillas.",
+    "uliveto-muretto": "Un olivar de Apulia detrás de un muro de piedra seca: troncos viejos y retorcidos, tierra labrada y, al fondo, un hilo de humo.",
+    "uliveto-luce": "Olivos centenarios de troncos anchos y huecos; el sol bajo ilumina la tierra entre los árboles.",
+    "mani-cassetta": "Dos manos vuelcan aceitunas negras y hojas de una caja verde sobre una red extendida en el suelo.",
+    "frantoio-moderno": "Una almazara moderna: una larga fila de decantadores blancos y azules de acero, unidos por tubos, en una nave limpia y luminosa.",
+    "olio-beccuccio": "Aceite recién extraído, amarillo y verde, que cae a chorro de un caño de acero a un recipiente.",
+    "olio-nuovo": "Un hilo de aceite verde brillante que sale del tubo de la separadora y cae en un depósito de acero."
+  }
+}

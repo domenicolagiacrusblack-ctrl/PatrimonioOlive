@@ -1,0 +1,68 @@
+# A che punto siamo
+
+Aggiornato alla notte tra il 13 e il 14 dicembre 2026.
+
+## Fatto
+
+- Sito completo in `docs/`: 9 pagine in 9 lingue (italiano, inglese, francese, spagnolo, arabo, rumeno, albanese, ucraino, giapponese), 81 pagine in tutto, generate da `strumenti/genera.py`.
+- Nessun cookie, nessuna statistica, nessuna risorsa esterna. Caratteri, foto e script sono tutti dentro il sito.
+- Accessibilità:
+  - pannello "Lettura" (dimensione del testo, contrasto, tema, spaziatura, animazioni sì/no);
+  - lettura ad alta voce;
+  - "In parole semplici" nelle pagine lunghe;
+  - glossario, che ora si chiama "Parole del mestiere" in tutte le lingue ("Parole difficili" giudicava chi legge);
+  - lettore video con sottotitoli in 9 lingue, voce in 9 lingue, audiodescrizione e trascrizione completa.
+- Foto da Wikimedia Commons con licenza libera, crediti su ogni foto e nella pagina Privacy. Nella Molitura c'è il frantoio moderno, con l'olio che esce dal beccuccio.
+- Animazioni del percorso:
+  - barra in cima a ogni pagina del percorso;
+  - passaggi che si accendono uno dopo l'altro;
+  - schede che entrano in fila;
+  - ramo che si muove.
+
+  Si spengono da "Lettura" e con l'impostazione "riduci movimento" del sistema.
+- Intervista: domande per un uomo di 39 anni, col tu.
+  - `lavoro/domande-intervistato.txt` è la lista da mandargli.
+  - `lavoro/intervista.md` è la traccia per noi, con rilanci e risposte di riferimento.
+- Niente versione in LIS: decisione del gruppo.
+- Linguaggio neutro in tutte le 8 lingue, senza asterischi né schwa: "chi", "persona", "chiunque", forme impersonali. In arabo il lettore non è chiamato col "tu" maschile: i pulsanti usano il nome verbale (استماع, مشاهدة). Restano al loro genere solo le persone reali (l'intervistato, la volontaria).
+
+## Il nuovo stile (12 dicembre)
+
+Approvato dopo aver guardato cerin.it, Mammut Eiger Extreme e travelshift.com. La prova è in `lavoro/prova-stile/coratina.html`: si apre con un doppio clic, i caratteri sono dentro il file.
+
+- **Una idea per schermata, a slide.** Inizio, Tradizione, Raccolta, Molitura e Coratina sono fatte di slide alte quanto lo schermo: metà foto e metà testo, oppure una slide di solo testo grande (passaggi numerati, tabella "Ieri e oggi", tre numeri). Nessuna slide è vuota: ognuna ha una frase e qualcosa da leggere sotto (righe, passaggi, confronto, parole del glossario). Controllato a 1280×720, 1366×768 e 1920×1080 in tutte le 8 lingue: tutto entra, tranne due slide che sforano di pochi pixel (francese Raccolta a 1280×720, arabo Coratina a 1920×1080), dove si scorre un attimo dentro la slide prima di passare alla successiva.
+- **Scorrimento a slide** (`docs/js/slide.js`): una piccola rotella o le frecce, PagGiù/PagSu e lo spazio portano alla slide dopo. Funziona solo su schermi da computer; sul telefono si scorre normalmente. Con "Animazioni no" il salto è immediato. Se il testo è ingrandito e una slide è più alta dello schermo, prima si scorre dentro la slide.
+- **Palette** con la regola aurea partendo da `#636b2f` (oliva): scuri e chiari a passi divisi per φ, arancio terra `#a4492a`, giallo olio `#c4d64c`, azzurro (angolo aureo 205°) solo per il contorno di attivazione. Contrasti verificati: testo sempre almeno 4,5:1. Su fondo oliva il testo piccolo usa `--su-notte`.
+- **Testo grande:** il pannello Lettura ora ingrandisce tutta la pagina (variabile `--scala` sulla radice). Prima i titoli e le righe delle slide restavano fermi.
+- Intervista, Glossario, Accessibilità e Privacy restano a pagina normale, con la nuova palette.
+- **Testi nuovi** (frasi delle slide, righe, capitoli) tradotti senza madrelingua in tutte le lingue: vanno riletti insieme al resto.
+- **Non perdere mai:** pannello Lettura, Ascolta, lingue, menu sul telefono, "In parole semplici", parole del glossario, crediti delle foto con i link, licenza, barra del percorso. E niente stile scritto dentro le pagine: la protezione dei contenuti lo blocca, va tutto in `docs/css/stile.css`.
+- **Da non copiare da quei siti:** scorrimento bloccato, schermate di caricamento, video che partono da soli, testo minuscolo grigio, testo giustificato.
+- Video stock per il montaggio in `montaggio/video-stock/` e musiche di sottofondo in `montaggio/musica/`, ognuna con il suo `CREDITI.md`. Animazioni (sigla, sottopancia, capitoli, sei passaggi, transizione, titoli di coda, chiusura) in `montaggio/animazioni/`, progetto EffectCraft modificabile, istruzioni in `LEGGIMI.md`. Le musiche sono tutte CC BY: vanno bene con qualsiasi licenza del video, basta citarle.
+
+
+## Notte 13-14 dicembre: sito online (richiesto da Dom)
+
+Decisioni di Dom: video v3 approvato; liberatoria ok (video, nome, voce IA); musica di sottofondo costante; titoli di coda con Domenico Giulio De Palma, Mariagiulia Lotito, Vito Strippoli per If In Apulia APS; l'oggetto è l'Oki (ketoprofene), battuta sulla fatica della raccolta; nona lingua giapponese; sul telefono il video verticale; copia verticale in giapponese per Roberto; sito online ma poco trovabile su Google.
+
+Fatto:
+- **Video**: musica «Lucky Acoustic» sotto tutto il video, più alta su titolo, capitoli e coda, circa 20 dB sotto la voce; titoli di coda veri (anche verticali, italiano e giapponese). Progetto FilmCraft salvato con la coda nuova.
+- **Sul sito il video è a segmenti (HLS)** in `docs/video/hls/`: orizzontale 1080p e 540p, verticale 1080×1920 e 540×960, il lettore sceglie da solo. Nessun file sopra i 5 MB.
+- **Voce in 9 lingue**: l'originale più 8 doppiaggi con voci sintetiche standard di edge-tts (Microsoft), una voce maschile per Roberto e una femminile per le domande, ogni battuta al suo tempo. **Niente clonazione della voce**: la prova con XTTS è stata bloccata dal sistema di sicurezza di Claude Code. L'avviso sul sito resta "non è la voce della persona intervistata", ed è vero.
+- **Sottotitoli in 9 lingue** e **trascrizione completa** nella pagina, con le domande, le risposte e l'audiodescrizione tra parentesi quadre; ogni paragrafo ha il pulsante per andare a quel punto del video.
+- **Giapponese**: tutto il sito, i sottotitoli e la voce; caratteri Noto JP ridotti a quelli usati (circa 730 KB).
+- **Foto dell'oggetto**: Roberto con la confezione di Oki (fotogramma del video, `docs/img/oki.jpg`).
+- Piè di pagina con curatori e ente; licenze separate: testi CC BY-NC-SA 4.0, video CC BY-SA 4.0. Contatto: segnalazioni su GitHub (nessuna email personale).
+- `noindex, nofollow` in ogni pagina: online, ma fuori dai risultati di Google.
+- `Per Roberto/olio-di-corato-intervista-giapponese-verticale.mp4`: copia verticale in giapponese con sottotitoli impressi e voce giapponese. Fuori da GitHub.
+
+Da controllare (Dom):
+- Frase incerta nella trascrizione italiana: "per conferirgli una maggiore sapidità, note più decise" (riga 88 di `strumenti/video/testi/it.txt`). Ascoltare il punto e correggere se serve, poi rilanciare `sottotitoli.py` e `genera.py`.
+- Le traduzioni (sito, sottotitoli, doppiaggio) vanno rilette da persone madrelingua, giapponese compreso.
+- Il doppiaggio a volte accelera per stare nei tempi (fino a 1,45 volte): ascoltare almeno inglese e giapponese.
+- `montaggio/intervista-olio-corato-1080p.mp4` (vecchia versione da 4:06) e `intervista-BOZZA-720p.mp4` si possono cancellare: la versione buona è `intervista-olio-corato-v3-1080p.mp4` (senza la musica nuova).
+- Il dialetto coratino nel glossario resta da aggiungere: l'intervista ne ha una sola parola ("Dèu gràzzie").
+
+## Prima di pubblicare (fatto)
+
+Nomi dei volontari, ente e contatto; indirizzo del sito; licenza del video CC BY-SA 4.0 con gli autori degli spezzoni nei titoli di coda e nella pagina Privacy; `montaggio/`, `Per Roberto/` e `materiale informativo/` esclusi da GitHub nel `.gitignore`. Restano la rilettura madrelingua e i controlli di accessibilità del README.

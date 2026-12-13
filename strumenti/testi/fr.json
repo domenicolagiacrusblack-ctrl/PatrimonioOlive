@@ -1,0 +1,661 @@
+{
+  "codice": "fr",
+  "dir": "ltr",
+  "ui": {
+    "sito": "L'huile de Corato",
+    "salta": "Aller au contenu",
+    "menu": "Menu",
+    "menu_principale": "Menu principal",
+    "lingua_scegli": "Langue",
+    "lettura": "Lecture",
+    "lettura_lungo": "Comment voulez-vous lire ?",
+    "ascolta": "Écouter",
+    "ferma": "Arrêter",
+    "grandezza": "Taille du texte",
+    "piu_piccolo": "A− plus petit",
+    "piu_grande": "A+ plus grand",
+    "colori": "Couleurs",
+    "come_dispositivo": "Comme l'appareil",
+    "chiaro": "Clair",
+    "scuro": "Sombre",
+    "contrasto": "Contraste",
+    "normale": "Normal",
+    "alto": "Élevé",
+    "spazi": "Espacement et mouvement",
+    "spazi_normali": "Espacement normal",
+    "piu_spazio": "Plus d'espace",
+    "anim_si": "Animations oui",
+    "anim_no": "Animations non",
+    "ripristina": "Revenir à l'origine",
+    "nota_pannello": "Vos choix restent sur cet appareil, le site ne les reçoit pas. Échap ferme.",
+    "msg_cambiata": "Réglage modifié :",
+    "msg_ripristinate": "Réglages remis à zéro et effacés de cet appareil",
+    "msg_grande": "Texte plus grand",
+    "msg_piccolo": "Texte plus petit",
+    "msg_novoce": "Il n'y a pas de voix pour cette langue sur cet appareil. Vous pouvez utiliser le lecteur d'écran du système.",
+    "continua": "Continuer le parcours",
+    "parole_pagina": "Mots de cette page",
+    "piede_descr": "Un projet de formation du Service civil universel italien. Nous racontons l'huile de Corato avec la voix des personnes qui la font.",
+    "piede_tutti": "Pour tout le monde",
+    "licenza": "Textes et illustrations sous licence",
+    "nocookie": "Pas de cookies, pas de statistiques.",
+    "nav": {
+      "index": "Accueil",
+      "tradizione": "Tradition",
+      "raccolta": "Récolte",
+      "molitura": "Moulin",
+      "coratina": "Coratina",
+      "intervista": "Entretien",
+      "glossario": "Les mots du métier",
+      "accessibilita": "Accessibilité",
+      "privacy": "Vie privée"
+    },
+    "semplice": "En mots simples",
+    "foto": "Photo",
+    "licenza_video": "Vidéo sous licence",
+    "a_cura": "Réalisé par",
+    "progetto_di": "Un projet de",
+    "segnala": "Signaler un problème sur GitHub"
+  },
+  "index": {
+    "titolo": "Accueil",
+    "h1": "L'huile de Corato",
+    "descrizione": "Comment on récolte les olives et comment on fait l'huile à Corato, dans les Pouilles, en Italie. Avec un entretien vidéo sous-titré en neuf langues.",
+    "luogo": "Corato, province de Bari, Italie",
+    "attacco": "En automne, quand on passe près d'un moulin, on sent l'odeur de l'huile nouvelle : herbe coupée, artichaut, un peu de poivre. Ce site raconte d'où elle vient.",
+    "alt": "Illustration : un rameau d'olivier aux feuilles vertes et argentées avec des olives allongées, certaines vertes, d'autres violet foncé.",
+    "bott_video": "Voir l'entretien",
+    "cifre_h2": "La Coratina en trois chiffres",
+    "cifre_intro": "La Coratina est née ici. Aujourd'hui c'est la variété d'olivier la plus cultivée dans les Pouilles.",
+    "cifre": [
+      [
+        "70 000",
+        "hectares de Coratina dans les Pouilles, presque tous dans la province de Bari",
+        "environ · Città dell'Olio"
+      ],
+      [
+        "20-23 kg",
+        "d'huile pour 100 kg d'olives : un rendement élevé",
+        "Conseil oléicole international"
+      ],
+      [
+        "Novembre",
+        "la deuxième quinzaine est la meilleure période pour la récolter",
+        "Université de Bari"
+      ]
+    ],
+    "perc_h2": "De l'arbre à l'huile",
+    "capitoli": {
+      "tradizione": "Les oliviers centenaires, les familles, l'huile qui doit durer toute l'année.",
+      "raccolta": "Filets, gaules et mains froides en novembre.",
+      "molitura": "De la meule de pierre au moulin d'aujourd'hui.",
+      "coratina": "Pourquoi son huile pique, et ce que l'Europe est en train de décider.",
+      "intervista": "Une personne de Corato raconte la récolte, le moulin et un objet de famille."
+    }
+  },
+  "tradizione": {
+    "titolo": "La tradition",
+    "descrizione": "Les oliviers centenaires, les familles et les moulins de Corato : la tradition de l'huile racontée simplement.",
+    "attacco": "En sortant de Corato, dans presque toutes les directions, on marche entre les oliviers.",
+    "alt": "Illustration : un olivier centenaire au tronc large, creux et tordu, sur une terre rouge.",
+    "breve": [
+      "À Corato on cultive les oliviers depuis des siècles.",
+      "Certains arbres ont des centaines d'années.",
+      "La récolte était le travail de toute la famille.",
+      "L'huile de la maison se gardait dans de grandes jarres et devait durer un an."
+    ],
+    "capitoli": [
+      "La ville",
+      "Les arbres",
+      "L'huile à la maison",
+      "Les moulins"
+    ],
+    "s0_frase": "Une ville entre la mer et les <mark>Murges</mark>.",
+    "s0_righe": [
+      [
+        "Où",
+        "À l'intérieur des terres, dans la province de Bari"
+      ],
+      [
+        "Entre",
+        "La mer Adriatique et le plateau des Murges"
+      ],
+      [
+        "Membre de",
+        "L'association nationale des Villes de l'huile"
+      ],
+      [
+        "Les oliveraies",
+        "Elles passent de génération en génération, partagées à chaque héritage"
+      ]
+    ],
+    "s1_frase": "Des troncs énormes, creux, <mark>tordus</mark>.",
+    "s1_sotto": "Entre Andria, Barletta, Canosa et Corato, il reste des oliviers isolés, souvent au bord des routes anciennes. Ils racontent la campagne d'il y a des siècles.",
+    "s2_frase": "L'huile de la famille devait durer <mark>toute l'année</mark>.",
+    "s2_righe": [
+      [
+        "Pour",
+        "Cuisiner, assaisonner et, autrefois, allumer les lampes"
+      ],
+      [
+        "Où",
+        "Dans le noir et au frais"
+      ],
+      [
+        "Dans quoi",
+        "De grandes jarres en terre cuite émaillée : les capase"
+      ]
+    ],
+    "s3_frase": "Hier sous terre, aujourd'hui à la <mark>campagne</mark>.",
+    "s3_righe": [
+      [
+        "Hier",
+        "Creusés sous le niveau de la rue"
+      ],
+      [
+        "Pourquoi",
+        "Plus de place et une température stable : l'huile ne doit ni geler ni chauffer"
+      ],
+      [
+        "Aujourd'hui",
+        "À la campagne ou dans les zones artisanales, avec des machines modernes"
+      ]
+    ]
+  },
+  "raccolta": {
+    "titolo": "La récolte",
+    "descrizione": "Quand et comment on récolte les olives à Corato : à la main, avec des gaules, avec des machines.",
+    "attacco": "À l'aube on étend les filets. Le soir, les caisses doivent déjà être au moulin.",
+    "alt": "Illustration : une oliveraie avec un filet vert étendu sous l'arbre et une caisse pleine d'olives.",
+    "breve": [
+      "On récolte les olives en automne, entre octobre et décembre.",
+      "Sous les arbres on étend des filets.",
+      "On fait tomber les olives à la main, avec des bâtons ou avec des machines.",
+      "Puis elles vont vite au moulin, le jour même si possible."
+    ],
+    "quando_h2": "Quand",
+    "mesi": [
+      "Sep",
+      "Oct",
+      "Nov",
+      "Déc",
+      "Jan"
+    ],
+    "mesi_aria": "Mois de récolte : novembre est le meilleur mois, octobre et décembre conviennent.",
+    "mesi_nota": "En jaune, la meilleure période pour la Coratina.",
+    "come_h2": "Comment on récolte",
+    "passi": [
+      [
+        "Les filets",
+        "On les étend sous les branches, pour ne pas perdre les olives ni les salir de terre."
+      ],
+      [
+        "À la main",
+        "Autrefois on les cueillait branche par branche, ou on frappait les branches avec de longues gaules."
+      ],
+      [
+        "Avec des machines",
+        "Aujourd'hui des peignes à moteur secouent les branches. Dans les grands champs, une pince sur le tracteur fait vibrer le tronc."
+      ],
+      [
+        "Dans les caisses",
+        "On enlève feuilles et brindilles. Les caisses laissent passer l'air : dans des sacs fermés les olives fermentent."
+      ],
+      [
+        "Au moulin",
+        "En quelques heures, un ou deux jours au maximum. Plus on attend, moins l'huile est bonne."
+      ]
+    ],
+    "chi_h2": "Qui récoltait",
+    "numero": "Novembre",
+    "sotto": "la deuxième quinzaine : la meilleure période pour la Coratina, selon l'Université de Bari.",
+    "s0_righe": [
+      [
+        "On l'appelle",
+        "Campagne oléicole : d'octobre à décembre"
+      ],
+      [
+        "Plus tôt",
+        "Une huile plus verte et plus forte"
+      ],
+      [
+        "Plus tard",
+        "Plus d'huile, plus douce, mais elle se conserve moins bien"
+      ],
+      [
+        "Le bon jour",
+        "Chaque famille a son idée"
+      ]
+    ],
+    "s2_frase": "Un travail lent, de <mark>toute la famille</mark>.",
+    "s2_righe": [
+      [
+        "Qui",
+        "La famille et de la main-d'œuvre à la journée, souvent des femmes"
+      ],
+      [
+        "Aussi",
+        "Les enfants, pour les olives tombées hors des filets"
+      ],
+      [
+        "Aujourd'hui",
+        "Quelques personnes et quelques machines suffisent"
+      ]
+    ],
+    "passi_frase": "De l'arbre au moulin en <mark>cinq gestes</mark>."
+  },
+  "molitura": {
+    "titolo": "Au moulin",
+    "descrizione": "Les étapes du moulin, autrefois avec des meules de pierre, aujourd'hui avec des machines en continu.",
+    "attacco": "En novembre, dans un moulin, ça sent l'herbe coupée et le bruit ne s'arrête jamais.",
+    "alt": "Illustration : deux grandes roues de pierre dans une cuve pleine de pâte d'olives, dans un moulin creusé dans la roche, éclairé par une lampe à huile.",
+    "breve": [
+      "On lave les olives et on les écrase. Elles deviennent une pâte.",
+      "On mélange la pâte doucement.",
+      "Puis on sépare l'huile de l'eau et des morceaux d'olive.",
+      "Autrefois il y avait des meules de pierre. Aujourd'hui il y a des machines."
+    ],
+    "fasi_h2": "Six étapes, de l'olive à l'huile",
+    "fasi": [
+      [
+        "Nettoyage",
+        "Un ventilateur enlève les feuilles, puis on lave les olives à l'eau."
+      ],
+      [
+        "Broyage",
+        "On écrase les olives avec le noyau. Il en sort une pâte sombre."
+      ],
+      [
+        "Malaxage",
+        "La pâte tourne lentement pendant une demi-heure environ. Les gouttes d'huile se rassemblent."
+      ],
+      [
+        "Extraction",
+        "On sépare le liquide, huile et eau, de la partie solide : le grignon."
+      ],
+      [
+        "Séparation",
+        "On sépare l'huile de l'eau."
+      ],
+      [
+        "Conservation",
+        "Récipients fermés, à l'obscurité et au frais."
+      ]
+    ],
+    "tab_caption": "Le moulin hier et aujourd'hui",
+    "tab_head": [
+      "Étape",
+      "Hier",
+      "Aujourd'hui"
+    ],
+    "tab_righe": [
+      [
+        "Broyage",
+        "De grandes meules de pierre qui tournent dans une cuve, tirées par des animaux, puis par des moteurs",
+        "Des broyeurs en métal, à marteaux ou à disques"
+      ],
+      [
+        "Extraction",
+        "La pâte est étalée sur des scourtins (fiscoli), des disques de fibre empilés sous une presse",
+        "Le décanteur, une centrifugeuse qui tourne très vite"
+      ],
+      [
+        "Séparation",
+        "On laisse reposer : l'huile est plus légère et remonte",
+        "Un séparateur centrifuge, en quelques secondes"
+      ],
+      [
+        "Horaires",
+        "Équipes de jour et de nuit pendant toute la saison",
+        "Cycle continu : les olives entrent d'un côté, l'huile sort de l'autre"
+      ]
+    ],
+    "nuovo_h2": "L'huile nouvelle",
+    "capitoli": [
+      "Les étapes",
+      "Hier et aujourd'hui",
+      "L'huile nouvelle"
+    ],
+    "nuovo_frase": "Tout juste faite, elle est trouble, verte, et <mark>pique la gorge</mark>.",
+    "nuovo_righe": [
+      [
+        "Pas un défaut",
+        "Les polyphénols : ils protègent l'huile et sont bons pour la santé"
+      ],
+      [
+        "La première dégustation",
+        "Sur une tranche de pain grillé"
+      ]
+    ]
+  },
+  "coratina": {
+    "titolo": "La Coratina",
+    "descrizione": "La variété Coratina : origine, caractéristiques et le débat européen de 2026 sur les stérols.",
+    "attacco": "L'olive qui porte le nom de la ville.",
+    "alt": "Illustration : un rameau d'olivier aux feuilles vertes et argentées avec des olives allongées, certaines vertes, d'autres violet foncé.",
+    "breve": [
+      "La Coratina est un type d'olive. Son nom vient de Corato.",
+      "C'est l'olive la plus cultivée dans les Pouilles.",
+      "Son huile est amère et piquante. C'est une qualité.",
+      "En 2026 il y a un problème avec une règle européenne. Nous l'expliquons plus bas."
+    ],
+    "tempo": [
+      [
+        "Juillet 2026",
+        "Le Conseil oléicole accepte 800 pour la Coratina."
+      ],
+      [
+        "Automne 2026",
+        "L'Europe fait l'exception pour deux autres variétés. Pas pour elle."
+      ],
+      [
+        "Novembre 2026",
+        "La Commission européenne lance la procédure pour l'ajouter."
+      ],
+      [
+        "Avril 2027",
+        "Décision prévue."
+      ]
+    ],
+    "conclusione": "La règle protège les personnes qui achètent. Sans exception, elle frapperait justement une <mark>huile authentique</mark>.",
+    "capitoli": [
+      "D'où elle vient",
+      "Pourquoi elle pique",
+      "L'actualité"
+    ],
+    "in_pagina": "Sur cette page",
+    "righe": [
+      [
+        "Où elle pousse",
+        "Presque toute dans la province de Bari"
+      ],
+      [
+        "Autres noms",
+        "Cima di Corato, Racemo di Corato"
+      ],
+      [
+        "Peut-être issue de",
+        "Frantoio et Lezze, deux autres variétés"
+      ],
+      [
+        "Cultivée aussi en",
+        "Amérique du Sud, Californie, Australie"
+      ]
+    ],
+    "frase": "Son huile est <mark>amère et piquante</mark>. C'est une qualité.",
+    "resa": [
+      "20-23 kg",
+      "d'huile pour 100 kg d'olives. L'arbre est robuste et productif."
+    ],
+    "ettari": [
+      "70 000",
+      "hectares dans les Pouilles. C'est l'olive la plus cultivée de la région."
+    ],
+    "righe2": [
+      [
+        "La raison",
+        "Les polyphénols : l'huile de Coratina est parmi les plus riches"
+      ],
+      [
+        "Parfum",
+        "Artichaut, herbe fraîchement coupée"
+      ],
+      [
+        "En plus",
+        "Elle se conserve plus longtemps"
+      ]
+    ],
+    "mese": "décembre 2026",
+    "notizie_frase": "Une huile authentique qui peut sembler <mark>hors des règles</mark>.",
+    "confronto": [
+      "de stérols : le minimum légal pour une huile extra vierge.",
+      "la limite que le Conseil oléicole international accepte pour la Coratina, qui en a naturellement moins."
+    ],
+    "steroli": [
+      "Que sont les stérols",
+      "Des substances naturelles de l'huile. Les mesurer permet de savoir si l'huile d'olive a été mélangée à d'autres huiles."
+    ],
+    "resa_aria": "Combien d'huile elle donne"
+  },
+  "intervista": {
+    "titolo": "L'entretien",
+    "descrizione": "Entretien vidéo avec Roberto D'Introno, de Corato, sur l'huile, avec sous-titres en neuf langues, voix de synthèse et transcription complète.",
+    "attacco": "Roberto D'Introno raconte la récolte, le moulin et la Coratina. Dix minutes, avec sa voix.",
+    "alt": "Illustration : le soleil bas au-dessus d'une oliveraie.",
+    "video_h2": "La vidéo",
+    "video_desc": "Entretien avec une personne de Corato sur la récolte des olives et le moulin. Sous la vidéo se trouve la transcription complète, avec la description des images.",
+    "descrizioni": "Audiodescription (italien)",
+    "fallback": "Votre navigateur ne peut pas afficher la vidéo. Vous pouvez lire la transcription ci-dessous.",
+    "scarica": "Télécharger la vidéo",
+    "voce_label": "Langue de la voix",
+    "voce_orig": "Italien · voix originale",
+    "voce_sint": "voix de synthèse",
+    "avviso": "Cette voix a été créée par un programme d'intelligence artificielle, à partir de la traduction des paroles originales. Ce n'est pas la voix de la personne interviewée.",
+    "modi": [
+      [
+        "Sous-titres",
+        "Bouton CC dans le lecteur. En italien, ils indiquent aussi les sons : bruits, rires, musique."
+      ],
+      [
+        "Neuf langues",
+        "Italien, anglais, français, espagnol, arabe, roumain, albanais, ukrainien, japonais. Dans les autres langues, il y a aussi une voix de synthèse."
+      ],
+      [
+        "Transcription",
+        "Ci-dessous, avec la description de ce que l'on voit. Elle fonctionne avec un afficheur braille."
+      ]
+    ],
+    "trasc_h2": "Transcription",
+    "segui": "Faire défiler le texte avec la vidéo",
+    "vai": "Aller à la minute {t} de la vidéo",
+    "chi_volontaria": "Volontaire",
+    "chi_intervistato": "Roberto",
+    "ogg_h2": "L'objet : l'Oki",
+    "ogg_p": "Roberto D'Introno a 38 ans et il est programmeur. Il récolte les olives sur les terres de sa famille depuis l'âge de six ans. Comme objet, il a apporté l'Oki, un antidouleur : selon lui, c'est la seule chose qui aide à supporter les douleurs de la récolte.",
+    "ogg_alt": "Roberto, assis devant un mur de pierre claire, sourit et montre une boîte d'Oki à la caméra.",
+    "descr": {
+      "apertura": "Titre sur fond vert foncé : L'olio di Corato (L'huile de Corato). Corato, province de Bari.",
+      "ritratto": "Roberto est assis devant un mur de pierre claire, les mains posées sur un bâton. À côté de lui, une caisse à olives.",
+      "scritte": "Les questions s'affichent à l'écran, avec quelques mots clés surlignés en jaune.",
+      "cap_raccolta": "Carton de chapitre : La récolte.",
+      "cap_frantoio": "Carton de chapitre : Le moulin.",
+      "cap_coratina": "Carton de chapitre : La Coratina.",
+      "controluce": "Un olivier ancien, le soleil entre les feuilles.",
+      "ramo": "Une branche d'olivier chargée d'olives.",
+      "reti": "Dans une oliveraie, des personnes secouent les branches ; les olives tombent sur des filets étendus au sol.",
+      "drone": "Des oliveraies vues d'en haut, en rangées régulières.",
+      "vento": "Un olivier agité par le vent.",
+      "gramola": "Dans un moulin, la pâte d'olives tourne lentement dans une cuve en acier.",
+      "bottiglia": "De l'huile verte versée d'une bouteille en verre.",
+      "pane": "De l'huile versée sur une tranche de pain.",
+      "oki": "Roberto montre une boîte d'Oki à la caméra et sourit.",
+      "coda": "Générique de fin.",
+      "chiusura": "Le logo, une goutte d'huile verte et blanche, et le titre L'olio di Corato."
+    }
+  },
+  "glossario": {
+    "titolo": "Les mots du métier",
+    "descrizione": "Les mots de l'huile et du moulin expliqués simplement.",
+    "attacco": "Les mots de l'huile expliqués simplement, par ordre alphabétique.",
+    "alt": "Illustration : un rameau d'olivier avec des olives.",
+    "in_italiano": "En italien",
+    "voci": {
+      "agevolatore": [
+        "Peigne vibreur",
+        "Outil à moteur avec des peignes au bout d'une perche. Il secoue les branches et fait tomber les olives."
+      ],
+      "bacchiatura": [
+        "Gaulage",
+        "Récolte des olives en frappant les branches avec de longs bâtons, les gaules."
+      ],
+      "brucatura": [
+        "Cueillette à la main",
+        "Récolte des olives à la main, en les détachant de la branche une par une."
+      ],
+      "campagna-olearia": [
+        "Campagne oléicole",
+        "La période de l'année où l'on récolte les olives et où l'on fait l'huile. À peu près d'octobre à janvier."
+      ],
+      "capasa": [
+        "Capasa",
+        "Grande jarre en terre cuite émaillée. Dans les Pouilles on l'utilisait pour garder l'huile à la maison."
+      ],
+      "coi": [
+        "COI",
+        "Conseil oléicole international : l'organisation des pays producteurs d'huile d'olive. Il fixe les règles communes de qualité."
+      ],
+      "coratina": [
+        "Coratina",
+        "Variété d'olivier qui tire son nom de Corato. C'est la plus cultivée dans les Pouilles."
+      ],
+      "cultivar": [
+        "Cultivar",
+        "Variété d'une plante cultivée. Coratina, Ogliarola et Leccino sont des cultivars d'olivier."
+      ],
+      "decanter": [
+        "Décanteur",
+        "Machine du moulin moderne. Elle tourne très vite et sépare l'huile de la pâte d'olives."
+      ],
+      "extravergine": [
+        "Extra vierge",
+        "L'huile d'olive de la meilleure qualité. On l'obtient seulement en pressant les olives, sans produits chimiques, et elle doit réussir analyses et dégustations."
+      ],
+      "fiscolo": [
+        "Scourtin (fiscolo)",
+        "Disque en fibre tressée. Dans les anciens moulins, on étalait la pâte d'olives sur les scourtins, puis on la pressait."
+      ],
+      "frangitura": [
+        "Broyage",
+        "L'étape où les olives sont écrasées et deviennent une pâte."
+      ],
+      "frantoio": [
+        "Moulin à huile",
+        "Le lieu, et aussi la machine, où les olives deviennent de l'huile."
+      ],
+      "gramolatura": [
+        "Malaxage",
+        "La pâte d'olives tourne lentement dans une cuve, pour que les gouttes d'huile se rassemblent."
+      ],
+      "molitura": [
+        "Trituration",
+        "Tout le travail du moulin : des olives à l'huile."
+      ],
+      "monovarietale": [
+        "Monovariétal",
+        "Huile faite avec un seul type d'olive, par exemple seulement de la Coratina."
+      ],
+      "pertica": [
+        "Gaule",
+        "Long bâton, en bois ou en roseau, pour frapper les branches."
+      ],
+      "polifenoli": [
+        "Polyphénols",
+        "Substances naturelles des olives. Elles donnent à l'huile son goût amer et piquant. Elles protègent l'huile et sont bonnes pour la santé."
+      ],
+      "sansa": [
+        "Grignon",
+        "Ce qui reste des olives après en avoir retiré l'huile : peau, pulpe et noyau."
+      ],
+      "scuotitore": [
+        "Vibreur de tronc",
+        "Machine fixée au tracteur. Elle saisit le tronc et le fait vibrer : les olives tombent toutes ensemble."
+      ],
+      "steroli": [
+        "Stérols",
+        "Substances naturelles des huiles. On les mesure pour savoir si une huile d'olive a été mélangée avec d'autres huiles."
+      ]
+    }
+  },
+  "accessibilita": {
+    "titolo": "Accessibilité",
+    "descrizione": "Ce que nous avons fait pour que tout le monde puisse utiliser le site, et comment nous signaler un problème.",
+    "attacco": "Nous avons essayé de faire un site que tout le monde peut utiliser. Ici nous expliquons comment, et ce qui manque encore.",
+    "alt": "Illustration : un olivier centenaire.",
+    "come_h2": "Comment utiliser le site",
+    "passi": [
+      [
+        "Au clavier",
+        "Tab pour avancer, Maj+Tab pour revenir. Le premier lien mène directement au contenu."
+      ],
+      [
+        "Avec un lecteur d'écran",
+        "NVDA, JAWS, VoiceOver, TalkBack. Titres dans l'ordre, images décrites."
+      ],
+      [
+        "Lecture",
+        "Texte plus grand, couleurs claires ou sombres, contraste élevé, plus d'espace, pas d'animations."
+      ],
+      [
+        "Écouter",
+        "Utilise la voix déjà installée sur l'appareil. Le texte n'est envoyé à personne."
+      ],
+      [
+        "Langue",
+        "Tout le site est en neuf langues. Choisissez la vôtre avec le globe en haut."
+      ]
+    ],
+    "regole_h2": "Ce que nous avons suivi",
+    "regole_p": [
+      "Les règles internationales WCAG 2.2 au niveau AA et les règles italiennes de l'AgID sur l'accessibilité. Couleurs vérifiées pour le contraste, aucune information donnée seulement par la couleur, texte agrandissable jusqu'à 200 % sans rien perdre, pas de clignotements.",
+      "La police du texte est Atkinson Hyperlegible, dessinée par le Braille Institute pour les personnes malvoyantes : les lettres faciles à confondre, comme b et d ou I et l, ont des formes différentes."
+    ],
+    "video_h2": "La vidéo",
+    "video_p": "Sous-titres en italien avec les sons pour les personnes sourdes, sous-titres et voix de synthèse dans huit autres langues, transcription complète avec la description des images. La vidéo ne démarre pas toute seule. Sur téléphone, la vidéo est verticale.",
+    "manca_h2": "Ce qui manque",
+    "manca_p": "Les traductions du site doivent encore être relues par des personnes de langue maternelle.",
+    "problema_h2": "Un problème ?",
+    "problema_p": "Dites-le-nous et nous essaierons de le corriger.",
+    "controllo": "Dernier contrôle : décembre 2026."
+  },
+  "privacy": {
+    "titolo": "Vie privée",
+    "descrizione": "Ce site n'utilise pas de cookies ni de statistiques et ne charge rien depuis d'autres sites.",
+    "attacco": "Ce site ne collecte pas de données sur les personnes qui le visitent.",
+    "alt": "Illustration : un olivier centenaire.",
+    "sezioni": [
+      [
+        "Ce qui reste sur votre appareil",
+        [
+          "Si vous utilisez le panneau Lecture, le navigateur garde vos choix (par exemple le texte agrandi) dans un petit espace de votre appareil appelé localStorage. Nous ne les voyons pas et ils ne sont envoyés à personne. Vous pouvez les effacer avec « Revenir à l'origine », ou en effaçant les données du site dans le navigateur."
+        ]
+      ],
+      [
+        "Qui héberge le site",
+        [
+          "Le site est hébergé sur GitHub Pages, un service de GitHub Inc. Comme tout serveur, GitHub peut enregistrer l'adresse IP des personnes qui visitent le site pour des raisons de sécurité. Nous n'avons pas accès à ces données. Les règles de GitHub sont dans sa <a href=\"https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement\" hreflang=\"en\">déclaration de confidentialité</a>."
+        ]
+      ],
+      [
+        "Les personnes dans la vidéo",
+        [
+          "Les personnes qui apparaissent dans la vidéo et sur les photos ont signé une autorisation et savent où elles seront publiées. Elles peuvent nous demander à tout moment de corriger ou de retirer leur contribution."
+        ]
+      ],
+      [
+        "La traduction automatique du navigateur",
+        [
+          "Le site est déjà traduit en neuf langues. Si vous utilisez plutôt la traduction automatique de Chrome, Edge ou Safari, le texte de la page est envoyé aux serveurs de Google, Microsoft ou Apple : c'est une fonction du navigateur, pas du site."
+        ]
+      ]
+    ],
+    "crediti_h2": "D'où viennent les photos",
+    "crediti_p": "Les photos qui ne sont pas les nôtres viennent de Wikimedia Commons et sont sous licence libre. Nous les avons seulement redimensionnées et recadrées. Elles sont enregistrées sur ce site : les regarder ne vous connecte à aucun autre service.",
+    "chi_h2": "Qui s'occupe du projet",
+    "chi_p": "Le site est réalisé par {nomi}, dans le cadre d'un projet de {ente}. Pour une correction ou une demande, il est possible d'ouvrir un signalement public sur GitHub, sans nous envoyer de données personnelles.",
+    "crediti_video_h3": "Dans la vidéo",
+    "altri_pexels": "autres vidéos de Pexels",
+    "musica": "musique"
+  },
+  "foto_alt": {
+    "frantoio-ipogeo": "Un moulin creusé dans la roche : une cuve en pierre avec sa meule, une autre meule contre le mur et un escalier qui monte vers la lumière.",
+    "coratina-canosa": "Des oliviers de Coratina au tronc épais et tordu, dans un champ de terre rouge fraîchement labourée, sous un ciel bleu.",
+    "coratina-maturazione": "Des rameaux de Coratina sur un cahier à carreaux : olives vert clair, vertes et violet foncé, à différents stades de maturité.",
+    "raccolta-reti": "Un homme, de dos, secoue les branches avec un peigne électrique à batterie ; des filets verts et jaunes sont étendus sous l'olivier.",
+    "uliveto-muretto": "Une oliveraie des Pouilles derrière un muret de pierres sèches : vieux troncs tordus, terre travaillée et, au fond, un filet de fumée.",
+    "uliveto-luce": "Des oliviers centenaires aux troncs larges et creux ; le soleil bas éclaire la terre entre les arbres.",
+    "mani-cassetta": "Deux mains versent des olives noires et des feuilles d'une caisse verte sur un filet étendu par terre.",
+    "frantoio-moderno": "Un moulin moderne : une longue rangée de décanteurs blancs et bleus en acier, reliés par des tuyaux, dans un hangar propre et lumineux.",
+    "olio-beccuccio": "De l'huile tout juste extraite, jaune et verte, qui coule d'un bec en acier dans un récipient.",
+    "olio-nuovo": "Un filet d'huile vert vif qui sort du tuyau du séparateur et tombe dans une cuve en acier."
+  }
+}
