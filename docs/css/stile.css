@@ -98,6 +98,8 @@ img, video, svg { max-width: 100%; height: auto; display: block; }
 h1, h2, h3 { font-family: var(--titoli); font-weight: 400; line-height: 1.1; margin: 0 0 .5em; text-wrap: balance; }
 :lang(ar) h1, :lang(ar) h2, :lang(ar) h3 { font-weight: 700; line-height: 1.35; }
 h1 { font-size: clamp(2.3rem, 1.7rem + 2.4vw, 3.6rem); }
+/* parole lunghe ("Confidențialitate") su schermi stretti o con testo ingrandito: vanno a capo invece di uscire */
+h1, h2, h3 { overflow-wrap: break-word; hyphens: auto; }
 h2 { font-size: clamp(1.8rem, 1.4rem + 1.5vw, 2.6rem); }
 h3 { font-size: clamp(1.25rem, 1.15rem + .4vw, 1.5rem); line-height: 1.2; }
 p, li, dd { max-width: var(--misura); }
@@ -309,7 +311,7 @@ thead th { border-bottom: 2px solid var(--ink); font-size: .95rem; }
 .lettore video { width: 100%; height: 100%; object-fit: contain; background: #000; }
 .sotto-video { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: end; margin: 18px 0 0; }
 .sotto-video label { display: block; font-weight: 700; font-size: .95rem; margin-bottom: 6px; }
-select { font: inherit; font-size: 1rem; min-height: 48px; padding-block: 8px; padding-inline: 14px 40px; border-radius: 10px; border: 1.5px solid currentColor; background: transparent; color: inherit; }
+select { font: inherit; font-size: 1rem; max-width: 100%; min-height: 48px; padding-block: 8px; padding-inline: 14px 40px; border-radius: 10px; border: 1.5px solid currentColor; background: transparent; color: inherit; }
 .notte select option { color: #000; }
 .avviso { background: var(--olio); color: #15170e; border-radius: 10px; padding: 12px 16px; margin-top: 16px; max-width: 70ch; }
 .avviso[hidden] { display: none; }
@@ -518,6 +520,8 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 .titoletto { display: flex; gap: 12px; align-items: baseline; font-family: var(--testo); font-size: .92rem; font-weight: 700; line-height: 1.3; color: var(--terra-testo); margin: 0 0 clamp(14px, 3.2vh, 40px); }
 .titoletto .num { font-family: var(--titoli); font-weight: 400; }
 .scuro .titoletto { color: var(--olio); }
+/* sul fondo oliva il giallo olio arriva a 3,55:1: il titoletto piccolo usa il chiaro */
+.oliva .titoletto { color: var(--su-notte); }
 .numero { font-family: var(--titoli); font-size: clamp(3.2rem, min(8.5vw, 15vh), 8rem); line-height: .92; letter-spacing: -.03em; color: var(--terra-testo); margin: 0; max-width: none; }
 :lang(ar) .numero { letter-spacing: 0; line-height: 1.2; }
 .sotto { font-size: clamp(1.1rem, .9rem + .5vw + .4vh, 1.5rem); line-height: 1.32; max-width: 26ch; margin: clamp(10px, 1.8vh, 18px) 0 0; }
@@ -625,6 +629,7 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 .indice { list-style: none; margin: 0; padding: 0; border-top: 2px solid currentColor; }
 .indice li { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) clamp(90px, 14vw, 200px); gap: 4px clamp(16px, 3vw, 40px); align-items: center; padding: clamp(8px, 1.4vh, 14px) 0; border-bottom: 1px solid currentColor; max-width: none; }
 .indice .num { font-family: var(--titoli); font-size: 1rem; color: var(--terra-testo); }
+.scuro .indice .num { color: var(--olio); } /* terra su notte: 2,53:1 */
 .indice h3 { font-size: clamp(1.6rem, min(3.6vw, 6vh), 3.6rem); line-height: 1.05; margin: 0; }
 .indice h3 a { color: inherit; text-decoration: none; }
 .indice h3 a::after { content: ""; position: absolute; inset: 0; }

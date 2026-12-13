@@ -62,6 +62,8 @@ Fatto:
 - **Sottotitoli giapponesi** al massimo 18 caratteri per riga (prima 22): sul telefono in verticale stanno su due righe. Nella copia impressa per Roberto si va a capo misurando i pixel.
 - **Per Roberto**: `oki-giapponese-1-minuto.mp4` (8:19-9:18, l'Oki, «Dèu gràzzie» e l'itadakimasu), 59 secondi.
 
+- **Controllo con Modern Web Guidance** (guide del team di Chrome, lette dal pacchetto npm `modern-web-guidance` 1.0.4) e axe-core 4.14 su tutte le 81 pagine, computer e telefono: zero violazioni dopo le correzioni. Corretti due contrasti (numeri arancio sulla home 2,53:1, titoletti gialli sulle slide oliva 3,55:1), il menu delle voci che a 320 px usciva dallo schermo, i titoli di una parola lunga ("Confidențialitate") che uscivano con il testo ingrandito; `fetchpriority="high"` sulla prima foto delle pagine a slide. Lasciati com'erano: il ramo che ondeggia (si ferma da Lettura e con "riduci movimento"), `font-size-adjust` (effetto incerto con `font-display: swap`).
+
 Da controllare (Dom):
 - Frase incerta nella trascrizione italiana: "per conferirgli una maggiore sapidità, note più decise" (riga 88 di `strumenti/video/testi/it.txt`). Ascoltare il punto e correggere se serve, poi rilanciare `sottotitoli.py` e `genera.py`.
 - Le traduzioni (sito, sottotitoli, doppiaggio) vanno rilette da persone madrelingua, giapponese compreso.

@@ -714,6 +714,10 @@ def costruisci(lc, T, G):
 </html>
 """
         cartella.mkdir(parents=True, exist_ok=True)
+        # la prima foto in alto e' quella che il browser deve scaricare per prima (LCP)
+        prima = out.find('<img src="' + P + 'img/foto/')
+        if prima != -1 and 'loading="lazy"' not in out[prima:out.find(">", prima)]:
+            out = out[:prima + 4] + ' fetchpriority="high"' + out[prima + 4:]
         (cartella / f"{pg}.html").write_text(out, encoding="utf-8")
 
 
