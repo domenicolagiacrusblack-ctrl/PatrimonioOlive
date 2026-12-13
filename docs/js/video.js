@@ -23,14 +23,17 @@
       if (pv) video.setAttribute("poster", pv);
     }
 
+    // Prima hls.js (permette di cambiare la lingua della voce ovunque); la lettura nativa
+    // dell'HLS resta come ripiego, per esempio sugli iPhone più vecchi.
     var hls = null;
     var nativo = video.canPlayType("application/vnd.apple.mpegurl");
-    if (!nativo && window.Hls && window.Hls.isSupported()) {
+    if (window.Hls && window.Hls.isSupported()) {
       var src = video.querySelector("source");
       if (src) src.parentNode.removeChild(src);
       hls = new window.Hls({ enableWorker: false, autoStartLoad: false, capLevelToPlayerSize: true });
       hls.loadSource(sorgente);
       hls.attachMedia(video);
+      video.hls = hls; // per i controlli dalla console
       var avviato = false;
       video.addEventListener("play", function () {
         if (!avviato) { avviato = true; hls.startLoad(); }

@@ -62,7 +62,7 @@ ICONE = {
     "foto": '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="3.5"/></svg>',
 }
 CSP = ("default-src 'self'; img-src 'self' data:; media-src 'self' blob:; style-src 'self'; "
-       "script-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; "
+       "script-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; "
        "frame-src 'none'; base-uri 'self'; form-action 'none'")
 
 
