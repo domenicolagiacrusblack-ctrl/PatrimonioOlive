@@ -1,6 +1,7 @@
 """Prepara il video per il sito in HLS (segmenti fMP4 da 6 s, tutti molto sotto i 100 MB di GitHub).
 
-python hls.py video <ingresso.mp4> <nome> <larghezza> <altezza> <kbps>   # codifica a due passate, solo immagine
+python hls.py video <ingresso.mp4> <nome> <larghezza> <altezza> <kbps> [filtro]   # due passate, solo immagine;
+                                                                      # filtro: ffmpeg -vf messo prima della scala
 python hls.py audio <ingresso.wav> <lingua>                              # traccia audio AAC
 python hls.py master                                                     # scrive le playlist principali
 
@@ -22,12 +23,13 @@ NOMI = {"it": "Italiano", "en": "English", "fr": "Français", "es": "Español", 
         "ro": "Română", "sq": "Shqip", "uk": "Українська", "ja": "日本語"}
 
 
-def video(ingresso, nome, w, h, kbps):
+def video(ingresso, nome, w, h, kbps, filtro=""):
     out = HLS / nome
     out.mkdir(parents=True, exist_ok=True)
     w, h, kbps = int(w), int(h), int(kbps)
     livello = "4.1" if w * h > 1280 * 720 else "3.1"
-    comune = ["-an", "-vf", f"scale={w}:{h}:flags=lanczos,format=yuv420p", "-c:v", "libx264", "-preset", "slow",
+    scala = f"scale={w}:{h}:flags=lanczos,format=yuv420p"
+    comune = ["-an", "-vf", f"{filtro},{scala}" if filtro else scala, "-c:v", "libx264", "-preset", "slow",
               "-profile:v", "high", "-level:v", livello, "-b:v", f"{kbps}k", "-maxrate", f"{int(kbps * 1.6)}k",
               "-bufsize", f"{kbps * 3}k", "-g", "50", "-keyint_min", "50", "-sc_threshold", "0",
               "-color_primaries", "bt709", "-color_trc", "bt709", "-colorspace", "bt709", "-r", "25"]
@@ -106,7 +108,7 @@ def master():
 if __name__ == "__main__":
     cmd = sys.argv[1]
     if cmd == "video":
-        video(*sys.argv[2:7])
+        video(*sys.argv[2:8])
     elif cmd == "audio":
         audio(sys.argv[2], sys.argv[3])
     elif cmd == "master":

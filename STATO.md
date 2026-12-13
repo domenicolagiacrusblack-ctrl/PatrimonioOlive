@@ -58,6 +58,10 @@ Fatto:
 
 - **Scorrimento a slide sbloccato** (13 dicembre): la home si fermava prima di "La Coratina in tre numeri" (lo spazio per la barra dei capitoli c'era anche dove la barra non c'è) e la pagina Coratina si fermava con la rotella sopra le schede gialle. Provato con frecce e rotella, in su e in giù, su tutte le pagine a slide in 5 lingue e 2 dimensioni dello schermo.
 
+- **Chiusura del video senza la frase "Il sito ha sottotitoli e testi in otto lingue"** (ridondante e ormai sbagliata): coperta con una striscia del fondo copiata dallo stesso fotogramma (`hls.py video … [filtro]`, filtri in fondo al README del video). Tolta anche dal progetto EffectCraft (copia di prima: `animazioni-olio-corato.prima-della-frase.ecproj.bak`); `07-chiusura.mp4` e i file in `montaggio/stem/` la contengono ancora: al prossimo montaggio va riesportata la chiusura.
+- **Sottotitoli giapponesi** al massimo 18 caratteri per riga (prima 22): sul telefono in verticale stanno su due righe. Nella copia impressa per Roberto si va a capo misurando i pixel.
+- **Per Roberto**: `oki-giapponese-1-minuto.mp4` (8:19-9:18, l'Oki, «Dèu gràzzie» e l'itadakimasu), 59 secondi.
+
 Da controllare (Dom):
 - Frase incerta nella trascrizione italiana: "per conferirgli una maggiore sapidità, note più decise" (riga 88 di `strumenti/video/testi/it.txt`). Ascoltare il punto e correggere se serve, poi rilanciare `sottotitoli.py` e `genera.py`.
 - Le traduzioni (sito, sottotitoli, doppiaggio) vanno rilette da persone madrelingua, giapponese compreso.

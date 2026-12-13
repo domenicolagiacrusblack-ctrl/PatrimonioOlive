@@ -215,9 +215,32 @@ def pannello_capitolo(testo, lingua):
     return np.array(img)
 
 
+SOTT_MAX = W - 2 * 60 - 48  # testo dentro lo schermo: 60 px di margine per lato e il bordo del riquadro
+
+
+def righe_sottotitolo(testo, lingua):
+    """Righe che stanno nello schermo: prima le due righe del .vtt, se sono troppo larghe
+    si va a capo misurando i pixel (al massimo 3 righe), e solo dopo si rimpicciolisce."""
+    d = ImageDraw.Draw(Image.new("RGB", (4, 4)))
+    base = 50 if lingua == "ja" else 48
+    for size in range(base, base - 12, -2):
+        f = font("forte", size, lingua)
+        righe = S_due_righe(testo, lingua).split("\n")
+        if max(d.textlength(r, font=f) for r in righe) > SOTT_MAX:
+            righe = a_capo(testo, f, SOTT_MAX, lingua)
+        if len(righe) <= 3 and max(d.textlength(r, font=f) for r in righe) <= SOTT_MAX:
+            return f, righe
+    return f, righe
+
+
+def S_due_righe(testo, lingua):
+    sys.path.insert(0, str(QUI))
+    import sottotitoli as S
+    return S.due_righe(testo, lingua)
+
+
 def pannello_sottotitolo(testo, lingua):
-    f = font("forte", 50 if lingua == "ja" else 48, lingua)
-    righe = testo.split("\n")
+    f, righe = righe_sottotitolo(testo, lingua)
     d = ImageDraw.Draw(Image.new("RGB", (4, 4)))
     lh = int(f.size * 1.35)
     larg = max(d.textlength(r, font=f) for r in righe)
@@ -274,7 +297,7 @@ def main():
         for a, b, testo, dom in S.cues(lingua):
             if testo.lstrip().startswith(("[", "［")):
                 continue  # le indicazioni di musica non servono nella copia social (si sente)
-            sott.append((a, b, pannello_sottotitolo(S.due_righe(testo, lingua), lingua)))
+            sott.append((a, b, pannello_sottotitolo(testo, lingua)))
 
     leggi = lettore(pulito, 1920, 1080)
     leggi_coda = None

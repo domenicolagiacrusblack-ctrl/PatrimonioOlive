@@ -32,7 +32,7 @@ def battute(lingua):
 
 
 def larghezza(lingua):
-    return 22 if lingua == "ja" else 42
+    return 18 if lingua == "ja" else 42  # 18: due righe giapponesi stanno anche sul telefono in verticale
 
 
 JA_DOPO = set("）」』をがはへ")
