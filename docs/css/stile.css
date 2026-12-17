@@ -124,14 +124,18 @@ a:hover { text-decoration-thickness: .16em; }
 .piccolo { font-size: 1rem; }
 
 /* ---------- Testata: una riga sola ---------- */
+/* La barra non segue "Grandezza del testo" del pannello: resta della sua misura e su una riga.
+   --u vale 1rem senza l'ingrandimento del pannello (lo zoom del browser e il carattere di sistema valgono sempre) */
+.testata { --u: calc(1rem / var(--scala, 1)); }
+.testata > .dentro:not(:has(> .pannello)) { font-size: var(--u); }
 .testata { background: var(--notte); color: var(--su-notte); padding-inline: var(--margine); position: relative; z-index: 10; border-bottom: 1px solid rgba(241,239,230,.12); }
 .testata > .dentro { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding-block: 12px; }
-.marchio { display: inline-flex; align-items: center; gap: 12px; color: var(--su-notte); text-decoration: none; font-family: "Young Serif", Georgia, serif; font-size: 1.3rem; line-height: 1; white-space: nowrap; }
+.marchio { display: inline-flex; align-items: center; gap: 12px; color: var(--su-notte); text-decoration: none; font-family: "Young Serif", Georgia, serif; font-size: calc(1.3 * var(--u, 1rem)); line-height: 1; white-space: nowrap; }
 .marchio svg { width: 24px; height: 30px; flex: none; }
 .marchio:hover { text-decoration: underline; text-decoration-color: var(--olio); }
 .nav { margin-inline-end: auto; }
 .nav ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 2px; }
-.nav a { display: flex; align-items: center; padding: 8px 12px; min-height: 44px; border-radius: 10px; color: var(--su-notte); text-decoration: none; font-size: 1rem; }
+.nav a { display: flex; align-items: center; padding: 8px 12px; min-height: 44px; border-radius: 10px; color: var(--su-notte); text-decoration: none; font-size: var(--u, 1rem); }
 .nav a:hover { background: rgba(255,255,255,.08); }
 .nav a[aria-current="page"] { background: var(--olio); color: #15170e; font-weight: 700; }
 .utilita { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
@@ -139,7 +143,7 @@ a:hover { text-decoration-thickness: .16em; }
 .pill, .lingue-menu summary {
   display: inline-flex; align-items: center; gap: 8px;
   min-height: 44px; padding: 8px 14px;
-  font: inherit; font-size: .95rem; line-height: 1.2;
+  font: inherit; font-size: calc(.95 * var(--u, 1rem)); line-height: 1.2;
   border-radius: 999px; cursor: pointer; text-decoration: none;
   border: 1.5px solid rgba(241,239,230,.35); background: transparent; color: var(--su-notte);
 }
@@ -156,7 +160,7 @@ a:hover { text-decoration-thickness: .16em; }
 .lingue-lista a { display: flex; justify-content: space-between; gap: 16px; align-items: center; min-height: 44px; padding: 8px 12px; border-radius: 8px; color: var(--ink); text-decoration: none; }
 .lingue-lista a:hover { background: var(--foglia); }
 .lingue-lista a[aria-current="true"] { font-weight: 700; background: var(--foglia); }
-.lingue-lista small { color: var(--ink-2); font-size: .85rem; }
+.lingue-lista small { color: var(--ink-2); font-size: calc(.85 * var(--u, 1rem)); }
 
 @media (max-width: 980px) {
   .js .pill.menu-bottone { display: inline-flex; }
@@ -167,7 +171,7 @@ a:hover { text-decoration-thickness: .16em; }
 }
 @media (max-width: 560px) {
   .utilita .etichetta-corta { position: absolute !important; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-  .marchio span { font-size: 1.1rem; }
+  .marchio span { font-size: calc(1.1 * var(--u, 1rem)); }
 }
 
 /* Pannello "Come vuoi leggere?" */
@@ -312,7 +316,8 @@ thead th { border-bottom: 2px solid var(--ink); font-size: .95rem; }
 .sotto-video { display: flex; flex-wrap: wrap; gap: 16px 28px; align-items: end; margin: 18px 0 0; }
 .sotto-video label { display: block; font-weight: 700; font-size: .95rem; margin-bottom: 6px; }
 select { font: inherit; font-size: 1rem; max-width: 100%; min-height: 48px; padding-block: 8px; padding-inline: 14px 40px; border-radius: 10px; border: 1.5px solid currentColor; background: transparent; color: inherit; }
-.notte select option { color: #000; }
+select option { background-color: var(--pietra); color: var(--ink); } /* la lista aperta: mai nero su grigio scuro */
+.notte select { color-scheme: dark; }
 .avviso { background: var(--olio); color: #15170e; border-radius: 10px; padding: 12px 16px; margin-top: 16px; max-width: 70ch; }
 .avviso[hidden] { display: none; }
 .modi { list-style: none; padding: 0; margin: 0; display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); }
@@ -770,7 +775,7 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
   .testata > .dentro { gap: 8px; padding-block: 10px; }
   .marchio { gap: 8px; }
   .marchio svg { width: 20px; height: 26px; }
-  .marchio span { font-size: 1rem; line-height: 1.05; white-space: normal; max-width: 6.5em; }
+  .marchio span { font-size: var(--u, 1rem); line-height: 1.05; white-space: normal; max-width: 6.5em; }
   .utilita { flex-wrap: nowrap; gap: 4px; }
   .utilita .pill, .utilita .lingue-menu summary { width: 44px; padding: 0; justify-content: center; }
 }
@@ -831,7 +836,7 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 .foto-oggetto { margin: 0; }
 .foto-oggetto img { display: block; width: 100%; height: auto; border-radius: var(--raggio); }
 .trascrizione .domanda { color: var(--ink-2); }
-@media (max-width: 560px) { :lang(ja) .marchio span { max-width: 7.2em; font-size: .92rem; } }
+@media (max-width: 560px) { :lang(ja) .marchio span { max-width: 7.2em; font-size: calc(.92 * var(--u, 1rem)); } }
 .piede .crediti-piede { grid-column: 1 / -1; font-size: .95rem; margin: 0; max-width: none; }
 :lang(ja) .indice h3 { line-height: 1.15; }
 :lang(ja) .indice p { line-height: 1.5; }
@@ -843,3 +848,118 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
   .utilita { margin-inline-start: auto; }
   .nav { order: 3; flex-basis: 100%; margin-inline-start: -12px; }
 }
+
+/* ---------- Gesti curati (17/12/2026) ----------
+   Ricette da emilkowalski/skills e transitions.dev, adattate al sito.
+   Tutto dentro "no-preference": con "riduci movimento" del sistema o "Animazioni no"
+   (regola globale in cima) restano solo i cambi di stato, senza movimento. */
+:root { --esce-morbido: cubic-bezier(.22, 1, .36, 1); --molla: cubic-bezier(.34, 1.4, .64, 1); }
+
+/* Pillola che scivola: la scelta attiva nel pannello Lettura (la crea lo script) */
+.scelte { position: relative; isolation: isolate; }
+.pillola { position: absolute; z-index: -1; border-radius: 10px; background: var(--ink); pointer-events: none; opacity: 0; }
+.scelte.con-pillola button[aria-pressed="true"] { background: transparent; border-color: transparent; }
+.pillola.pronta { opacity: 1; }
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  /* 1. Pressione: il bottone si schiaccia e torna su con una piccola molla */
+  .pill, .lingue-menu summary, .scelte button, .bottone-chiaro, .bottone { transition: scale .32s var(--molla), color .2s ease, background-color .2s ease, border-color .2s ease; }
+  .pill:active, .lingue-menu summary:active, .scelte button:active, .bottone-chiaro:active, .bottone:active { scale: .96; transition: scale .1s ease-out; }
+  /* interruttore (Ascolta, Lettura): quando cambia stato si schiaccia e rimbalza */
+  .schiaccia { animation: schiaccia .42s var(--esce-morbido); }
+  @keyframes schiaccia { 0% { scale: 1 1; } 30% { scale: 1.08 .86; } 62% { scale: .97 1.04; } 100% { scale: 1 1; } }
+
+  /* 2. La pillola scivola sotto la scelta nuova */
+  .pillola.pronta { transition: translate .3s var(--esce-morbido), width .3s var(--esce-morbido), height .3s var(--esce-morbido); }
+  .scelte.con-pillola button { transition: color .25s var(--esce-morbido), scale .32s var(--molla); }
+
+  /* 3. Menu che nascono dal bottone che li apre */
+  .lingue-menu[open] .lingue-lista { transform-origin: top right; transition: opacity .2s var(--esce-morbido), scale .2s var(--esce-morbido); translate: none; }
+  [dir="rtl"] .lingue-menu[open] .lingue-lista { transform-origin: top left; }
+  @starting-style { .lingue-menu[open] .lingue-lista { opacity: 0; scale: .94; translate: none; } }
+  .pannello { transform-origin: var(--origine-x, 100%) 0; transition: opacity .28s var(--esce-morbido), scale .28s var(--esce-morbido), display .28s allow-discrete; }
+  .pannello[hidden] { opacity: 0; scale: .97; translate: none; }
+  @starting-style { .pannello:not([hidden]) { opacity: 0; scale: .96; translate: none; } }
+  @media (max-width: 980px) {
+    .js .nav { transform-origin: top right; transition: opacity .22s var(--esce-morbido), scale .22s var(--esce-morbido), display .22s allow-discrete; }
+    [dir="rtl"] .js .nav { transform-origin: top left; }
+    .js .nav:not(.aperto) { opacity: 0; scale: .96; translate: none; }
+    @starting-style { .js .nav.aperto { opacity: 0; scale: .96; translate: none; } }
+  }
+
+  /* 4. In scena una cosa sola: nell'indice della home la riga puntata resta piena, le altre si fanno indietro */
+  .indice li { transition: opacity .3s var(--esce-morbido); }
+  .indice img { transition: filter .3s ease; }
+  @media (hover: hover) {
+    .indice:has(li:hover) li:not(:hover), .indice:has(a:focus-visible) li:not(:has(a:focus-visible)) { opacity: .62; }
+    .indice:has(li:hover) li:not(:hover) img, .indice:has(a:focus-visible) li:not(:has(a:focus-visible)) img { filter: grayscale(.8); }
+  }
+
+  /* 5. La stessa foto si allarga: dall'indice della home alla foto grande della pagina, e ritorno */
+  @view-transition { navigation: auto; }
+  .indice img[src$="mani-cassetta.jpg"], .eroe > img[src$="mani-cassetta.jpg"] { view-transition-name: foto-tradizione; }
+  .indice img[src$="raccolta-reti.jpg"], .eroe > img[src$="raccolta-reti.jpg"] { view-transition-name: foto-raccolta; }
+  .indice img[src$="frantoio-moderno.jpg"], .eroe > img[src$="frantoio-moderno.jpg"] { view-transition-name: foto-molitura; }
+  .indice img[src$="coratina-maturazione.jpg"], .eroe > img[src$="coratina-maturazione.jpg"] { view-transition-name: foto-coratina; }
+  .indice img[src$="olio-nuovo.jpg"], .eroe > img[src$="olio-nuovo.jpg"] { view-transition-name: foto-intervista; }
+  .indice img, .eroe > img { view-transition-class: foto; }
+  .testata { view-transition-name: testata; }
+  ::view-transition-group(.foto) { animation-duration: .5s; animation-timing-function: var(--esce-morbido); }
+  ::view-transition-old(.foto), ::view-transition-new(.foto) { height: 100%; width: 100%; object-fit: cover; }
+  ::view-transition-old(root) { animation: .22s ease both sfuma-via; }
+  ::view-transition-new(root) { animation: .32s ease .08s both sfuma-dentro; }
+  @keyframes sfuma-via { to { opacity: 0; } }
+  @keyframes sfuma-dentro { from { opacity: 0; } }
+
+  /* 6. Dal segnaposto alla foto: finché la foto arriva c'è una superficie che respira, poi la foto si mette a fuoco */
+  img.in-attesa { background: var(--foglia); animation: respira 1.4s ease-in-out infinite alternate; }
+  .scuro img.in-attesa, .eroe > img.in-attesa { background: var(--notte-2, #313517); }
+  img.arrivata { animation: a-fuoco .5s ease-in-out both; }
+  @keyframes respira { from { opacity: 1; } to { opacity: .55; } }
+  @keyframes a-fuoco { from { opacity: .3; filter: blur(8px); } to { opacity: 1; filter: blur(0); } }
+}
+/* "Animazioni no" del pannello: niente passaggi tra le pagine */
+:root[data-movimento="ridotto"]::view-transition-group(*),
+:root[data-movimento="ridotto"]::view-transition-old(*),
+:root[data-movimento="ridotto"]::view-transition-new(*) { animation: none !important; }
+
+/* Cambio di tema o contrasto: la pagina passa intera, i nuovi colori si allargano a cerchio
+   dal bottone premuto (il cerchio lo anima accessibilita.js). Le foto e la testata non fanno passaggi a parte. */
+:root.wipe * { view-transition-name: none !important; }
+:root.wipe::view-transition-old(root), :root.wipe::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+:root.wipe::view-transition-new(root) { z-index: 2; }
+
+/* Grandezza del testo e spazi: morph. Ogni blocco (nome dato da accessibilita.js) scivola al posto nuovo
+   e il suo testo cresce o cala fino alla grandezza nuova; il fondo della pagina cambia subito, senza dissolvenza */
+:root.dolce::view-transition-group(*) { animation-duration: .6s; animation-timing-function: cubic-bezier(.22, 1, .36, 1); transform-origin: 0 0; }
+/* la barra in alto e il suo pannello restano sopra la pagina che si muove, come quando si scorre.
+   La barra non fa passaggi di misura: è subito quella nuova, ferma */
+:root.dolce::view-transition-group(testata), :root.dolce::view-transition-group(.testa) { z-index: 10; }
+:root.dolce::view-transition-group(testata), :root.dolce::view-transition-new(testata) { animation: none; }
+:root.dolce::view-transition-old(testata) { display: none; }
+/* le foto non viaggiano da sole: quella grande della copertina resta nello sfondo, sotto il suo velo e la fascia
+   (da sola verrebbe disegnata sopra di loro e li coprirebbe); quelle dell'indice viaggiano con la loro voce */
+:root.dolce .eroe > img, :root.dolce .indice img { view-transition-name: none !important; }
+:root.dolce::view-transition-old(root) { animation: none; display: none; }
+:root.dolce::view-transition-new(root) { animation: none; }
+/* il testo vecchio e quello nuovo tengono ciascuno la sua misura vera e crescono dall'inizio della riga
+   (la scala la dà accessibilita.js); si scambiano a metà strada, quando sono grandi uguali */
+:root.dolce::view-transition-old(.morph), :root.dolce::view-transition-new(.morph) { animation-duration: .6s; animation-timing-function: linear; inline-size: auto; block-size: auto; transform-origin: 0 0; }
+:root[dir="rtl"].dolce::view-transition-old(.morph), :root[dir="rtl"].dolce::view-transition-new(.morph) { transform-origin: 100% 0; }
+:root.dolce::view-transition-old(.morph) { animation-name: morph-via; }
+:root.dolce::view-transition-new(.morph) { animation-name: morph-dentro; }
+/* riquadri (pannello, barra in alto): vecchio e nuovo riempiono sempre il riquadro che si allunga,
+   così alla fine combaciano con la pagina vera e non scattano */
+:root.dolce::view-transition-old(.riquadro), :root.dolce::view-transition-new(.riquadro),
+:root.dolce::view-transition-old(testata), :root.dolce::view-transition-new(testata) { inline-size: 100%; block-size: 100%; object-fit: fill; }
+/* durante il morph e il cerchio la pagina vera sta ferma: niente transizioni sue (sottolineature dei link,
+   pillola della scelta attiva) che costringerebbero a ridisegnarla a ogni fotogramma */
+:root.dolce *, :root.dolce *::before, :root.dolce *::after,
+:root.wipe *, :root.wipe *::before, :root.wipe *::after { transition: none !important; }
+@keyframes morph-via { 0%, 35% { opacity: 1; } 65%, 100% { opacity: 0; } }
+@keyframes morph-dentro { 0%, 35% { opacity: 0; } 65%, 100% { opacity: 1; } }
+
+/* Pannello Lettura come banner in sovrapposizione: scende sotto la testata, dal lato del suo bottone,
+   e copre la pagina invece di spingerla in basso */
+.testata > .dentro:has(> .pannello) { padding: 0; }
+.testata .pannello { position: absolute; top: calc(100% + 8px); inset-inline-end: var(--margine); width: min(760px, 100% - 2 * var(--margine)); margin: 0; z-index: 30; box-shadow: 0 24px 60px rgba(0,0,0,.35), 0 2px 8px rgba(0,0,0,.2); }

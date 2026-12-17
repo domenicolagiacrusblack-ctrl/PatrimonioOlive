@@ -71,6 +71,20 @@ Da controllare (Dom):
 - `montaggio/intervista-olio-corato-1080p.mp4` (vecchia versione da 4:06) e `intervista-BOZZA-720p.mp4` si possono cancellare: la versione buona è `intervista-olio-corato-v3-1080p.mp4` (senza la musica nuova).
 - Il dialetto coratino nel glossario resta da aggiungere: l'intervista ne ha una sola parola ("Dèu gràzzie").
 
+## Locandina e sticker (13 dicembre)
+
+In `lavoro/locandina/`, fatti in VectorCraft con palette e caratteri del sito. Tre cartelle:
+
+- `finale/`: quello da stampare.
+  - `locandina-coratina.pdf` (vettoriale, formato ISO: A3 o A4 senza ritocchi), `.png` (A3 a 300 dpi), `.vectorcraft`. "la" piccolo e COR / ATI / NA in Young Serif ingrassato giallo olio su verde scuro; ciuffetto di tre olive con la buccia vera (scura, invaiata, verde, ricolorate a script dalla foto di Habib M'henni) e foglie del ramo di Coratina di MerchantAdventurer; contorni chiari delle lettere sopra le foto, retini e linee con stella come nell'ispirazione; QR bianco senza riquadro.
+  - `sticker/`: tondo, a forma di oliva lucida (QR su piastra viola scuro, senza non si legge), quadrato con le foglie. PNG trasparenti @3x, `sticker-coratina.pdf` e `.vectorcraft`, `mockup-sticker@2x.png`. Sullo sticker quadrato manca il credito delle foglie: va messo dove si distribuiscono.
+  - QR a correzione alta (H), letti con OpenCV fino a un quarto della misura. Portano a https://domenicolagiacrusblack-ctrl.github.io/PatrimonioOlive/: se cambia l'indirizzo vanno rifatti.
+- `versioni-precedenti/`: `locandina-v1` (chiara, foto del frantoio), `v2` (ramo scontornato, prima prova sull'ispirazione), `v3` (OLIO DI CORATO, olive e getto d'olio), `v4` (oliva gigante lucida, "troppo finta"); `sticker-v1/` (sticker chiari).
+- `materiali/`: `foto-originali/` (Wikimedia Commons, CC BY-SA 4.0: olive di Habib M'henni, ramo di MerchantAdventurer, olio dal frantoio di PROPOLI87), `ritagli/` (scontorni e olive ritoccate a script), `qr/` (SVG), `marchio.svg`. I `.vectorcraft` hanno le immagini incorporate: spostare i materiali non li rompe.
+- **Viola oliva Coratina `#3e1437`**: colore della buccia matura (tono medio delle olive della v4 e della locandina finale). Si usa per la grafica di locandina e sticker, non è nella palette del sito.
+- Locandine e sticker derivano da foto CC BY-SA 4.0: vanno condivisi con la stessa licenza.
+- **Nuova locandina `Cor (2).svg` (17 dicembre)**: la foto delle quattro olive bagnate è di Dom, non serve credito. Versione col QR in `finale/con-qr/`, fatta in VectorCraft (`.vectorcraft` modificabile): QR a puntini viola su lastra lime con "SCOPRI IL SITO", in basso a destra in linea con "NA"; alone viola `#3e1437` di 2,2 px dietro i contorni lime delle lettere, per staccare A e T dall'oliva verde e dalla foglia. La I di ATI resta quella originale (scelta di Dom). Foto rifatta con scontorno pulito (`materiali/ritagli/olive-locandina-pulite-4x.png`: bordo liscio, niente filo nero né alone verde), bordino lime di 4 px sulla sua sagoma, tolto sulle lettere e lungo i bordi del foglio; oggetto "Bordino foto". Pagina 736×1030 pt, non A4: stampare "adatta alla pagina".
+
 ## Prima di pubblicare (fatto)
 
 Nomi dei volontari, ente e contatto; indirizzo del sito; licenza del video CC BY-SA 4.0 con gli autori degli spezzoni nei titoli di coda e nella pagina Privacy; `montaggio/`, `Per Roberto/` e `materiale informativo/` esclusi da GitHub nel `.gitignore`. Restano la rilettura madrelingua e i controlli di accessibilità del README.

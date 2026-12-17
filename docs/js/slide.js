@@ -71,6 +71,32 @@
       else window.setTimeout(controlla, 50);
     })();
   }
+  /* Bordo elastico: in cima alla prima slide o in fondo all'ultima la pagina cede un poco
+     e torna al suo posto, invece di fermarsi di colpo. Ricetta "rubber-banding" di emilkowalski/skills. */
+  var corpo = document.body, tirato = 0, rilascio;
+  function aBordo(verso) {
+    return verso < 0 ? window.scrollY <= 0
+      : Math.ceil(window.scrollY + window.innerHeight) >= document.documentElement.scrollHeight - 1;
+  }
+  function elastico(o, d) { return (1 - 1 / ((Math.abs(o) * 0.55 / d) + 1)) * d * (o < 0 ? -1 : 1); }
+  function tira(delta) {
+    tirato += delta;
+    corpo.style.transition = "none";
+    corpo.style.translate = "0 " + (-elastico(tirato, window.innerHeight * 0.25)).toFixed(1) + "px";
+    window.clearTimeout(rilascio);
+    rilascio = window.setTimeout(lascia, 180);
+  }
+  function lascia() {
+    tirato = 0;
+    corpo.style.transition = "translate .55s cubic-bezier(.22, 1, .36, 1)";
+    corpo.style.translate = "0 0";
+  }
+  function spinta(verso) {
+    if (calmo() || !corpo.animate) return;
+    corpo.animate([{ translate: "0 0" }, { translate: "0 " + (-verso * 26) + "px", offset: .35 }, { translate: "0 0" }],
+      { duration: 480, easing: "cubic-bezier(.22, 1, .36, 1)" });
+  }
+
   function libero(t) {
     return !t.closest || !t.closest("input, textarea, select, [contenteditable], .lingue-menu[open], .pannello:not([hidden]), .trascrizione");
   }
@@ -78,6 +104,7 @@
   window.addEventListener("wheel", function (e) {
     if (!adatto.matches || e.ctrlKey || Math.abs(e.deltaX) > Math.abs(e.deltaY) || !libero(e.target)) return;
     e.preventDefault();
+    if (!calmo() && aBordo(e.deltaY > 0 ? 1 : -1) && (!bloccato || tirato)) { tira(e.deltaY); return; }
     if (bloccato) { ultimo = Date.now(); return; }
     accumulo += e.deltaY;
     window.clearTimeout(azzera);
@@ -94,6 +121,7 @@
     if (!verso) return;
     e.preventDefault();
     if (bloccato) return;
+    if (aBordo(verso)) { spinta(verso); return; }
     vai(verso); blocca();
   });
 })();
