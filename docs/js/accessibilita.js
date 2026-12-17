@@ -71,6 +71,21 @@
   document.addEventListener("DOMContentLoaded", function () {
     applica(pref);
 
+    // La barra in alto resta fissa mentre si scorre: il CSS usa la sua altezza (--alto-testata)
+    // per mettere sotto di lei la barra dei capitoli e per fermare i link interni al punto giusto.
+    // Col menu aperto sul telefono la barra si allunga: l'altezza resta quella da chiuso.
+    var testata = document.querySelector(".testata");
+    if (testata) {
+      var stretto = window.matchMedia("(max-width: 980px)");
+      var misura = function () {
+        if (stretto.matches && testata.querySelector(".nav.aperto")) return;
+        radice.style.setProperty("--alto-testata", testata.offsetHeight + "px");
+      };
+      misura();
+      if (window.ResizeObserver) new ResizeObserver(misura).observe(testata);
+      else window.addEventListener("resize", misura);
+    }
+
     // Apri / chiudi il pannello
     var apri = document.getElementById("apri-pannello");
     var pannello = document.getElementById("pannello-lettura");

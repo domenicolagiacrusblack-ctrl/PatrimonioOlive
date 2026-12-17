@@ -130,6 +130,11 @@ a:hover { text-decoration-thickness: .16em; }
 .testata > .dentro:not(:has(> .pannello)) { font-size: var(--u); }
 .testata { background: var(--notte); color: var(--su-notte); padding-inline: var(--margine); position: relative; z-index: 10; border-bottom: 1px solid rgba(241,239,230,.12); }
 .testata > .dentro { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; padding-block: 12px; }
+/* La barra resta in alto anche scorrendo (con JavaScript: senza, sul telefono il menu è sempre aperto e coprirebbe la pagina).
+   accessibilita.js ne misura l'altezza in --alto-testata. Col menu aperto si scorre dentro la barra. */
+.js .testata { position: sticky; top: 0; z-index: 40; }
+.js .testata:has(.nav.aperto) { max-height: 100dvh; overflow-y: auto; overscroll-behavior: contain; }
+html.js { scroll-padding-top: var(--alto-testata, 70px); }
 .marchio { display: inline-flex; align-items: center; gap: 12px; color: var(--su-notte); text-decoration: none; font-family: "Young Serif", Georgia, serif; font-size: calc(1.3 * var(--u, 1rem)); line-height: 1; white-space: nowrap; }
 .marchio svg { width: 24px; height: 30px; flex: none; }
 .marchio:hover { text-decoration: underline; text-decoration-color: var(--olio); }
@@ -494,6 +499,9 @@ mark { background: none; color: var(--terra-testo); }
 .notte mark, .scuro mark { color: var(--olio); }
 /* spazio per la barra dei capitoli, solo dove la barra c'e' (slide.js legge lo stesso valore) */
 html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
+html.js:has(.capitoli-pagina) { scroll-padding-top: calc(var(--alto-testata, 70px) + var(--barra)); }
+/* con la barra in alto ferma, una slide occupa lo schermo che resta sotto le due barre */
+html.js { --schermo: max(520px, calc(100svh - var(--barra) - var(--alto-testata, 70px))); }
 :target { scroll-margin-top: var(--barra); }
 
 /* Apertura: foto a tutto schermo, titolo enorme, frase su fascia piena */
@@ -513,6 +521,7 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 
 /* Capitoli della pagina: restano in alto mentre si scorre */
 .capitoli-pagina { position: sticky; top: 0; z-index: 15; min-height: var(--barra); display: flex; background: var(--sabbia); border-bottom: 1px solid var(--ink); padding-inline: var(--margine); }
+.js .capitoli-pagina { top: var(--alto-testata, 70px); }
 .capitoli-pagina ol { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 12px; list-style: none; margin: 0 auto; padding: 0; width: 100%; max-width: var(--largo); counter-reset: cap; }
 .capitoli-pagina li { counter-increment: cap; max-width: none; display: flex; }
 .capitoli-pagina a { display: flex; flex-direction: column; justify-content: center; padding: 8px 0; color: var(--ink); text-decoration: none; font-size: .95rem; line-height: 1.25; }
@@ -749,7 +758,7 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 /* Scorrimento a slide: solo su schermi grandi (lo script e' js/slide.js) */
 @media (min-width: 861px) and (min-height: 521px) {
   .a-slide { scroll-snap-type: y proximity; }
-  .a-slide .testata, .a-slide .meta, .a-slide .giallo, .a-slide .piena, .a-slide .prossimo-grande { scroll-snap-align: start; }
+  .a-slide .eroe, .a-slide .meta, .a-slide .giallo, .a-slide .piena, .a-slide .prossimo-grande { scroll-snap-align: start; }
   .a-slide .piede { scroll-snap-align: end; }
 }
 
@@ -962,4 +971,4 @@ html:has(.capitoli-pagina) { scroll-padding-top: var(--barra); }
 /* Pannello Lettura come banner in sovrapposizione: scende sotto la testata, dal lato del suo bottone,
    e copre la pagina invece di spingerla in basso */
 .testata > .dentro:has(> .pannello) { padding: 0; }
-.testata .pannello { position: absolute; top: calc(100% + 8px); inset-inline-end: var(--margine); width: min(760px, 100% - 2 * var(--margine)); margin: 0; z-index: 30; box-shadow: 0 24px 60px rgba(0,0,0,.35), 0 2px 8px rgba(0,0,0,.2); }
+.testata .pannello { position: absolute; top: calc(100% + 8px); inset-inline-end: var(--margine); width: min(760px, 100% - 2 * var(--margine)); margin: 0; z-index: 30; max-height: calc(100dvh - var(--alto-testata, 70px) - 16px); overflow-y: auto; box-shadow: 0 24px 60px rgba(0,0,0,.35), 0 2px 8px rgba(0,0,0,.2); }

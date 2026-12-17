@@ -23,12 +23,14 @@
   // Devono coincidere, altrimenti l'aggancio del CSS ferma la pagina prima della sezione
   // e lo script crede di essere ancora in quella di prima (blocco sulla home, 13/12/2026).
   function barra() {
-    var b = document.querySelector(".capitoli-pagina");
+    var b = document.querySelector(".capitoli-pagina"), t = document.querySelector(".testata");
     var h = b && getComputedStyle(b).position === "sticky" ? b.offsetHeight : 0;
+    // anche la barra in alto resta ferma sopra la pagina
+    if (t && getComputedStyle(t).position === "sticky") h += t.offsetHeight;
     return Math.max(h, parseFloat(getComputedStyle(radice).scrollPaddingTop) || 0);
   }
   function sezioni() {
-    return Array.prototype.slice.call(document.querySelectorAll(".testata, .meta, .giallo, .piena, .prossimo-grande, .piede"));
+    return Array.prototype.slice.call(document.querySelectorAll(".eroe, .meta, .giallo, .piena, .prossimo-grande, .piede"));
   }
   function attuale(lista, alto) {
     var i = 0;
@@ -55,7 +57,7 @@
     if (dopo === el) return;
     if (dopo.classList.contains("piede")) {
       window.scrollTo({ top: document.documentElement.scrollHeight, behavior: modo });
-    } else if (verso < 0 && dopo.classList.contains("testata")) {
+    } else if (verso < 0 && dopo.classList.contains("eroe")) {
       window.scrollTo({ top: 0, behavior: modo });
     } else {
       window.scrollTo({ top: window.scrollY + dopo.getBoundingClientRect().top - alto, behavior: modo });
